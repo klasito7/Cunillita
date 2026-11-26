@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Cunillita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un kiosco de diarios a las 5 de la mañana: rápido, directo, las tapas mandan
+   IDEA: la vidriera del kiosco, tapas colgadas en fila
+   PICTURE: la grilla de tapas es la app
+   COLOUR and TYPE: tinta azul noche, papel blanco, acento celeste; Archivo
+   LAYOUT: barra de fecha + pestañas arriba, grilla, visor a pantalla completa */
+:root{--bg:#0d1726;--card:#16233a;--ink:#f2f5fa;--mut:#9fb0c8;--acc:#59b2ff;--line:#26385a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+header{position:sticky;top:0;z-index:5;background:rgba(13,23,38,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:10px;padding:10px max(3vw,12px) 6px}
+h1{font:800 22px/1 Archivo;margin:0;letter-spacing:-.02em;flex:1}
+h1 small{display:block;font:400 13px/1.3 Archivo;color:var(--mut);margin-top:3px}
+.ib{min-width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;padding:0 10px}
+.ib:focus-visible,.tab:focus-visible,.cv:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.date{display:flex;gap:6px;align-items:center}
+.date input{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 8px;font-size:16px;color-scheme:dark}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px max(3vw,12px) 10px;scrollbar-width:none}
+.tab{flex:none;height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:transparent;font:600 15px Archivo Narrow,Archivo}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{padding:14px max(3vw,12px) 40px;max-width:1400px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 12px}
+@media(max-width:420px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cv{position:relative;background:none;border:0;padding:0;text-align:left;display:flex;flex-direction:column;gap:6px}
+.ph{aspect-ratio:3/4.3;border-radius:6px;background:var(--card);overflow:hidden;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.35);position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:top;background:#fff;transition:transform .25s}
+.cv:hover .ph img{transform:scale(1.03)}
+.ph .st{color:var(--mut);font-size:13px;padding:10px;text-align:center}
+.ph.load::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.07) 50%,transparent 70%);animation:sh 1.2s infinite}
+@keyframes sh{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.nm{font:600 15px/1.2 Archivo Narrow,Archivo;display:flex;gap:6px;align-items:baseline}
+.nm span{flex:1}
+.bd{font:400 12px Archivo;color:var(--mut)}
+.bd.old{color:#ffcf6b}
+.fav{position:absolute;top:6px;right:6px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(13,23,38,.75);color:#fff;font-size:17px;display:grid;place-items:center;z-index:1}
+.fav.on{color:#ffd34d}
+.empty{color:var(--mut);padding:40px 0;text-align:center}
+.note{color:var(--mut);font-size:13px;margin-top:22px}
+/* visor */
+#vw{position:fixed;inset:0;z-index:20;background:#05090f;display:none;flex-direction:column}
+#vw.on{display:flex}
+.vbar{display:flex;align-items:center;gap:8px;padding:8px 10px;color:#fff}
+.vbar b{flex:1;font:800 17px Archivo;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vbar .bd{display:block}
+.strip{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:0 6px 10px}
+.slide img{width:100%;max-width:760px;height:auto;background:#fff;border-radius:4px}
+.slide.zoom img{width:230%;max-width:none}
+.slide .st{color:#9fb0c8;margin:auto}
+.vnav{display:flex;gap:8px;justify-content:center;padding:6px 10px 12px}
+.vnav .ib{background:#111c2c;border-color:#24344f;color:#fff}
+/* ajustes */
+dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;width:min(560px,94vw);max-height:88vh;padding:18px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog h2{margin:0 0 4px;font:800 20px Archivo}
+dialog p{color:var(--mut);font-size:14px;margin:4px 0 12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.row input,.row select{height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 10px;font-size:16px;flex:1 1 140px}
+.pri{background:var(--acc);color:#04121f;border:0;height:44px;border-radius:10px;padding:0 16px;font-weight:800}
+.lst{list-style:none;padding:0;margin:8px 0;max-height:34vh;overflow:auto;border-top:1px solid var(--line)}
+.lst li{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lst li span{flex:1}
+.lst label{display:flex;gap:8px;align-items:center;flex:1}
+.lst input[type=checkbox]{width:20px;height:20px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>Cunillita<small id="sub">Tapas de diarios y revistas</small></h1>
+    <div class="date">
+      <button class="ib" id="prevD" aria-label="Día anterior">‹</button>
+      <input type="date" id="dt" aria-label="Fecha">
+      <button class="ib" id="nextD" aria-label="Día siguiente">›</button>
+    </div>
+    <button class="ib" id="cfg" aria-label="Ajustes">⚙</button>
+  </div>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+</header>
+<main>
+  <div class="grid" id="grid"></div>
+  <p class="note">Las tapas vienen de kiosko.net, que suele subirlas entre la medianoche y las 7 de la mañana. Si una todavía no está, se muestra la última que haya y se marca la fecha en amarillo. Tocá ⚙ para agregar o esconder diarios.</p>
+</main>
+
+<div id="vw" role="dialog" aria-label="Tapa">
+  <div class="vbar">
+    <div style="flex:1;min-width:0"><b id="vt"></b><span class="bd" id="vd"></span></div>
+    <a class="ib" id="vo" target="_blank" rel="noopener noreferrer" style="color:#fff;text-decoration:none">Abrir</a>
+    <button class="ib" id="vz" style="color:#fff">Zoom</button>
+    <button class="ib" id="vx" aria-label="Cerrar" style="color:#fff">✕</button>
+  </div>
+  <div class="strip" id="strip"></div>
+  <div class="vnav"><button class="ib" id="vp">‹ Anterior</button><button class="ib" id="vn">Siguiente ›</button></div>
+</div>
+
+<dialog id="dlg">
+  <h2>Ajustes</h2>
+  <p>Destildá los que no quieras ver. Para sumar uno nuevo, buscalo en kiosko.net y copiá el código de la imagen (por ejemplo, en <code>…/ar/ar_clarin.750.jpg</code> el país es <b>ar</b> y el código es <b>ar_clarin</b>). También podés pegar el link directo de una imagen.</p>
+  <ul class="lst" id="lst"></ul>
+  <div class="row"><input id="aN" placeholder="Nombre"><select id="aS"></select></div>
+  <div class="row"><input id="aC" placeholder="País (ar, es, us…)" style="flex:0 1 110px"><input id="aK" placeholder="Código o link de imagen"><select id="aT"><option value="d">Diario</option><option value="w">Semanal</option><option value="m">Mensual</option></select></div>
+  <div class="row"><button class="pri" id="aAdd">Agregar</button><button class="ib" id="rst">Restaurar lista</button><span style="flex:1"></span><button class="ib" id="dlgX">Listo</button></div>
+  <p id="aMsg"></p>
+</dialog>
+
+<script>
+{
+const SECS=[["fav","★ Favoritos"],["ar","Argentina"],["dep","Deportes"],["mun","Mundo"],["rev","Revistas"]];
+// [id, nombre, sección, país, [códigos posibles], tipo d/w/m, web]
+const BASE=[
+["clarin","Clarín","ar","ar",["ar_clarin","clarin"],"d","https://www.clarin.com"],
+["nacion","La Nación","ar","ar",["nacion","ar_nacion","ar_la_nacion"],"d","https://www.lanacion.com.ar"],
+["p12","Página/12","ar","ar",["ar_pagina12","pagina12"],"d","https://www.pagina12.com.ar"],
+["ambito","Ámbito","ar","ar",["ar_ambito","ambito","ar_ambito_financiero","ambito_financiero"],"d","https://www.ambito.com"],
+["cronista","El Cronista","ar","ar",["ar_cronista","cronista","ar_cronista_comercial"],"d","https://www.cronista.com"],
+["perfil","Perfil","ar","ar",["ar_perfil","perfil"],"d","https://www.perfil.com"],
+["popular","Diario Popular","ar","ar",["ar_popular","popular","ar_diario_popular"],"d","https://www.diariopopular.com.ar"],
+["cronica","Crónica","ar","ar",["ar_cronica","cronica"],"d","https://www.cronica.com.ar"],
+["tiempo","Tiempo Argentino","ar","ar",["tiempo_argentino","ar_tiempo_argentino"],"d","https://www.tiempoar.com.ar"],
+["prensa","La Prensa","ar","ar",["ar_prensa","prensa","ar_la_prensa"],"d","https://www.laprensa.com.ar"],
+["eldia","El Día (La Plata)","ar","ar",["ar_eldia","ar_el_dia","eldia"],"d","https://www.eldia.com"],
+["voz","La Voz (Córdoba)","ar","ar",["ar_voz_interior","voz_interior"],"d","https://www.lavoz.com.ar"],
+["capital","La Capital (Rosario)","ar","ar",["ar_capital","capital","ar_la_capital"],"d","https://www.lacapital.com.ar"],
+["andes","Los Andes","ar","ar",["ar_los_andes","los_andes"],"d","https://www.losandes.com.ar"],
+["rionegro","Río Negro","ar","ar",["ar_rio_negro","rio_negro"],"d","https://www.rionegro.com.ar"],
+["ole","Olé","dep","ar",["ar_ole","ole"],"d","https://www.ole.com.ar"],
+["marca","Marca","dep","es",["marca"],"d","https://www.marca.com"],
+["as","AS","dep","es",["as"],"d","https://as.com"],
+["mdep","Mundo Deportivo","dep","es",["mundodeportivo","mundo_deportivo"],"d","https://www.mundodeportivo.com"],
+["sport","Sport","dep","es",["sport"],"d","https://www.sport.es"],
+["lequipe","L'Équipe","dep","fr",["lequipe","l_equipe"],"d","https://www.lequipe.fr"],
+["gazz","Gazzetta dello Sport","dep","it",["gazzetta_sport","gazzetta","gazzetta_dello_sport"],"d","https://www.gazzetta.it"],
+["cds","Corriere dello Sport","dep","it",["corriere_sport","corriere_dello_sport"],"d","https://www.corrieredellosport.it"],
+["abola","A Bola","dep","pt",["abola","a_bola"],"d","https://www.abola.pt"],
+["record","Record","dep","pt",["record"],"d","https://www.record.pt"],
+["lance","Lance!","dep","br",["lance"],"d","https://www.lance.com.br"],
+["elpais","El País","mun","es",["elpais","el_pais"],"d","https://elpais.com"],
+["elmundo","El Mundo","mun","es",["elmundo","el_mundo"],"d","https://www.elmundo.es"],
+["nyt","The New York Times","mun","us",["newyork_times","nytimes","new_york_times"],"d","https://www.nytimes.com"],
+["wsj","Wall Street Journal","mun","us",["wsj","wall_street_journal"],"d","https://www.wsj.com"],
+["wapo","Washington Post","mun","us",["washington_post","washingtonpost"],"d","https://www.washingtonpost.com"],
+["guardian","The Guardian","mun","uk",["guardian","the_guardian"],"d","https://www.theguardian.com"],
+["lemonde","Le Monde","mun","fr",["lemonde","le_monde"],"d","https://www.lemonde.fr"],
+["cds2","Corriere della Sera","mun","it",["corriere_della_sera","corriere"],"d","https://www.corriere.it"],
+["folha","Folha de S.Paulo","mun","br",["folha_spaulo","folha"],"d","https://www.folha.uol.com.br"],
+["globo","O Globo","mun","br",["oglobo","o_globo"],"d","https://oglobo.globo.com"],
+["noticias","Noticias","rev","ar",["noticias","ar_noticias","revista_noticias"],"w","https://noticias.perfil.com"],
+["caras","Caras","rev","ar",["caras","ar_caras"],"w","https://caras.perfil.com"],
+["grafico","El Gráfico","rev","ar",["el_grafico","ar_el_grafico","elgrafico"],"m","https://www.elgrafico.com.ar"],
+["time","Time","rev","us",["time","time_magazine"],"w","https://time.com"],
+["economist","The Economist","rev","uk",["economist","the_economist"],"w","https://www.economist.com"],
+["newyorker","The New Yorker","rev","us",["new_yorker","newyorker"],"w","https://www.newyorker.com"],
+["natgeo","National Geographic","rev","us",["national_geographic","natgeo"],"m","https://www.nationalgeographic.com"]
+];
+const BACK={d:3,w:9,m:35};
+const S=k=>{try{return JSON.parse(localStorage.getItem("kq_"+k))}catch(e){return null}};
+const W=(k,v)=>{try{localStorage.setItem("kq_"+k,JSON.stringify(v))}catch(e){}};
+let custom=S("custom")||[], hidden=new Set(S("hidden")||[]), favs=new Set(S("favs")||[]), cache=S("cache")||{};
+let sec=S("sec")||"ar"; if(sec==="fav"&&!favs.size)sec="ar";
+const all=()=>BASE.concat(custom);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,"0");
+const ymd=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const today=ymd(new Date());
+let day=today;
+const addDays=(s,n)=>{const d=new Date(s+"T12:00");d.setDate(d.getDate()+n);return ymd(d)};
+const url=(p,date,size)=>p[3]==="url"?p[4][0]:`https://img.kiosko.net/${date.replace(/-/g,"/")}/${p[3]}/${p[4]}.${size}.jpg`;
+const kioskoPage=p=>p[3]==="url"?p[4][0]:`https://es.kiosko.net/${p[3]}/np/${p[4]}.html`;
+
+// probar si una imagen existe (kiosko a veces da 404, a veces una imagen chiquita de "no disponible")
+const probe=src=>new Promise(r=>{const i=new Image();i.referrerPolicy="no-referrer";let t=setTimeout(()=>{i.src="";r(false)},9000);
+  i.onload=()=>{clearTimeout(t);r(i.naturalWidth>60&&i.naturalHeight>80)};i.onerror=()=>{clearTimeout(t);r(false)};i.src=src});
+// cola para no disparar cientos de pedidos juntos
+let active=0;const q=[];
+const run=()=>{while(active<6&&q.length){const j=q.shift();active++;j().finally(()=>{active--;run()})}};
+const queue=fn=>new Promise(res=>{q.push(()=>fn().then(res));run()});
+
+async function resolve(p,date){
+  if(p[3]==="url")return {code:p[4][0],date};
+  const key=p[0]+"|"+date;
+  if(cache[key]!==undefined)return cache[key];
+  const codes=p[4].slice(), known=S("code_"+p[0]);
+  if(known){codes.splice(codes.indexOf(known),1);codes.unshift(known)}
+  const n=BACK[p[5]]||3;
+  for(let b=0;b<=n;b++){
+    const d=addDays(date,-b);
+    for(const c of (b===0?codes:codes.slice(0,known?1:codes.length))){
+      if(d>today)break;
+      const ok=await queue(()=>probe(url([...p.slice(0,4),c],d,200)));
+      if(ok){W("code_"+p[0],c);const r={code:c,date:d};if(date<today||b===0){cache[key]=r;W("cache",trim(cache))}return r}
+    }
+  }
+  return null;
+}
+const trim=c=>{const ks=Object.keys(c);if(ks.length>600)for(const k of ks.slice(0,ks.length-600))delete c[k];return c};
+
+const fmt=s=>{const d=new Date(s+"T12:00");return d.toLocaleDateString("es-AR",{weekday:"short",day:"numeric",month:"short"})};
+function badge(r){if(!r)return "";if(r.date===day)return "";const b=Math.round((new Date(day)-new Date(r.date))/864e5);return b===1?"de ayer":"del "+fmt(r.date)}
+
+let shown=[], resolved={}, gen=0;
+function list(){
+  const a=all().filter(p=>!hidden.has(p[0]));
+  return sec==="fav"?a.filter(p=>favs.has(p[0])):a.filter(p=>p[2]===sec);
+}
+function tabs(){
+  $("tabs").innerHTML=SECS.filter(s=>s[0]!=="fav"||favs.size).map(s=>`<button class="tab" role="tab" data-s="${s[0]}" aria-selected="${s[0]===sec}">${s[1]}</button>`).join("");
+}
+function render(){
+  const my=++gen; shown=list(); resolved={};
+  tabs();
+  $("sub").textContent=day===today?"Tapas de hoy, "+fmt(day):"Tapas del "+fmt(day);
+  $("nextD").disabled=day>=today;
+  if(!shown.length){$("grid").innerHTML=`<p class="empty">${sec==="fav"?"Todavía no marcaste favoritos. Tocá la ☆ de una tapa.":"No hay nada en esta sección. Revisá ⚙."}</p>`;return}
+  $("grid").innerHTML=shown.map((p,i)=>`<div class="cv" data-i="${i}" tabindex="0" role="button" aria-label="${esc(p[1])}">
+    <button class="fav ${favs.has(p[0])?"on":""}" data-f="${esc(p[0])}" aria-label="Favorito">${favs.has(p[0])?"★":"☆"}</button>
+    <div class="ph load" id="ph${i}"><span class="st">Buscando…</span></div>
+    <div class="nm"><span>${esc(p[1])}</span><span class="bd" id="bd${i}"></span></div></div>`).join("");
+  shown.forEach((p,i)=>resolve(p,day).then(r=>{
+    if(my!==gen)return;
+    resolved[i]=r;
+    const ph=$("ph"+i);ph.classList.remove("load");
+    if(!r){ph.innerHTML=`<span class="st">Sin tapa para esta fecha</span>`;return}
+    ph.innerHTML=`<img alt="Tapa de ${esc(p[1])}" referrerpolicy="no-referrer" loading="lazy" src="${esc(url([...p.slice(0,4),r.code],r.date,p[3]==="url"?0:200))}">`;
+    const b=badge(r),el=$("bd"+i);el.textContent=b;el.classList.toggle("old",!!b);
+  }));
+}
+
+// visor
+let vi=0;
+function openV(i){
+  vi=i;$("vw").classList.add("on");document.body.style.overflow="hidden";
+  $("strip").innerHTML=shown.map((p,k)=>`<div class="slide" id="sl${k}"><span class="st">Cargando…</span></div>`).join("");
+  fill(i);fill(i-1);fill(i+1);
+  requestAnimationFrame(()=>{$("sl"+i).scrollIntoView({behavior:"instant",inline:"center"});head()});
+}
+async function fill(k){
+  const p=shown[k],sl=$("sl"+k);if(!p||!sl||sl.dataset.ok)return;sl.dataset.ok=1;
+  const r=resolved[k]!==undefined?resolved[k]:await resolve(p,day);
+  sl.innerHTML=r?`<img alt="Tapa de ${esc(p[1])}" referrerpolicy="no-referrer" src="${esc(url([...p.slice(0,4),r.code],r.date,750))}">`:`<span class="st">Sin tapa para esta fecha</span>`;
+  const img=sl.querySelector("img");
+  if(img){img.onerror=()=>{img.onerror=null;img.src=url([...p.slice(0,4),r.code],r.date,200)};
+    let last=0;img.addEventListener("click",()=>{const t=Date.now();if(t-last<320)zoom();last=t})}
+}
+function head(){
+  const p=shown[vi];if(!p)return;$("vt").textContent=p[1];
+  const r=resolved[vi];$("vd").textContent=r?(badge(r)||fmt(r.date)):"";
+  $("vo").href=p[6]||kioskoPage(p);$("vo").textContent=p[6]?"Ir al sitio":"Abrir";
+  $("vp").disabled=vi<=0;$("vn").disabled=vi>=shown.length-1;
+}
+function go(d){const n=vi+d;if(n<0||n>=shown.length)return;$("sl"+n).scrollIntoView({behavior:"smooth",inline:"center"})}
+function zoom(){const sl=$("sl"+vi);if(sl)sl.classList.toggle("zoom")}
+function closeV(){$("vw").classList.remove("on");document.body.style.overflow=""}
+let st;$("strip").addEventListener("scroll",()=>{clearTimeout(st);st=setTimeout(()=>{
+  const s=$("strip"),n=Math.round(s.scrollLeft/s.clientWidth);if(n!==vi){const o=$("sl"+vi);if(o)o.classList.remove("zoom");vi=n;fill(n);fill(n-1);fill(n+1);head()}},90)});
+$("vp").onclick=()=>go(-1);$("vn").onclick=()=>go(1);$("vx").onclick=closeV;$("vz").onclick=zoom;
+document.addEventListener("keydown",e=>{if(!$("vw").classList.contains("on"))return;
+  if(e.key==="ArrowRight")go(1);else if(e.key==="ArrowLeft")go(-1);else if(e.key==="Escape")closeV()});
+
+// grilla
+$("grid").addEventListener("click",e=>{
+  const f=e.target.closest(".fav");
+  if(f){const id=f.dataset.f;favs.has(id)?favs.delete(id):favs.add(id);W("favs",[...favs]);
+    f.classList.toggle("on",favs.has(id));f.textContent=favs.has(id)?"★":"☆";if(sec==="fav")render();else tabs();return}
+  const c=e.target.closest(".cv");if(c)openV(+c.dataset.i);
+});
+$("grid").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("cv")){e.preventDefault();openV(+e.target.dataset.i)}});
+$("tabs").addEventListener("click",e=>{const t=e.target.closest(".tab");if(!t)return;sec=t.dataset.s;W("sec",sec);render()});
+
+// fecha
+$("dt").max=today;$("dt").value=day;
+const setDay=d=>{if(!d||d>today)d=today;day=d;$("dt").value=d;render()};
+$("dt").onchange=e=>setDay(e.target.value);
+$("prevD").onclick=()=>setDay(addDays(day,-1));
+$("nextD").onclick=()=>setDay(addDays(day,1));
+
+// ajustes
+$("aS").innerHTML=SECS.filter(s=>s[0]!=="fav").map(s=>`<option value="${s[0]}">${s[1]}</option>`).join("");
+function lst(){
+  $("lst").innerHTML=all().map(p=>`<li><label><input type="checkbox" data-h="${esc(p[0])}" ${hidden.has(p[0])?"":"checked"}><span>${esc(p[1])} <small class="bd">${esc(SECS.find(s=>s[0]===p[2])[1])}</small></span></label>${p[0].startsWith("c_")?`<button class="ib" data-d="${esc(p[0])}" aria-label="Borrar">🗑</button>`:""}</li>`).join("");
+}
+$("cfg").onclick=()=>{lst();$("aMsg").textContent="";$("dlg").showModal()};
+$("dlgX").onclick=()=>{$("dlg").close();render()};
+$("dlg").addEventListener("close",render);
+$("lst").addEventListener("change",e=>{const id=e.target.dataset.h;if(!id)return;e.target.checked?hidden.delete(id):hidden.add(id);W("hidden",[...hidden])});
+$("lst").addEventListener("click",e=>{const id=e.target.closest("[data-d]")?.dataset.d;if(!id)return;custom=custom.filter(p=>p[0]!==id);W("custom",custom);lst()});
+$("aAdd").onclick=async()=>{
+  const n=$("aN").value.trim(),k=$("aK").value.trim(),c=$("aC").value.trim().toLowerCase()||"ar";
+  if(!n||!k){$("aMsg").textContent="Poné un nombre y un código o link.";return}
+  let p;
+  if(/^https?:\/\//.test(k)){
+    const m=k.match(/kiosko\.net\/\d{4}\/\d\d\/\d\d\/([a-z]+)\/([^/.]+)\./);
+    p=m?["c_"+Date.now(),n,$("aS").value,m[1],[m[2]],$("aT").value,""]:["c_"+Date.now(),n,$("aS").value,"url",[k],"d",""];
+  }else p=["c_"+Date.now(),n,$("aS").value,c,[k.replace(/\.\d+\.jpg$/,"")],$("aT").value,""];
+  $("aMsg").textContent="Probando…";
+  const r=await resolve(p,today);
+  custom.push(p);W("custom",custom);lst();
+  $("aMsg").textContent=r?"Agregado. Se encontró tapa del "+fmt(r.date)+".":"Agregado, pero no encontré tapa en los últimos días: revisá el código.";
+  $("aN").value=$("aK").value="";
+};
+$("rst").onclick=()=>{hidden=new Set();W("hidden",[]);cache={};W("cache",{});lst();$("aMsg").textContent="Lista restaurada (tus agregados se mantienen)."};
+
+// al volver a la app al otro día, salta a hoy
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){const t=ymd(new Date());if(t!==today)location.reload()}});
+render();
+}
+</script>
+</body>
+</html>
