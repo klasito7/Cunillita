@@ -1,0 +1,34 @@
+{
+ "motogp": {
+  "n": "MotoGP.com",
+  "s": "motor",
+  "url": "https://www.motogp.com/es/news",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "motociclismo-web": {
+  "n": "Motociclismo (web)",
+  "s": "motor",
+  "url": "https://www.motociclismo.es/competicion/motogp/",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "motorsport-motogp": {
+  "n": "Motorsport MotoGP",
+  "s": "motor",
+  "url": "https://lat.motorsport.com/motogp/news/",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "solomoto-web": {
+  "n": "Solo Moto (web)",
+  "s": "motor",
+  "url": "https://www.solomoto.es/",
+  "dias": [
+   "2026-11-27"
+  ]
+ }
+}

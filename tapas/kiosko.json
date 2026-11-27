@@ -1,0 +1,112 @@
+{
+ "fecha": "2026-11-27",
+ "items": {
+  "clarin": {
+   "code": "ar_clarin",
+   "date": "2026-11-26"
+  },
+  "nacion": {
+   "code": "nacion",
+   "date": "2026-11-27"
+  },
+  "cronista": {
+   "code": "ar_cronista",
+   "date": "2026-11-26"
+  },
+  "voz": {
+   "code": "ar_voz_interior",
+   "date": "2026-11-27"
+  },
+  "rionegro": {
+   "code": "ar_rio_negro",
+   "date": "2026-11-27"
+  },
+  "ole": {
+   "code": "ole",
+   "date": "2026-11-27"
+  },
+  "marca": {
+   "code": "marca",
+   "date": "2026-11-27"
+  },
+  "as": {
+   "code": "as",
+   "date": "2026-11-27"
+  },
+  "mdep": {
+   "code": "mundodeportivo",
+   "date": "2026-11-27"
+  },
+  "sport": {
+   "code": "sport",
+   "date": "2026-11-27"
+  },
+  "gazz": {
+   "code": "gazzetta_sport",
+   "date": "2026-11-27"
+  },
+  "cdsport": {
+   "code": "corriere_sport",
+   "date": "2026-11-27"
+  },
+  "abola": {
+   "code": "a_bola",
+   "date": "2026-11-27"
+  },
+  "elpais": {
+   "code": "elpais",
+   "date": "2026-11-27"
+  },
+  "elmundo": {
+   "code": "elmundo",
+   "date": "2026-11-27"
+  },
+  "nyt": {
+   "code": "newyork_times",
+   "date": "2026-11-27"
+  },
+  "wsj": {
+   "code": "wsj",
+   "date": "2026-11-27"
+  },
+  "wapo": {
+   "code": "washington_post",
+   "date": "2026-11-27"
+  },
+  "cdsera": {
+   "code": "corriere_della_sera",
+   "date": "2026-11-27"
+  }
+ },
+ "sin_tapa": [
+  "ambito",
+  "andes",
+  "autosprint",
+  "capital",
+  "caras",
+  "cronica",
+  "economist",
+  "eldia",
+  "folha",
+  "globo",
+  "grafico",
+  "guardian",
+  "lance",
+  "lemonde",
+  "lequipe",
+  "motociclismo",
+  "motojournal",
+  "motosprint",
+  "natgeo",
+  "newyorker",
+  "noticias",
+  "p12",
+  "perfil",
+  "popular",
+  "prensa",
+  "record",
+  "solomoto",
+  "tiempo",
+  "time"
+ ]
+}
