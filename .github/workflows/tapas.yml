@@ -1,0 +1,42 @@
+name: Tapas del día
+
+on:
+  schedule:
+    # 6:10, 9:10 y 13:10 hora argentina
+    - cron: "10 9,12,16 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - fuentes.json
+      - catalogo.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tapas
+  cancel-in-progress: false
+
+jobs:
+  tapas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar navegador
+        run: |
+          pip install playwright==1.47.0
+          python -m playwright install --with-deps chromium
+      - name: Buscar tapas
+        run: python scripts/tapas.py
+      - name: Guardar
+        run: |
+          git config user.name "cunillita-bot"
+          git config user.email "cunillita-bot@users.noreply.github.com"
+          git add tapas
+          git diff --cached --quiet || git commit -m "Tapas del $(TZ=America/Argentina/Buenos_Aires date +%F)"
+          git pull --rebase -q || true
+          git push
