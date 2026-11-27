@@ -1,0 +1,753 @@
+{
+ "fecha": "2026-11-27",
+ "paises": {
+  "ar": [
+   {
+    "k": "ar_clarin",
+    "n": "Clarín"
+   },
+   {
+    "k": "ar_hoy",
+    "n": "Diario Hoy"
+   },
+   {
+    "k": "la_capital",
+    "n": "Diario La Capital - Mar del Plata"
+   },
+   {
+    "k": "ar_ancasti",
+    "n": "El Ancasti"
+   },
+   {
+    "k": "ar_chubut",
+    "n": "El Chubut"
+   },
+   {
+    "k": "ar_cronista",
+    "n": "El Cronista Comercial"
+   },
+   {
+    "k": "ar_capital_rosario",
+    "n": "La Capital - Rosario"
+   },
+   {
+    "k": "nacion",
+    "n": "La Nación"
+   },
+   {
+    "k": "voz_chaco",
+    "n": "La Voz del Chaco"
+   },
+   {
+    "k": "ar_voz_interior",
+    "n": "La Voz del Interior"
+   },
+   {
+    "k": "ole",
+    "n": "Olé"
+   },
+   {
+    "k": "ar_rio_negro",
+    "n": "Rio Negro"
+   },
+   {
+    "k": "tiempo_argentino",
+    "n": "Tiempo Argentino"
+   }
+  ],
+  "es": [
+   {
+    "k": "abc",
+    "n": "ABC"
+   },
+   {
+    "k": "as",
+    "n": "As"
+   },
+   {
+    "k": "atlantico_diario",
+    "n": "Atlántico Diario"
+   },
+   {
+    "k": "canarias7",
+    "n": "Canarias 7"
+   },
+   {
+    "k": "5dias",
+    "n": "Cinco Días"
+   },
+   {
+    "k": "diari_tarragona",
+    "n": "Diari de Tarragona"
+   },
+   {
+    "k": "diario_mallorca",
+    "n": "Diario de Mallorca"
+   },
+   {
+    "k": "diario_navarra",
+    "n": "Diario de Navarra"
+   },
+   {
+    "k": "altoaragon",
+    "n": "Diario del AltoAragón"
+   },
+   {
+    "k": "diario_vasco",
+    "n": "Diario Vasco"
+   },
+   {
+    "k": "elperiodico",
+    "n": "El"
+   },
+   {
+    "k": "elperiodico_aragon",
+    "n": "El  de Aragón"
+   },
+   {
+    "k": "elperiodico_cat",
+    "n": "El  de Catalunya"
+   },
+   {
+    "k": "elperiodico_extremadura",
+    "n": "El  de Extremadura"
+   },
+   {
+    "k": "elperiodico_mediterraneo",
+    "n": "El  Mediterraneo"
+   },
+   {
+    "k": "elcorreo",
+    "n": "El Correo"
+   },
+   {
+    "k": "diario_montanes",
+    "n": "El Diario Montañés"
+   },
+   {
+    "k": "eldia_valladolid",
+    "n": "El Día de Valladolid"
+   },
+   {
+    "k": "eleconomista",
+    "n": "El Economista"
+   },
+   {
+    "k": "elmundo",
+    "n": "El Mundo"
+   },
+   {
+    "k": "mundodeportivo",
+    "n": "El Mundo Deportivo"
+   },
+   {
+    "k": "elpais",
+    "n": "El País"
+   },
+   {
+    "k": "expansion",
+    "n": "Expansión"
+   },
+   {
+    "k": "farovigo",
+    "n": "Faro de Vigo"
+   },
+   {
+    "k": "heraldo_aragon",
+    "n": "Heraldo de Aragón"
+   },
+   {
+    "k": "lanuevaespana",
+    "n": "La Nueva España"
+   },
+   {
+    "k": "larazon",
+    "n": "La Razón"
+   },
+   {
+    "k": "laregion",
+    "n": "La Región de Ourense"
+   },
+   {
+    "k": "lavanguardia",
+    "n": "La Vanguardia"
+   },
+   {
+    "k": "lavanguardia_cat",
+    "n": "La Vanguardia"
+   },
+   {
+    "k": "vozgalicia",
+    "n": "La Voz de Galicia"
+   },
+   {
+    "k": "levante",
+    "n": "Levante"
+   },
+   {
+    "k": "marca",
+    "n": "Marca"
+   },
+   {
+    "k": "mundodeportivo_atletico",
+    "n": "Mundo Atlético"
+   },
+   {
+    "k": "mundodeportivo_bizkaia",
+    "n": "Mundo Deportivo Bizkaia"
+   },
+   {
+    "k": "mundodeportivo_gipuzkoa",
+    "n": "Mundo Deportivo Gipuzkoa"
+   },
+   {
+    "k": "nortecastilla_valladolid",
+    "n": "Norte de Castilla - Valladolid"
+   },
+   {
+    "k": "nos_diario",
+    "n": "Nòs Diario"
+   },
+   {
+    "k": "sport",
+    "n": "Sport"
+   }
+  ],
+  "it": [
+   {
+    "k": "corriere_della_sera",
+    "n": "Corriere della Sera"
+   },
+   {
+    "k": "corriere_sport",
+    "n": "Corriere dello Sport"
+   },
+   {
+    "k": "sole24ore",
+    "n": "Il Sole 24 ORE"
+   },
+   {
+    "k": "l_economia",
+    "n": "L'Economia"
+   },
+   {
+    "k": "gazzetta_mezzogiorno",
+    "n": "La Gazzetta del Mezzogiorno"
+   },
+   {
+    "k": "gazzetta_sport",
+    "n": "La Gazzetta dello Sport"
+   },
+   {
+    "k": "stampa",
+    "n": "La Stampa"
+   },
+   {
+    "k": "milano_finanza",
+    "n": "Milano Finanza"
+   }
+  ],
+  "fr": [
+   {
+    "k": "berryrepublicain",
+    "n": "Berry Republicain"
+   },
+   {
+    "k": "charentelibre",
+    "n": "Charente Libre"
+   },
+   {
+    "k": "corsematin",
+    "n": "Corse-Matin"
+   },
+   {
+    "k": "courrierpicard",
+    "n": "Courrier Picard"
+   },
+   {
+    "k": "alsace",
+    "n": "Journal L'Alsace"
+   },
+   {
+    "k": "ardennais",
+    "n": "L'Ardenais"
+   },
+   {
+    "k": "echo",
+    "n": "L'Echo de la Haute-Vienne"
+   },
+   {
+    "k": "eclairpyrenees",
+    "n": "L'Eclair des Pyrénées"
+   },
+   {
+    "k": "l_equip",
+    "n": "L'Equipe"
+   },
+   {
+    "k": "estrepublicain",
+    "n": "L'Est Republicain"
+   },
+   {
+    "k": "l_express",
+    "n": "L'Express"
+   },
+   {
+    "k": "union",
+    "n": "L'Union"
+   },
+   {
+    "k": "lyonnerepublicaine",
+    "n": "L'Yonne-Républicaine"
+   },
+   {
+    "k": "lacroix",
+    "n": "La Croix"
+   },
+   {
+    "k": "depeche",
+    "n": "La Dépêche du Midi"
+   },
+   {
+    "k": "marseillaise",
+    "n": "La Marseillaise"
+   },
+   {
+    "k": "montagne",
+    "n": "La Montagne"
+   },
+   {
+    "k": "nouvellerepublique",
+    "n": "La Nouvelle Republique"
+   },
+   {
+    "k": "provence",
+    "n": "La Provence"
+   },
+   {
+    "k": "republiquepyrenees",
+    "n": "La République des Pyrénées"
+   },
+   {
+    "k": "tribune",
+    "n": "La Tribune"
+   },
+   {
+    "k": "voixdunord",
+    "n": "La Voix du Nord"
+   },
+   {
+    "k": "dauphine",
+    "n": "Le Dauphiné Libéré"
+   },
+   {
+    "k": "mainelibre",
+    "n": "Le Maine Libre"
+   },
+   {
+    "k": "parisien",
+    "n": "Le Parisien"
+   },
+   {
+    "k": "dna",
+    "n": "Les Dernières Nouvelles d'Alsace"
+   },
+   {
+    "k": "echos",
+    "n": "Les Echos"
+   },
+   {
+    "k": "midilibre",
+    "n": "Midi Libre"
+   },
+   {
+    "k": "nordeclair",
+    "n": "Nord Éclair"
+   },
+   {
+    "k": "ouestfrance",
+    "n": "Ouest France"
+   },
+   {
+    "k": "parisnormandie",
+    "n": "Paris Normandie"
+   },
+   {
+    "k": "sudouest",
+    "n": "Sud Ouest"
+   },
+   {
+    "k": "telegramme",
+    "n": "Télégramme"
+   }
+  ],
+  "us": [
+   {
+    "k": "arizona_daily_star",
+    "n": "Arizona Daily Star"
+   },
+   {
+    "k": "arizona_republic",
+    "n": "Arizona Republic News"
+   },
+   {
+    "k": "boston_globe",
+    "n": "Boston Globe"
+   },
+   {
+    "k": "chicago_sun_times",
+    "n": "Chicago Sun-Times"
+   },
+   {
+    "k": "chicago_tribune",
+    "n": "Chicago Tribune"
+   },
+   {
+    "k": "ny_daily_news",
+    "n": "Daily News - New York"
+   },
+   {
+    "k": "eldiario",
+    "n": "El Diario NY"
+   },
+   {
+    "k": "houston_chronicle",
+    "n": "Houston Chronicle"
+   },
+   {
+    "k": "laopinion",
+    "n": "La Opinión"
+   },
+   {
+    "k": "latimes",
+    "n": "Los Angeles Times"
+   },
+   {
+    "k": "newyork_times",
+    "n": "New York Times"
+   },
+   {
+    "k": "newsday",
+    "n": "Newsday"
+   },
+   {
+    "k": "philadelphia_inquirer",
+    "n": "Philadelphia Inquirer"
+   },
+   {
+    "k": "pittsburgh_post_gazette",
+    "n": "Pittsburgh Post-Gazette"
+   },
+   {
+    "k": "sf_chronicle",
+    "n": "San Francisco Chronicle"
+   },
+   {
+    "k": "mercure_news",
+    "n": "San Jose Mercury News"
+   },
+   {
+    "k": "st_louis_post",
+    "n": "St. Louis Post-Dispatch"
+   },
+   {
+    "k": "star_tribune",
+    "n": "Star Tribune"
+   },
+   {
+    "k": "starledger",
+    "n": "Star-Ledger"
+   },
+   {
+    "k": "tampa_bay_times",
+    "n": "Tampa Bay Times"
+   },
+   {
+    "k": "atlanta_journal_conts",
+    "n": "The Atlanta Journal-Constitution"
+   },
+   {
+    "k": "gazette",
+    "n": "The Gazette"
+   },
+   {
+    "k": "orange_register",
+    "n": "The Orange County Register"
+   },
+   {
+    "k": "oregonian",
+    "n": "The Oregonian"
+   },
+   {
+    "k": "plain_dealer",
+    "n": "The Plain Dealer"
+   },
+   {
+    "k": "union_tribune",
+    "n": "The San Diego Union-Tribune"
+   },
+   {
+    "k": "washington_post",
+    "n": "The Washington Post"
+   },
+   {
+    "k": "times_daily",
+    "n": "Times Daily"
+   },
+   {
+    "k": "usa_today",
+    "n": "USA Today"
+   },
+   {
+    "k": "wsj",
+    "n": "Wall Street Journal"
+   }
+  ],
+  "uk": [
+   {
+    "k": "daily_express",
+    "n": "Daily Express"
+   },
+   {
+    "k": "daily_mail",
+    "n": "Daily Mail"
+   },
+   {
+    "k": "daily_star",
+    "n": "Daily Star"
+   },
+   {
+    "k": "daily_telegraph",
+    "n": "Daily Telegraph"
+   },
+   {
+    "k": "evening_standard",
+    "n": "Evening Standard"
+   },
+   {
+    "k": "the_independent",
+    "n": "The Independent"
+   },
+   {
+    "k": "observer",
+    "n": "The Observer"
+   },
+   {
+    "k": "scotsman",
+    "n": "The Scotsman"
+   },
+   {
+    "k": "western_mail",
+    "n": "Western Mail"
+   }
+  ],
+  "br": [
+   {
+    "k": "correio_braziliense",
+    "n": "Correio Braziliense"
+   },
+   {
+    "k": "correio_bahia",
+    "n": "Correio*"
+   },
+   {
+    "k": "br_atarde",
+    "n": "Diário A Tarde"
+   },
+   {
+    "k": "br_folha_spaulo",
+    "n": "Folha de São Paulo"
+   },
+   {
+    "k": "o_dia",
+    "n": "O Dia"
+   },
+   {
+    "k": "br_estado_spaulo",
+    "n": "O Estado de São Paulo"
+   }
+  ],
+  "pt": [
+   {
+    "k": "a_bola",
+    "n": "A Bola"
+   },
+   {
+    "k": "publico",
+    "n": "Público"
+   }
+  ],
+  "de": [
+   {
+    "k": "spiegel",
+    "n": "Der Spiegel"
+   },
+   {
+    "k": "tageszeitung",
+    "n": "Die Tageszeitung"
+   },
+   {
+    "k": "die_welt",
+    "n": "Die Welt"
+   },
+   {
+    "k": "stern",
+    "n": "Stern"
+   }
+  ],
+  "mx": [
+   {
+    "k": "mx_am",
+    "n": "Al Día A.M."
+   },
+   {
+    "k": "mx_diario_yucatan",
+    "n": "Diario de Yucatán"
+   },
+   {
+    "k": "mx_debate_culiacan",
+    "n": "El Debate de Culiacán"
+   },
+   {
+    "k": "mx_debate_mochis",
+    "n": "El Debate de Los Mochis"
+   },
+   {
+    "k": "mx_eleconomista",
+    "n": "El Economista"
+   },
+   {
+    "k": "mx_financiero",
+    "n": "El Financiero"
+   },
+   {
+    "k": "mx_imparcial",
+    "n": "El Imparcial"
+   },
+   {
+    "k": "mx_informador",
+    "n": "El Informador"
+   },
+   {
+    "k": "mx_sol_durango",
+    "n": "El Sol de Durango"
+   },
+   {
+    "k": "mx_sol_mexico",
+    "n": "El Sol de México"
+   },
+   {
+    "k": "mx_sol_puebla",
+    "n": "El Sol de Puebla"
+   },
+   {
+    "k": "mx_sol_sinaloa",
+    "n": "El Sol de Sinaloa"
+   },
+   {
+    "k": "mx_universal",
+    "n": "El Universal"
+   },
+   {
+    "k": "mx_esto",
+    "n": "Esto"
+   },
+   {
+    "k": "mx_expreso",
+    "n": "Expreso"
+   },
+   {
+    "k": "mx_frontera",
+    "n": "Frontera"
+   },
+   {
+    "k": "mx_cronica_baja_cal",
+    "n": "La Crónica de Baja California"
+   },
+   {
+    "k": "mx_jornada",
+    "n": "La Jornada"
+   },
+   {
+    "k": "mx_laprensa",
+    "n": "La Prensa"
+   },
+   {
+    "k": "mx_razon",
+    "n": "La Razón"
+   },
+   {
+    "k": "mx_milenio",
+    "n": "Milenio"
+   },
+   {
+    "k": "mx_milenio_edomex",
+    "n": "Milenio - Estado de México"
+   },
+   {
+    "k": "mx_milenio_jalisco",
+    "n": "Milenio - Jalisco"
+   },
+   {
+    "k": "mx_milenio_laguna",
+    "n": "Milenio - Laguna"
+   },
+   {
+    "k": "mx_milenio_tamaulipas",
+    "n": "Milenio - Tamaulipas"
+   },
+   {
+    "k": "mx_milenio_hidalgo",
+    "n": "Milenio de Hidalgo"
+   },
+   {
+    "k": "mx_milenio_leon",
+    "n": "Milenio de León"
+   },
+   {
+    "k": "mx_milenio_monterrey",
+    "n": "Milenio de Monterrey"
+   },
+   {
+    "k": "mx_milenio_puebla",
+    "n": "Milenio de Puebla"
+   },
+   {
+    "k": "mx_reforma",
+    "n": "Reforma"
+   },
+   {
+    "k": "mx_vanguardia",
+    "n": "Vanguardia"
+   }
+  ],
+  "uy": [
+   {
+    "k": "uy_elpais",
+    "n": "El País"
+   },
+   {
+    "k": "uy_telegrafo",
+    "n": "El Telégrafo"
+   }
+  ],
+  "cl": [
+   {
+    "k": "cl_chanarcillo",
+    "n": "Diario Chañarcillo"
+   },
+   {
+    "k": "diario_concepcion",
+    "n": "Diario de Concepción"
+   },
+   {
+    "k": "cl_mercurio",
+    "n": "El Mercurio"
+   },
+   {
+    "k": "cl_tercera",
+    "n": "La Tercera"
+   }
+  ]
+ }
+}
