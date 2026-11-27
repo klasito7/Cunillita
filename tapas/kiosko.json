@@ -3,7 +3,7 @@
  "items": {
   "clarin": {
    "code": "ar_clarin",
-   "date": "2026-11-26"
+   "date": "2026-11-27"
   },
   "nacion": {
    "code": "nacion",
@@ -11,7 +11,7 @@
   },
   "cronista": {
    "code": "ar_cronista",
-   "date": "2026-11-26"
+   "date": "2026-11-27"
   },
   "hoy": {
    "code": "ar_hoy",
@@ -27,7 +27,7 @@
   },
   "capitalmdp": {
    "code": "la_capital",
-   "date": "2026-11-26"
+   "date": "2026-11-27"
   },
   "rionegro": {
    "code": "ar_rio_negro",
