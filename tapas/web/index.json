@@ -1,16 +1,56 @@
 {
- "motogp": {
-  "n": "MotoGP.com",
-  "s": "motor",
-  "url": "https://www.motogp.com/es/news",
+ "pagina12": {
+  "n": "Página/12",
+  "s": "ar",
+  "url": "https://www.pagina12.com.ar",
   "dias": [
    "2026-11-27"
   ]
  },
- "motociclismo-web": {
-  "n": "Motociclismo (web)",
+ "ambito": {
+  "n": "Ámbito",
+  "s": "ar",
+  "url": "https://www.ambito.com",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "perfil": {
+  "n": "Perfil",
+  "s": "ar",
+  "url": "https://www.perfil.com",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "cronica": {
+  "n": "Crónica",
+  "s": "ar",
+  "url": "https://www.cronica.com.ar",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "infobae": {
+  "n": "Infobae",
+  "s": "ar",
+  "url": "https://www.infobae.com",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "popular": {
+  "n": "Diario Popular",
+  "s": "ar",
+  "url": "https://www.diariopopular.com.ar",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "motogp": {
+  "n": "MotoGP.com",
   "s": "motor",
-  "url": "https://www.motociclismo.es/competicion/motogp/",
+  "url": "https://www.motogp.com/es/news",
   "dias": [
    "2026-11-27"
   ]
@@ -27,6 +67,22 @@
   "n": "Marca MotoGP",
   "s": "motor",
   "url": "https://www.marca.com/motor/motogp.html",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "noticias": {
+  "n": "Noticias",
+  "s": "rev",
+  "url": "https://noticias.perfil.com",
+  "dias": [
+   "2026-11-27"
+  ]
+ },
+ "caras": {
+  "n": "Caras",
+  "s": "rev",
+  "url": "https://caras.perfil.com",
   "dias": [
    "2026-11-27"
   ]
