@@ -147,6 +147,10 @@ async def captura(ctx, f):
             except Exception:
                 pass
         await page.add_style_tag(content=OCULTAR)
+        # esconde carteles flotantes (ediciones, publicidad, avisos) que tapan la página
+        await page.evaluate("""() => { for (const e of document.querySelectorAll('body *')) {
+            const cs = getComputedStyle(e); if (cs.position !== 'fixed' && cs.position !== 'sticky') continue;
+            const r = e.getBoundingClientRect(); if (r.top > 70 || r.height > innerHeight * 0.5) e.style.setProperty('display','none','important'); } }""")
         await page.evaluate("window.scrollTo(0,0)")
         await page.wait_for_timeout(1500)
         await page.screenshot(path=str(destino), type="jpeg", quality=72)

@@ -1,7 +1,16 @@
 [
-  {"id":"motogp","n":"MotoGP.com","s":"motor","url":"https://www.motogp.com/es/news"},
-  {"id":"motociclismo-web","n":"Motociclismo (web)","s":"motor","url":"https://www.motociclismo.es/competicion/motogp/"},
-  {"id":"motorsport-motogp","n":"Motorsport MotoGP","s":"motor","url":"https://lat.motorsport.com/motogp/news/"},
-  {"id":"marca-motogp","n":"Marca MotoGP","s":"motor","url":"https://www.marca.com/motor/motogp.html"},
-  {"id":"as-motogp","n":"AS MotoGP","s":"motor","url":"https://as.com/motor/motogp/"}
+  {"id": "pagina12", "n": "Página/12", "s": "ar", "url": "https://www.pagina12.com.ar"},
+  {"id": "ambito", "n": "Ámbito", "s": "ar", "url": "https://www.ambito.com"},
+  {"id": "perfil", "n": "Perfil", "s": "ar", "url": "https://www.perfil.com"},
+  {"id": "cronica", "n": "Crónica", "s": "ar", "url": "https://www.cronica.com.ar"},
+  {"id": "infobae", "n": "Infobae", "s": "ar", "url": "https://www.infobae.com"},
+  {"id": "popular", "n": "Diario Popular", "s": "ar", "url": "https://www.diariopopular.com.ar"},
+  {"id": "motogp", "n": "MotoGP.com", "s": "motor", "url": "https://www.motogp.com/es/news"},
+  {"id": "motociclismo-web", "n": "Motociclismo", "s": "motor", "url": "https://www.motociclismo.es/competicion/motogp/"},
+  {"id": "motorsport-motogp", "n": "Motorsport MotoGP", "s": "motor", "url": "https://lat.motorsport.com/motogp/news/"},
+  {"id": "marca-motogp", "n": "Marca MotoGP", "s": "motor", "url": "https://www.marca.com/motor/motogp.html"},
+  {"id": "ole-motores", "n": "Olé Motores", "s": "motor", "url": "https://www.ole.com.ar/motores"},
+  {"id": "noticias", "n": "Noticias", "s": "rev", "url": "https://noticias.perfil.com"},
+  {"id": "caras", "n": "Caras", "s": "rev", "url": "https://caras.perfil.com"},
+  {"id": "grafico", "n": "El Gráfico", "s": "rev", "url": "https://www.elgrafico.com.ar"}
 ]
