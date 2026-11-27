@@ -2,5 +2,6 @@
   {"id":"motogp","n":"MotoGP.com","s":"motor","url":"https://www.motogp.com/es/news"},
   {"id":"motociclismo-web","n":"Motociclismo (web)","s":"motor","url":"https://www.motociclismo.es/competicion/motogp/"},
   {"id":"motorsport-motogp","n":"Motorsport MotoGP","s":"motor","url":"https://lat.motorsport.com/motogp/news/"},
-  {"id":"solomoto-web","n":"Solo Moto (web)","s":"motor","url":"https://www.solomoto.es/"}
+  {"id":"marca-motogp","n":"Marca MotoGP","s":"motor","url":"https://www.marca.com/motor/motogp.html"},
+  {"id":"as-motogp","n":"AS MotoGP","s":"motor","url":"https://as.com/motor/motogp/"}
 ]

@@ -188,6 +188,10 @@ code{background:var(--k2);padding:1px 5px;border-radius:4px;overflow-wrap:anywhe
   <h3>Qué se muestra</h3>
   <p>Destildá lo que no quieras ver.</p>
   <ul class="lst" id="lst"></ul>
+  <h3>Buscar en kiosko.net</h3>
+  <p>Todo lo que el robot encontró hoy en kiosko.net. Elegí la sección arriba en "Agregar" y tocá ＋.</p>
+  <div class="row"><input id="kq" placeholder="Buscar (ej. moto, revista, gráfico)"><select id="kc"></select></div>
+  <ul class="lst" id="kres"></ul>
   <h3>Agregar una revista o diario de kiosko.net</h3>
   <p>Buscala en <b>es.kiosko.net</b>, abrila y copiá el link de la página (termina en <code>.html</code>) o el de la imagen de la tapa. Pegalo acá.</p>
   <div class="row"><input id="aN" placeholder="Nombre (ej. Motosprint)"><select id="aS"></select></div>
@@ -358,8 +362,23 @@ const secOpts=()=>SECS().filter(s=>s[0]!=="fav"&&s[0]!=="fig").map(s=>`<option v
 function lst(){const all=CAT.tapas.concat(Object.entries(WJ).map(([id,w])=>({id:"w_"+id,n:w.n+" (web)",s:w.s})),custom);
   const nm=Object.fromEntries(SECS());
   $("lst").innerHTML=all.map(p=>`<li><label><input type="checkbox" data-h="${esc(p.id)}" ${hidden.has(p.id)?"":"checked"}><span>${esc(p.n)} <small class="bd">${esc(nm[p.s]||p.s)}</small></span></label>${p.id.startsWith("c_")?`<button class="ib" data-d="${esc(p.id)}" aria-label="Borrar">🗑</button>`:""}</li>`).join("");
-  $("aS").innerHTML=$("wS").innerHTML=secOpts();}
-$("cfg").onclick=()=>{lst();$("kName").value=S("kname")||"";$("kColor").value=S("kcolor")||"";$("aMsg").textContent=$("wMsg").textContent="";$("dlg").showModal()};
+  const a=$("aS").value,w=$("wS").value;$("aS").innerHTML=$("wS").innerHTML=secOpts();if(a)$("aS").value=a;if(w)$("wS").value=w;}
+let DISP=null;
+const PN={ar:"Argentina",es:"España",it:"Italia",fr:"Francia",us:"EE. UU.",uk:"Reino Unido",br:"Brasil",pt:"Portugal",de:"Alemania",mx:"México",uy:"Uruguay",cl:"Chile"};
+async function kSearch(){
+  if(!DISP){DISP=await getJ("tapas/disponibles.json");const ps=Object.keys(DISP?.paises||{});$("kc").innerHTML=`<option value="">Todos los países</option>`+ps.map(c=>`<option value="${esc(c)}">${esc(PN[c]||c)}</option>`).join("")}
+  if(!DISP){$("kres").innerHTML=`<li>Todavía no hay lista. Aparece después de que corra el robot.</li>`;return}
+  const qq=$("kq").value.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""),cc=$("kc").value;
+  const have=new Set([...CAT.tapas,...custom].filter(p=>p.k).map(p=>p.c+"/"+p.k[0]));
+  const res=[];for(const [c,arr] of Object.entries(DISP.paises))if(!cc||c===cc)for(const x of arr){
+    const h=(x.n+" "+x.k).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");if(!qq||h.includes(qq))res.push([c,x])}
+  $("kres").innerHTML=res.slice(0,80).map(([c,x])=>`<li><span style="flex:1">${esc(x.n)} <small class="bd">${esc(PN[c]||c)}</small></span>${have.has(c+"/"+x.k)?'<span class="bd">ya está</span>':`<button class="ib" data-kc="${esc(c)}" data-kk="${esc(x.k)}" data-kn="${esc(x.n)}" aria-label="Agregar">＋</button>`}</li>`).join("")||"<li>Nada con ese nombre.</li>";
+}
+$("kq").oninput=kSearch;$("kc").onchange=kSearch;
+$("kres").addEventListener("click",e=>{const b=e.target.closest("[data-kk]");if(!b)return;
+  custom.push({id:"c_"+Date.now(),n:b.dataset.kn,s:$("aS").value,c:b.dataset.kc,k:[b.dataset.kk],t:"m"});W("custom",custom);
+  b.outerHTML='<span class="bd">agregado ✓</span>';lst()});
+$("cfg").onclick=()=>{lst();kSearch();$("kName").value=S("kname")||"";$("kColor").value=S("kcolor")||"";$("aMsg").textContent=$("wMsg").textContent="";$("dlg").showModal()};
 $("dlgX").onclick=()=>$("dlg").close();
 $("dlg").addEventListener("close",render);
 $("kName").oninput=e=>{W("kname",e.target.value.trim()||null);look()};
