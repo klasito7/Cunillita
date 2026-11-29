@@ -141,10 +141,29 @@ def desde_portada(url, portada, previos):
         if not fecha:
             t = re.search(r'<time[^>]+datetime=["\']([^"\']+)', pag)
             fecha = t.group(1) if t else None
+        if not fecha and (meta(pag, "og:type") or "").lower() != "article":
+            continue  # menús y secciones, no notas
         out.append({"titulo": limpiar(titulo, 200), "resumen": limpiar(meta(pag, "og:description", "description", "twitter:description")),
                     "link": href, "img": meta(pag, "og:image", "twitter:image"), "fecha": fecha, "medio": None, "autor": meta(pag, "author")})
         time.sleep(0.4)
     return out
+
+
+def completar(n, previo):
+    """Si la nota no trae foto o bajada, las saca de la página (una sola vez)."""
+    if n.get("img") and n.get("resumen"):
+        return
+    if previo.get("completada"):
+        n["img"] = n.get("img") or previo.get("img")
+        n["resumen"] = n.get("resumen") or previo.get("resumen")
+        return
+    try:
+        pag, _ = bajar(n["link"], 600_000)
+        n["img"] = n.get("img") or meta(pag, "og:image", "twitter:image")
+        n["resumen"] = n.get("resumen") or limpiar(meta(pag, "og:description", "description", "twitter:description"))
+    except Exception:
+        pass
+    n["completada"] = True
 
 
 def norm_fecha(f, primera_vez):
@@ -208,9 +227,12 @@ def main():
             if clave in titulos:
                 continue
             titulos.add(clave)
+            if not f.get("google"):
+                completar(n, vieja)
             items[n["link"]] = {"id": nid(n["link"]), "fuente": f["id"], "s": f["s"], "titulo": n["titulo"],
                                 "resumen": n.get("resumen") or "", "link": n["link"], "img": n.get("img"),
-                                "fecha": fecha, "visto": visto, "medio": n.get("medio"), "autor": n.get("autor")}
+                                "fecha": fecha, "visto": visto, "medio": n.get("medio"), "autor": n.get("autor"),
+                                "completada": n.get("completada") or vieja.get("completada")}
         print(f["id"], estado[f["id"]])
     # conserva notas recientes de fuentes que hoy fallaron
     for link, it in previos.items():
