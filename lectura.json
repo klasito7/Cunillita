@@ -10,10 +10,7 @@
      "feeds": ["https://www.421.news/es/rss/", "https://www.421.news/rss/"]},
     {"id": "muyfuerte", "n": "Muy Fuerte", "s": "noticias", "url": "https://www.muyfuerte.com/"},
     {"id": "velez-gn", "n": "Vélez en los medios", "s": "velez", "google": "\"Vélez Sarsfield\" OR \"El Fortín\" Vélez"},
-    {"id": "velez-oficial", "n": "Vélez (oficial)", "s": "velez", "url": "https://www.velez.com.ar/"},
     {"id": "diariosur", "n": "El Diario Sur", "s": "local", "url": "https://www.eldiariosur.com/"},
-    {"id": "municipio", "n": "Municipio de Esteban Echeverría", "s": "local", "url": "https://www.estebanecheverria.gob.ar/",
-     "feeds": ["https://www.estebanecheverria.gob.ar/feed/"]},
     {"id": "echeverria-gn", "n": "Echeverría en los medios", "s": "local", "google": "\"Monte Grande\" OR \"Esteban Echeverría\" OR \"El Jagüel\" OR \"Luis Guillón\""}
   ]
 }
