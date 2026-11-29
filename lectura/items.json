@@ -1,5 +1,5 @@
 {
-"generado": "2026-11-29T02:36:04.269492+00:00",
+"generado": "2026-11-29T02:40:29.104300+00:00",
 "secciones": [
 [
 "revistas",
@@ -43,14 +43,6 @@
 "modo": "google news",
 "cuantas": 40
 },
-"velez-oficial": {
-"n": "Vélez (oficial)",
-"s": "velez",
-"url": "https://www.velez.com.ar/",
-"ok": true,
-"modo": "portada",
-"cuantas": 12
-},
 "diariosur": {
 "n": "El Diario Sur",
 "s": "local",
@@ -58,14 +50,6 @@
 "ok": true,
 "modo": "rss https://www.eldiariosur.com/feed.xml",
 "cuantas": 40
-},
-"municipio": {
-"n": "Municipio de Esteban Echeverría",
-"s": "local",
-"url": "https://www.estebanecheverria.gob.ar/",
-"ok": false,
-"modo": "portada",
-"cuantas": 0
 },
 "echeverria-gn": {
 "n": "Echeverría en los medios",
@@ -77,160 +61,6 @@
 }
 },
 "items": [
-{
-"id": "a79f8bcec798",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Formativo y Recreativo",
-"resumen": "",
-"link": "https://www.velez.com.ar/campus/formativo-recreativo-acerca-del-area",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "156666d9c1f5",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Ligas Competitivas",
-"resumen": "",
-"link": "https://www.velez.com.ar/campus/ligas-competitivas-acerca-del-area",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "9e054e739677",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Torneos Mayores",
-"resumen": "",
-"link": "https://www.velez.com.ar/campus/disposiciones-torneos-internos-de-futbol-mayor",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "abcb839f8634",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Campus Invierno-Verano",
-"resumen": "",
-"link": "https://www.velez.com.ar/campus/campus-futbol-invierno-verano",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "83a28cfa5ea2",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Alquiler Canchas",
-"resumen": "",
-"link": "https://www.velez.com.ar/campus/alquiler-canchas-campus",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "114956b85d95",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Nivel Secundario",
-"resumen": "",
-"link": "https://www.velez.com.ar/instituto/nivel-secundario",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "3ec316a6f01c",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Cuarta División",
-"resumen": "Sitio Web Oficial del Club Atlético Vélez Sarsfield. Disciplinas deportivas y actividades culturales: Fútbol, Básquet, Voley, Hockey, Atletismo. Noticias, fotos, videos, datos, estadísticas del torneo de fútbol y eventos. Desarrollado por Naxela.net - Pasión por los colores",
-"link": "https://www.velez.com.ar/futbol/amateur/divisiones/4ta",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "5c1a3a29f0d6",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Quinta División",
-"resumen": "Sitio Web Oficial del Club Atlético Vélez Sarsfield. Disciplinas deportivas y actividades culturales: Fútbol, Básquet, Voley, Hockey, Atletismo. Noticias, fotos, videos, datos, estadísticas del torneo de fútbol y eventos. Desarrollado por Naxela.net - Pasión por los colores",
-"link": "https://www.velez.com.ar/futbol/amateur/divisiones/5ta",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "54d859ef42d7",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Séptima División",
-"resumen": "Sitio Web Oficial del Club Atlético Vélez Sarsfield. Disciplinas deportivas y actividades culturales: Fútbol, Básquet, Voley, Hockey, Atletismo. Noticias, fotos, videos, datos, estadísticas del torneo de fútbol y eventos. Desarrollado por Naxela.net - Pasión por los colores",
-"link": "https://www.velez.com.ar/futbol/amateur/divisiones/7ma",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "993a41a0820d",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Octava División",
-"resumen": "Sitio Web Oficial del Club Atlético Vélez Sarsfield. Disciplinas deportivas y actividades culturales: Fútbol, Básquet, Voley, Hockey, Atletismo. Noticias, fotos, videos, datos, estadísticas del torneo de fútbol y eventos. Desarrollado por Naxela.net - Pasión por los colores",
-"link": "https://www.velez.com.ar/futbol/amateur/divisiones/8va",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
-{
-"id": "1d9bd5572ed5",
-"fuente": "velez-oficial",
-"s": "velez",
-"titulo": "Novena División",
-"resumen": "Sitio Web Oficial del Club Atlético Vélez Sarsfield. Disciplinas deportivas y actividades culturales: Fútbol, Básquet, Voley, Hockey, Atletismo. Noticias, fotos, videos, datos, estadísticas del torneo de fútbol y eventos. Desarrollado por Naxela.net - Pasión por los colores",
-"link": "https://www.velez.com.ar/futbol/amateur/divisiones/9na",
-"img": null,
-"fecha": "2026-11-29T02:30:14.598927+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": null,
-"completada": true
-},
 {
 "id": "e3ecb9cafff3",
 "fuente": "velez-gn",
@@ -396,20 +226,6 @@
 "fecha": "2026-11-29T01:42:27+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Diario Mendoza Today",
-"autor": null,
-"completada": null
-},
-{
-"id": "4d8bf0ba0291",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Independiente festejó en los penales y se clasificó a las semifinales del Clausura",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2plMEdSeFlISEVfRXNEaDJ3dnNtVUw0NlpZalloQmZEbTdWZzRqd0kxdUl0LUFweFduTTFBUS1ONlNzR1RVY1czdGJkSE82TWFsLVhLeXQyUmhrWUw4d1pIcTdnWnhqYXZNLVBDRHpiWE4tNWdqWnphLXY5eG5yWUFNSGlFZUxlZG12X1ZmaVNmVElzUDZjQTZndVNDZXM3RlE?oc=5",
-"img": null,
-"fecha": "2026-11-29T01:33:00+00:00",
-"visto": "2026-11-29T02:36:04.269492+00:00",
-"medio": "DeporTV",
 "autor": null,
 "completada": null
 },
@@ -591,6 +407,20 @@
 "img": null,
 "fecha": "2026-11-28T22:58:12+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
+"medio": "0264Noticias",
+"autor": null,
+"completada": null
+},
+{
+"id": "ce8271b66071",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Vélez e Independiente no se sacan ventajas y empatan sin goles en Liniers",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2ZjRGJka2l5WGNVZGVqc0RvVGkyZjlpZ2c2b3drU2NjM3J5bXJqcDJzQzlEaEVCNGZaNk01S3MtNnFfcU1CeGNMWnQ5V2lzMThLVU40WVZxNzd3dHY1LVZ0RFJrQVg5VzhPQ200SW1MYldFV3IyZklkUWh2WjV1MDhHM2FtemctVDZyaTRKcktYMkV2b3FYRG9PTmFLR1JsNW1pVGNzbDhIUkptak5wTUNZME5BS0dpYlB4Q1hxYURUV0kycjd4UzNyVVDSAdIBQVVfeXFMTjd2aWs1MjdCVDBta0k0bXFQMTlUTWEwd0dpMlhLYWttZHhuVDRFbjlLWGt5OENwcGNIYkNNNU1sWExnUG5oTUJ6QXhnMnVxaFNGcnpXQWlLek14YWRDWGgxRUZnakhreThnYVZBZ3BkQ2R1YXNJM3VjZDFUdG9FcFpZeGdZOUpFT3h4ZS12SkpqWkdyTkljaWhqaVNTU21FVTNDNmxGV1YyNDU1TmxueENCUkZkLUQ2V3Q0YzFOYTVmOGtqNHc4T0Vta0ZJUXc3UnJB?oc=5",
+"img": null,
+"fecha": "2026-11-28T22:58:12+00:00",
+"visto": "2026-11-29T02:40:29.104300+00:00",
 "medio": "0264Noticias",
 "autor": null,
 "completada": null
