@@ -1,5 +1,5 @@
 {
-"generado": "2026-11-29T02:30:14.598927+00:00",
+"generado": "2026-11-29T02:36:04.269492+00:00",
 "secciones": [
 [
 "revistas",
@@ -73,7 +73,7 @@
 "url": null,
 "ok": true,
 "modo": "google news",
-"cuantas": 37
+"cuantas": 27
 }
 },
 "items": [
@@ -88,7 +88,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "156666d9c1f5",
@@ -101,7 +102,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "9e054e739677",
@@ -114,7 +116,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "abcb839f8634",
@@ -127,7 +130,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "83a28cfa5ea2",
@@ -140,7 +144,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "114956b85d95",
@@ -153,7 +158,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "3ec316a6f01c",
@@ -166,7 +172,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "5c1a3a29f0d6",
@@ -179,7 +186,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "54d859ef42d7",
@@ -192,7 +200,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "993a41a0820d",
@@ -205,7 +214,8 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
 },
 {
 "id": "1d9bd5572ed5",
@@ -218,7 +228,64 @@
 "fecha": "2026-11-29T02:30:14.598927+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": true
+},
+{
+"id": "e3ecb9cafff3",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Independiente dio el batacazo, por penales dejó en el camino a Vélez Sarsfield",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaFpxeFRBaVcwUG5oUDRZNWkzSlE4VUZqM1VwYm90ZUJwVEZjbmdiSDk4c2dPV2ZRODhDUVZKQURGYzFxd3pnbXFiN296X3RiNVVvMXFtTk82dk9sN2p4Ml9PN1YxSjVqS2ZRS3FkQnlXZDRsaEtVSWtlVUJmd3E1UXFPY0dXTFFuQ01XdGFZazVIaGlGQWVrMXRmOA?oc=5",
+"img": null,
+"fecha": "2026-11-29T02:25:24+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "617 News",
+"autor": null,
+"completada": null
+},
+{
+"id": "29ca97ba1ca8",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "El uno por uno de Vélez en la derrota por penales contra Independiente",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalBXZUFGTDBzUERfV3lIaHM4aE5SdVNPd2VXUm1HUTZnbloxUk4wRXZxOExVTFJjanVWaE9zcVRhWlFqSW1MeWw1U20xYVRZcTA0YXh6VTRmTzgwTHZkT3phR0laaDJaUV9WcE5KOFJMd2NiVmxrdjhqOGxxN0VvSmhtQWtwVUVuMjk1dnVQNXRyMjU1cFE2ZVdPU3BKS294Vl82aE0xT27SAa4BQVVfeXFMT0U5dDRURU94U09uTWhSM2Z6SFhSTk1TaEFBRnRla1ZvMHBCaWZNLS0xTi1UQTRTcTV4MmJNQTVJc090d2xIQlJRVFhRZjlCbVBXWU1QQ3lTREpfa0JOWE1QVzRveVhPUG9RdGdoWk9GWG8wYm5nWW5MbFEtQ0lXU3hxS3NMYmlmX2RNRzNfcGpod05XRUszeEtBT1ZxTlR3bTd1VmtSM3c1ZUNOcGRR?oc=5",
+"img": null,
+"fecha": "2026-11-29T02:23:08+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "Olé",
+"autor": null,
+"completada": null
+},
+{
+"id": "fd34861ab776",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Por penales: Independiente venció a Vélez y es el primer clasificado a las semifinales del Clausura noviembre 2026",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3RCZ0YtTkVTdmJEUHpsSXF6dmhLRmtrYkFRSXBlSzlnRVYwTVZ6SVFLdDFrOGV4aUZMblJGUnhGOWFRT3ZHZzVZcFY1dEtuTUJKQUtvT25zYzRXMUV6NHRQUEppTTRmMzhKaUpYNzVWeWJ3VWppUUE1a0hqbEhHTzNtV2NXX0ZlaGtPOUVVUzhwX1pndGdFdnpLVTY0QVB1OExOYnJRZmJJOHRtZS1WUkhMTlRra3dGbHZVUzRuYkwzOUNIZ2Jycg?oc=5",
+"img": null,
+"fecha": "2026-11-29T02:20:21+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "Canal Showsport",
+"autor": null,
+"completada": null
+},
+{
+"id": "828ce916aa1c",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "La dramática tanda de penales que ganó Independiente para clasificar a las semifinales del Clausura: los tres tiros que falló Vélez",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLWJUS0dqdUFTbXVSYnJYRFlCd1J4LVg2a3hfb0l1Ui0zSjFXeVE0VDJpQ1B4emVuU3Vad0ZJZkpOYWVhUlVqNlZJcTVHaUpoendhVFpObnJQM2hQUkZoeFZVRGhCTXJ1M0psMl9ENW5zNC1Xd3NYX0pfcDhTNjk1a3lUUkF3LURLcXNkMGd6NHBwT0ZnWFlHOFFLYkpuVE04eXFLVDRBMDVESnI2NjdtR3hHRW5UMFNxVWZLLXNSTlJOVE52ODBpTWZqRGpDUTFTVUhscUxRV2czdzR4cUN2M2xyQy00bHR3ZHpoRUY0amREQXM5a2o4UFJBdlc1WFZwdDlz0gGeAkFVX3lxTE01VHFDNlN0eVNmcWxwcVhsX0NJSjBuLUlEQU5pQ1lBLUVoczZrSW1ZZHZjdk45NlVIaWNpTno1TmI4cV9VOG0wa2hhM0FtdUFIYk0xV3JHSHpUNlNoNHBfY2xIdktXZDdIWFZIbVhtYlFXMjlac1IySEtHUThvNmYyelA2MklieWc3Tk1TQ3RXX1ByeTR0Q3dYVnpqdTdfUFJrNUJKTFFDWjdvRnhFbE5URTNadGJweDd2THo4ZE1QZ2ZkWFlSX1hLUXRXakRwRlR0UnNUYWNmdmhQNDFOY0J6NTNZME83QnRQMjJJcWpKblE0WVBrNWUyNS16U1JBZVMzRVhWamMxeXNhOEZZN0V5MGdIaG1SZkxKUFVDcWc?oc=5",
+"img": null,
+"fecha": "2026-11-29T02:17:00+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "Infobae",
+"autor": null,
+"completada": null
 },
 {
 "id": "5830eea903e3",
@@ -231,7 +298,8 @@
 "fecha": "2026-11-29T01:58:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "La Caldera del Diablo",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "6a497190afa9",
@@ -244,7 +312,8 @@
 "fecha": "2026-11-29T01:55:52+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Olé",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "bba214473372",
@@ -257,7 +326,8 @@
 "fecha": "2026-11-29T01:55:50+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Olé",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "2127c8d3b528",
@@ -270,7 +340,8 @@
 "fecha": "2026-11-29T01:52:55+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "DSports",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "8c4db49a82fd",
@@ -283,7 +354,8 @@
 "fecha": "2026-11-29T01:47:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Análisis Digital",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "8e47be43f33a",
@@ -296,7 +368,8 @@
 "fecha": "2026-11-29T01:45:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Doble Amarilla",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "289642191b55",
@@ -309,7 +382,8 @@
 "fecha": "2026-11-29T01:44:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "La Nación",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "bec3293a6354",
@@ -322,7 +396,22 @@
 "fecha": "2026-11-29T01:42:27+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Diario Mendoza Today",
-"autor": null
+"autor": null,
+"completada": null
+},
+{
+"id": "4d8bf0ba0291",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Independiente festejó en los penales y se clasificó a las semifinales del Clausura",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2plMEdSeFlISEVfRXNEaDJ3dnNtVUw0NlpZalloQmZEbTdWZzRqd0kxdUl0LUFweFduTTFBUS1ONlNzR1RVY1czdGJkSE82TWFsLVhLeXQyUmhrWUw4d1pIcTdnWnhqYXZNLVBDRHpiWE4tNWdqWnphLXY5eG5yWUFNSGlFZUxlZG12X1ZmaVNmVElzUDZjQTZndVNDZXM3RlE?oc=5",
+"img": null,
+"fecha": "2026-11-29T01:33:00+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "DeporTV",
+"autor": null,
+"completada": null
 },
 {
 "id": "68750594d0cd",
@@ -335,7 +424,8 @@
 "fecha": "2026-11-29T01:17:44+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "DSports",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "16e5824a3716",
@@ -348,7 +438,8 @@
 "fecha": "2026-11-29T01:16:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Doble Amarilla",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "f44e40423311",
@@ -361,7 +452,8 @@
 "fecha": "2026-11-29T01:12:35+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "365Scores",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "34a5fe737264",
@@ -374,7 +466,8 @@
 "fecha": "2026-11-29T00:26:52+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Olé",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "2e030458e926",
@@ -387,33 +480,22 @@
 "fecha": "2026-11-28T23:56:44+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
-"id": "3550c7be5470",
+"id": "5122f5832080",
 "fuente": "velez-gn",
 "s": "velez",
-"titulo": "Vélez vs. Independiente (28 de Nov., 2026) Estadísticas de jugadores",
+"titulo": "EN JUEGO | Vélez e Independiente abren los cuartos de final del Torneo Clausura",
 "resumen": "",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ELVJTY1lIN0RBNWRZM01XdWpaVGJHVEhLS2c1dnVidWgyTUZBUEp2c0ZwejBNa1BoNDFWRllCWjZhVy1qRkZteDlfQUo2QkgwX2ZieExrUy1QVnVvRzVZVVE1V0JkUGJ0Mzd3c2lmSlVmbFFvcl9mYTlUMjUtdw?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWtJMGhtU1I0M0I4dlY4Y1I1cnRDX0c2eTI1M3hKaGVId0RyNnBWZktTR0NhUDN0a1JVUTZld2xVLTB0VGxHMVJ2SGhldWRnM0dvdGhDRVBWa2N1dnlEVXQ2LTNNbmhyMU96R3k0akd0ZkdTR0lHX2RRWl9RNDBUMGpQZVA4ME56Vl9Fa0ZlTXlmSHllRzNKVE0yN1NYRVE1VlJLUldDanNKUWtIV0Y1NFZnNE1hUGhvbU1iMkJ6eGxRS2ZDZlh0Z2xn?oc=5",
 "img": null,
-"fecha": "2026-11-28T23:40:40+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "ESPN Argentina",
-"autor": null
-},
-{
-"id": "4be22515489e",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez vs. Independiente (28 de Nov., 2026) Estadísticas del equipo",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSR3BVclJmcWN2enViOFdaTWk2THVONkxBOEdTaG02VXVvdUxCLVByOXJ4MGxtMkd0UTJ3Tll6UG5KTzRFS3hEc05sdDM1c29ROGF6eTRoMjYwNzh2TS1WTE5UNm1OTHh4UWtyYmxpb3ktNE5IUDJJbU9JMA?oc=5",
-"img": null,
-"fecha": "2026-11-28T23:40:40+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "ESPN Argentina",
-"autor": null
+"fecha": "2026-11-28T23:22:09+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "La Voz del Interior",
+"autor": null,
+"completada": null
 },
 {
 "id": "c8ae540de84e",
@@ -426,7 +508,8 @@
 "fecha": "2026-11-28T23:21:48+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Diario Conurbano",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "90a25619033e",
@@ -439,20 +522,8 @@
 "fecha": "2026-11-28T23:17:19+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Olé",
-"autor": null
-},
-{
-"id": "bf7edc65d550",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "El saludo de Guillermo Barros Schelotto con Facundo Tello en Vélez-Independiente",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYm5PMXcwZUROOVUxR3Q1MU14UUtSRFFOcjg1UXhXM2xhQkVJMnRlUWtOeS10ZTZZZHcwRngwV2V3eVRKd2p4MUNwRzdlT0I0Wmw4ZGlzSXUwSDk2MnRGcjJrbUtycjFtN0s3Tm5qN2JYNDVPQkZnWkhtcW05REtmcVVTQXhUcXdONGUwR3lUS0lhVW5UZ0JLTkhkVlJFdmEwSk92RW5Iell4LUpwU2M3ZDAzbl8?oc=5",
-"img": null,
-"fecha": "2026-11-28T23:17:15+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "Olé",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "75bda436a594",
@@ -465,20 +536,8 @@
 "fecha": "2026-11-28T23:07:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Infobae",
-"autor": null
-},
-{
-"id": "51f26e0ed894",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez vs. Independiente (28 de Nov., 2026) Resultados en Vivo - ESPN (AR)",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GZnNtSWI3VWdVTk5yb3FMNUZ6OEJsal9hWG5kYUlvNUNrVlpCZ0t6eDdEWGgtRXN3TWN6Y0dSR0JrNkM1Zk4taU9LLTd2dDJyYnJQNUVKNmRwb3k5RTVDOEpZdVByeEx0?oc=5",
-"img": null,
-"fecha": "2026-11-28T23:04:31+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "ESPN Argentina",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "98776fc1794a",
@@ -491,20 +550,8 @@
 "fecha": "2026-11-28T23:03:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Doble Amarilla",
-"autor": null
-},
-{
-"id": "0a560fd10d7c",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez vs. Independiente (28 de Nov., 2026) Resultados en Vivo",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55VEVrWVR4Q1RSTHVaWGJkclZnOVJYZlBPdWZIb1VvcGRWR1E1ZDZQSjRpeWpJUzZreFU4OUR4VURVcGRYaWpxbTBwT1FoWjJDZUNwRHNod1NJdW9VS29rOXpUWkRXMk5BalE?oc=5",
-"img": null,
-"fecha": "2026-11-28T23:01:54+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "ESPN Argentina",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "6df634d6d0a9",
@@ -517,20 +564,22 @@
 "fecha": "2026-11-28T22:59:54+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Página|12",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
-"id": "ce8271b66071",
+"id": "c75d4fa765ea",
 "fuente": "velez-gn",
 "s": "velez",
-"titulo": "Vélez e Independiente no se sacan ventajas y empatan sin goles en Liniers",
+"titulo": "Vélez vs. Independiente (28 de Nov., 2026) Estadísticas del equipo",
 "resumen": "",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2ZjRGJka2l5WGNVZGVqc0RvVGkyZjlpZ2c2b3drU2NjM3J5bXJqcDJzQzlEaEVCNGZaNk01S3MtNnFfcU1CeGNMWnQ5V2lzMThLVU40WVZxNzd3dHY1LVZ0RFJrQVg5VzhPQ200SW1MYldFV3IyZklkUWh2WjV1MDhHM2FtemctVDZyaTRKcktYMkV2b3FYRG9PTmFLR1JsNW1pVGNzbDhIUkptak5wTUNZME5BS0dpYlB4Q1hxYURUV0kycjd4UzNyVVDSAdIBQVVfeXFMTjd2aWs1MjdCVDBta0k0bXFQMTlUTWEwd0dpMlhLYWttZHhuVDRFbjlLWGt5OENwcGNIYkNNNU1sWExnUG5oTUJ6QXhnMnVxaFNGcnpXQWlLek14YWRDWGgxRUZnakhreThnYVZBZ3BkQ2R1YXNJM3VjZDFUdG9FcFpZeGdZOUpFT3h4ZS12SkpqWkdyTkljaWhqaVNTU21FVTNDNmxGV1YyNDU1TmxueENCUkZkLUQ2V3Q0YzFOYTVmOGtqNHc4T0Vta0ZJUXc3UnJB?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVzlrZk1senVlUXNQYXFYYm1oMlpBeWJwUnYxOENpWnZRU3pGTHUwMWVlLVVWc3RlNlFWY3RyY0VELXBBREJyTkpYYU1jb3dZekxDTVVNS0F0TkkwY0c5eGpZTHYyUnJDWEl5Zmo1U1ZKT2ExVUpvcjNnUW1SQ09ENmR5MEVJV092eXc?oc=5",
 "img": null,
-"fecha": "2026-11-28T22:58:12+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "0264Noticias",
-"autor": null
+"fecha": "2026-11-28T22:58:38+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "ESPN Argentina",
+"autor": null,
+"completada": null
 },
 {
 "id": "6773124c7663",
@@ -543,33 +592,8 @@
 "fecha": "2026-11-28T22:58:12+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "0264Noticias",
-"autor": null
-},
-{
-"id": "a96bc2f8cec6",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez reaccionó e iguala 1-1 ante Independiente en Liniers",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHVWTGRGQ2dVUkdxY095c2FOSUtCbGFLWXJGR3NsemREYVpvZjVraHVDVHFtWFFxTGQwSVVTNmc0WnlEcERPX0hSbTVfc2hxTjR4bVUtMkJKX3Bpa0FzaWswYlJZOE90OWNhNW9jb25oR2JKcVE5OE0zNnlHQzY3azFIdERiWmdDdDdScU9LUXlPZV9Qc1NkV3MyMU1mdFlpM0JMaHpNVWs1al9HY3BucE1nbXlYMm9V0gG-AUFVX3lxTFBVektwbEpDWVZRX09WU2pvUkl3aHppOTc1Z3VGYXNXMHRHZklDcmdhWFBpSnZ4ODZ6M3JXZnJ3eUxOd0dhcHhXRjFmNzFMNTFaS3lSM1RBRWNFN3F6REJjWGkxZWlzLWVYQ1piMk1vNTA0VTNtTk9VdjZWQjRaeklHcWl0Y2lnZkFHRmlTdVVoc0psaGE5T1E5a1BNRkNSY3A1OEtYcFk5RmlQVklwNEVHTVBQVExnX1FQU2FIOGc?oc=5",
-"img": null,
-"fecha": "2026-11-28T22:58:12+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "0264Noticias",
-"autor": null
-},
-{
-"id": "fbd34d93b004",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez e Independiente empataron en el alargue y definirán por penales al semifinalista del Clausura",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYm1keGkyWXhJajJOcUhWUTJBZVFPUHBiaTVIaks0RlBFX0o0dkdQUjlCbkR2OXpjX0JNUjVYRFhZekRfSjY1ZjBEUGlsUm41eHY3c2c5SUhacHVEbk9wLVkwdnN0Qm5pQ3VCYUMtV2U4Rzlrbm9Lc1VzMU1LVzBLOVRmMG1ITXR3S2lJaFVYcnNybFZlaE1WeDJpeU1iaHd2TmtEQzFLSnJGT2N2bVVQdDBEdmVTSTRNOG4tVmtvZTQ3WkFsdUhKY3NqVV9xQm9GX2lmUU45N0JUVEZ0aFo0NEFDakVDVG5pcExpWWhtcHRGYWIy0gH0AUFVX3lxTFBibWR4aTJZeElqMk5xSFZRMkFlUU9QcGJpNUhqSzRGUEVfSjR2R1BSOUJuRHY5emNfQk1SNVhEWFl6RF9KNjVmMERQaWxSbjV4djdzZzlJSFpwdURuT3AtWTB2c3RCbmlDdUJhQy1XZThHOWtub0tzVXMxTUtXMEs5VGYwbUhNdHdLaUloVVhyc3JsVmVoTVZ4Mml5TWJod3ZOa0RDMUtKckZPY3ZtVVB0MER2ZVNJNE04bi1Wa29lNDdaQWx1SEpjc2pVX3FCb0ZfaWZRTjk3QlRURnRoWjQ0QUNqRUNUbmlwTGlZaG1wdEZhYjI?oc=5",
-"img": null,
-"fecha": "2026-11-28T22:58:12+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "0264Noticias",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "0b10aeb186d6",
@@ -582,7 +606,8 @@
 "fecha": "2026-11-28T22:57:35+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Olé",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "b2ae592f50bf",
@@ -595,7 +620,8 @@
 "fecha": "2026-11-28T22:50:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "365Scores",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "8deb23ac7d4a",
@@ -608,7 +634,8 @@
 "fecha": "2026-11-28T22:49:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Yahoo",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "87143e4357af",
@@ -621,20 +648,8 @@
 "fecha": "2026-11-28T22:48:49+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Yahoo",
-"autor": null
-},
-{
-"id": "2802f169a03d",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Transradio: cayó la banda narco de “Yani, La Pistolera” y secuestraron cocaína, paco, tussi y armas",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2FpOGEtTEhDSXI4M3ZSQ0ZqYWlKVmZ3Q0psMl9OdkJlckdmZ2dQd3BoNVZRM3JfT1hFcjY3TmhRTjVnOGszVjgwaWZtQ0hKNlBOMEY4X280SkVoMTM1V21QRXVMVGw2ZVFTMGJnNEd5UFpnYnpFeHA4RXczMkJNVWd2aVJXcjBSREEtSS04OEYwZUZlMnNVVzJpZXV6SDBwTHdnWmlncll0RnpVbG1EU0xpVUo3a09KOFJwbElLSXRQRkZBaGExcG5tMnVuR0s4?oc=5",
-"img": null,
-"fecha": "2026-11-28T22:03:45+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "Diario Conurbano",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "f776f99f0df7",
@@ -647,7 +662,8 @@
 "fecha": "2026-11-28T21:36:21+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Olé",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "0a157a3a02ca",
@@ -660,20 +676,8 @@
 "fecha": "2026-11-28T21:20:35+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Olé",
-"autor": null
-},
-{
-"id": "e3eabdbd4fb6",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "AySA realizará trabajos en Lomas de Zamora y habrá posibles cortes de agua",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVVULS1IeUNFNkJSejUySkQ0elI1dlRCcGRFWDdyX0EyUVdYYWk3aGY4QkI1OUZNOHNkRmFTNTN3Z2kxMUczRWc0bGo5TjBNY1prNDFMSHVqNmlzZ3pXZVlHanFhYlhXU1VCbDlyRFZmZ3VteHNWX3loX1FsZ0k2RFVtcFhkdkdCNTkwUEZjbDNMS09hZmdBbk8zRmhoUmVwbEhSNTkxeFh0ckZIYVBSU3NFXzjSAbQBQVVfeXFMUGlVVC0tSHlDRTZCUno1MkpENHpSNXZUQnBkRVg3cl9BMlFXWGFpN2hmOEJCNTlGTThzZEZhUzUzd2dpMTFHM0VnNGxqOU4wTWNaazQxTEh1ajZpc2d6V2VZR2pxYWJYV1NVQmw5ckRWZmd1bXhzVl95aF9RbGdJNkRVbXBYZHZHQjU5MFBGY2wzTEtPYWZnQW5PM0ZoaFJlcGxIUjU5MXhYdHJGSGFQUlNzRV84?oc=5",
-"img": null,
-"fecha": "2026-11-28T21:00:00+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "Diario La Unión",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "683344ef3680",
@@ -686,7 +690,8 @@
 "fecha": "2026-11-28T20:56:31+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "7158f6312699",
@@ -699,7 +704,8 @@
 "fecha": "2026-11-28T20:30:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "DeporTV",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "14deeef37c30",
@@ -712,7 +718,8 @@
 "fecha": "2026-11-28T19:56:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "365Scores",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "c37794670608",
@@ -725,7 +732,8 @@
 "fecha": "2026-11-28T18:53:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Infobae",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "b89be598013e",
@@ -738,7 +746,8 @@
 "fecha": "2026-11-28T18:22:37+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Infobae",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "f8cd91ae5843",
@@ -751,7 +760,8 @@
 "fecha": "2026-11-28T18:18:40+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Infobae",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "127ce8232e7e",
@@ -764,7 +774,22 @@
 "fecha": "2026-11-28T18:16:18+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Infobae",
-"autor": null
+"autor": null,
+"completada": null
+},
+{
+"id": "5e12c696f996",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Incendio de vehículo sobre el Bv. Vélez Sarsfield",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcmhXLXZYdllaTGx6WUt2UWo3b0lFYVNGdzhoVnpuOFNhaFl6dWRZclJVNWt4YWo4TEN6OGxSeVBlTzFGSk9xNE5PTU1CQTNMWDJaQnBTcmxZcTBKYlhVQWZtTlpybEdkUTFYVGgzd1NXR1JtUXJycU9RZG9pMGpLN29VLUY4eWZweS0zck53TDNFNnFWNFBYM3pibw?oc=5",
+"img": null,
+"fecha": "2026-11-28T17:56:36+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "Villa Maria Ya",
+"autor": null,
+"completada": null
 },
 {
 "id": "eccb0ae9d4ff",
@@ -777,7 +802,8 @@
 "fecha": "2026-11-28T17:37:47+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "ce03255c8cdf",
@@ -790,7 +816,8 @@
 "fecha": "2026-11-28T17:35:49+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "072e8f7e9c08",
@@ -803,7 +830,8 @@
 "fecha": "2026-11-28T17:32:54+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "e514d7a81599",
@@ -816,7 +844,8 @@
 "fecha": "2026-11-28T17:31:34+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Esteban Echeverría – Municipio",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "3e6c86008901",
@@ -825,11 +854,26 @@
 "titulo": "Jorge Rossi se bajó de la pelea por Los Andes y seguirá Omar Plaini",
 "resumen": "El exintendente de Lomas de Zamora anunció que la agrupación Solo Los Andes no participará de los comicios del 13 de diciembre. Cuestionó la falta de unidad y presuntas irregularidades electorales.",
 "link": "https://www.eldiariosur.com/articulos/jorge-rossi-se-bajo-de-la-pelea-por-los-andes-y-seguira-omar-plaini",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a22323-cfd5-70f2-a2ce-cde1b8e0a594/og.jpg?v=mx0o3bsn",
 "fecha": "2026-11-28T17:13:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
+},
+{
+"id": "a1261c18778e",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "La Liga Femenina de Básquetbol | Noticia | El Fortín volvió al triunfo ante Quilmes",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZldXU3hDdjdmUWpOQTJJa01uVDJZRE9mcFBFUVFZVnBNTzBEQjZVN1FxZGNWdFJpRmdzZGpaR29Pem5BMnVvRTc3RFV4Z3IxV21iVmlxRGg4WFI0WW9fcHI4cXN1OGpweG0zdEh0T3NfNTRfaDdGQW1ydGFwT2NXLTNiN0FreW9uNkNRM2JvWmpGZDJxa0Vr?oc=5",
+"img": null,
+"fecha": "2026-11-28T16:52:36+00:00",
+"visto": "2026-11-29T02:36:04.269492+00:00",
+"medio": "Liga Nacional de Básquet",
+"autor": null,
+"completada": null
 },
 {
 "id": "9ebc2fa2c4a6",
@@ -838,11 +882,12 @@
 "titulo": "9 de Abril: dos detenidos detenidos por venta y tenencia de droga",
 "resumen": "Dos personas fueron detenidas en 9 de Abril luego de una investigación en la que se utilizaron las cámaras de seguridad del Muncipio.",
 "link": "https://www.eldiariosur.com/articulos/9-de-abril-dos-detenidos-detenidos-por-venta-y-tenencia-de-droga",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a222fe-f517-70e2-a536-ea3fefc14a7b/og.jpg?v=mx0mnl2h",
 "fecha": "2026-11-28T16:33:47+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "f74b63a685c5",
@@ -851,11 +896,12 @@
 "titulo": "San Vicente: un hombre murió atropellado en la Ruta 6 y el conductor escapó",
 "resumen": "El hombre había sido encontrado una hora antes al costado de la ruta 6. Luego, una segunda alerta informó que había sido embestido por un vehículo.",
 "link": "https://www.eldiariosur.com/articulos/san-vicente-un-hombre-murio-atropellado-en-la-ruta-6-y-el-conductor-escapo",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a222f5-320c-7ebd-a9ec-5a368e78aedf/og.jpg?v=mx0m9v0a",
 "fecha": "2026-11-28T16:21:23+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "bdba7f601b80",
@@ -868,7 +914,8 @@
 "fecha": "2026-11-28T16:05:35+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "VAVEL.com",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "08b4c7e32c79",
@@ -877,11 +924,12 @@
 "titulo": "Feroz incendio en Budge: se prendió fuego un obrador y trabajaron tres dotaciones de Bomberos",
 "resumen": "El incendio ocurrió en Camino de la Ribera Sur y Potosí. Trabajaron 15 bomberos y el foco tuvo una extensión de 10 por 20 metros.",
 "link": "https://www.eldiariosur.com/articulos/feroz-incendio-en-budge-se-prendio-fuego-un-obrador-y-trabajaron-tres-dotaciones-de-bomberos",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a22279-23ed-7f4d-9cae-a6452ed0a5a2/og.jpg?v=mx0hfm1z",
 "fecha": "2026-11-28T16:01:36+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "92384dab091b",
@@ -890,11 +938,12 @@
 "titulo": "Nostalgia pura en Lomas: vuelve Le Paradis, el mítico boliche que \"fue lo más grande que existió\"",
 "resumen": "Tras décadas, quienes fueron parte de Le Paradis mantienen vivo el vínculo y volverán a reunirse el próximo 18 de diciembre para compartir música, recuerdos y anécdotas.",
 "link": "https://www.eldiariosur.com/articulos/nostalgia-pura-en-lomas-vuelve-le-paradis-el-mitico-boliche-que-fue-lo-mas-grande-que-existio",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a222a6-00b0-74e4-9646-20d71be63cb1/og.jpg?v=mx0j6k8e",
 "fecha": "2026-11-28T16:01:21+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "db7cae92001e",
@@ -907,7 +956,8 @@
 "fecha": "2026-11-28T15:39:06+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Vélez Sarsfield",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "fc43ac54a44a",
@@ -920,7 +970,8 @@
 "fecha": "2026-11-28T15:15:26+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "32f2504287a6",
@@ -933,7 +984,8 @@
 "fecha": "2026-11-28T15:14:06+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Vélez Sarsfield",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "9ac8b4ee3ec5",
@@ -946,7 +998,8 @@
 "fecha": "2026-11-28T15:11:39+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Esteban Echeverría – Municipio",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "bcfa289ba9ef",
@@ -959,7 +1012,8 @@
 "fecha": "2026-11-28T15:06:32+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Esteban Echeverría – Municipio",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "21ce6657b8ad",
@@ -972,7 +1026,8 @@
 "fecha": "2026-11-28T15:01:31+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Esteban Echeverría – Municipio",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "ed2aeaaf22c5",
@@ -985,7 +1040,8 @@
 "fecha": "2026-11-28T14:56:32+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Esteban Echeverría – Municipio",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "54ed82cb44ac",
@@ -998,7 +1054,8 @@
 "fecha": "2026-11-28T14:45:54+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Canal Showsport",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "2536b97b3317",
@@ -1011,7 +1068,8 @@
 "fecha": "2026-11-28T14:32:56+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "c82a0a1429f6",
@@ -1024,7 +1082,8 @@
 "fecha": "2026-11-28T13:37:25+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "a88036a76792",
@@ -1033,11 +1092,12 @@
 "titulo": "Los fallecimientos en Monte Grande",
 "resumen": "Los fallecimientos en Monte Grande",
 "link": "https://www.eldiariosur.com/articulos/los-fallecimientos-en-monte-grande",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21deb-ccfc-7869-8f8e-f9c60cae9395/og.jpg?v=mwz7yo17",
 "fecha": "2026-11-28T13:21:29+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "351af92c1afe",
@@ -1046,11 +1106,12 @@
 "titulo": "Los fallecimientos en San Vicente",
 "resumen": "Los fallecimientos en San Vicente",
 "link": "https://www.eldiariosur.com/articulos/los-fallecimientos-en-san-vicente",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21df4-af8a-7fb7-9b4e-2438d767b4d8/og.jpg?v=mwz8b4qh",
 "fecha": "2026-11-28T13:20:51+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "8085e87d69f4",
@@ -1059,11 +1120,12 @@
 "titulo": "Un desarrollador de Lomas de Zamora creó un videojuego de carreras inspirado en el Conurbano",
 "resumen": "Conurban Street recupera la estética de los fichines y propone competir en circuitos inspirados en el Gran Buenos Aires, con autos clásicos como el Renault 12 y el Fiat 147. Ideal para nostálgicos.",
 "link": "https://www.eldiariosur.com/articulos/un-desarrollador-de-lomas-de-zamora-creo-un-videojuego-de-carreras-inspirado-en-el-conurbano",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21e58-f124-7b0d-8000-1f582c7adcac/og.jpg?v=mwzc7yhu",
 "fecha": "2026-11-28T13:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "3cad546c4477",
@@ -1076,7 +1138,8 @@
 "fecha": "2026-11-28T12:07:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Vélez Sarsfield",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "55f14369931c",
@@ -1089,7 +1152,8 @@
 "fecha": "2026-11-28T11:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Francisco Piaggio"
+"autor": "Francisco Piaggio",
+"completada": null
 },
 {
 "id": "a33938fce078",
@@ -1102,7 +1166,8 @@
 "fecha": "2026-11-28T09:52:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "79d5c3af33ad",
@@ -1115,7 +1180,8 @@
 "fecha": "2026-11-28T09:49:01+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "c2a9da64b2d7",
@@ -1128,7 +1194,8 @@
 "fecha": "2026-11-28T00:28:14+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Data Conurbano / NET",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "5ae5fe6653c1",
@@ -1137,11 +1204,12 @@
 "titulo": "Agenda cultural de San Vicente: show de Mora Godoy y aniversario \"Adestiempo\"",
 "resumen": "La reconocida bailarina se presentará este domingo 29 de noviembre en el Palacio Municipal junto a La Máquina Tanguera, con el show Tango Remix.",
 "link": "https://www.eldiariosur.com/articulos/agenda-cultural-de-san-vicente-show-de-mora-godoy-y-aniversario-adestiempo",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21f63-d1c2-7afa-8d7e-c9d6f00ce1be/og.jpg?v=mwzmmptz",
 "fecha": "2026-11-27T23:43:40+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "bc83543cb2dd",
@@ -1150,11 +1218,12 @@
 "titulo": "Monte Grande: desvincularon a un portero del Instituto Parish Robertson al que investigan por supuesto grooming",
 "resumen": "El establecimiento informó que tomó la decisión tras hacerse pública la posible participación de un empleado en hechos que involucran a una menor de edad.",
 "link": "https://www.eldiariosur.com/articulos/monte-grande-desvincularon-a-un-portero-del-instituto-parish-robertson-al-que-investigan-por-supuesto-grooming",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21e94-7f7a-763f-8cab-ebf92974e95b/og.jpg?v=mwzejssz",
 "fecha": "2026-11-27T21:12:32+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "db8163a85030",
@@ -1167,20 +1236,8 @@
 "fecha": "2026-11-27T20:20:19+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
-},
-{
-"id": "4b5199a6d088",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Unión de Del Viso a semifinales por el doble ascenso",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOalZ0YjdKZTdSMFFNSUE3a3F0RnFKR29Da3dBOWstQ1RONGd2WGhiRmoxSmJzLVdqRnlFMWRpRklNV250bXp3UUQ0cmExcTRFUUNvWEN6NVNEdHRFQmpsUHpMTGplZ1BhTzZsWlpIRGtQRUlZSHJISFVhYktoZll1V1VaY2I3Sm9NNkNKaWpxSEt6MkY5aGJLM9IBmAFBVV95cUxOalZ0YjdKZTdSMFFNSUE3a3F0RnFKR29Da3dBOWstQ1RONGd2WGhiRmoxSmJzLVdqRnlFMWRpRklNV250bXp3UUQ0cmExcTRFUUNvWEN6NVNEdHRFQmpsUHpMTGplZ1BhTzZsWlpIRGtQRUlZSHJISFVhYktoZll1V1VaY2I3Sm9NNkNKaWpxSEt6MkY5aGJLMw?oc=5",
-"img": null,
-"fecha": "2026-11-27T19:41:00+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "Pilar a Diario",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "6a58829d5ad9",
@@ -1189,11 +1246,12 @@
 "titulo": "Emprendimientos navideños: la tendencia de los calendarios de Adviento para fin de año",
 "resumen": "Con propuestas que incluyen productos de belleza, bijouterie y accesorios, dos emprendedoras de Lomas de Zamora incorporaron los calendarios de Adviento a sus proyectos.",
 "link": "https://www.eldiariosur.com/articulos/emprendimientos-navidenos-la-tendencia-de-los-calendarios-de-adviento-para-fin-de-ano",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21e58-0031-74dc-a990-ca20a0ad4056/og.jpg?v=mwzc6z7f",
 "fecha": "2026-11-27T18:52:06+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "f7fd08dcee73",
@@ -1202,11 +1260,12 @@
 "titulo": "Licencias de conducir profesionales: qué cambió en Provincia",
 "resumen": "El Gobierno bonaerense aprobó cambios para las licencias profesionales C, D y E. Algunas categorías tendrán validez solo provincial.",
 "link": "https://www.eldiariosur.com/articulos/licencias-de-conducir-profesionales-que-cambio-en-provincia",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21dd4-f2d1-7c3e-a393-dc580e7dfbdc/og.jpg?v=mwz72p9m",
 "fecha": "2026-11-27T18:03:01+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "7f74515029cd",
@@ -1219,7 +1278,8 @@
 "fecha": "2026-11-27T17:51:04+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "e8aeb13f781a",
@@ -1228,11 +1288,12 @@
 "titulo": "San Vicente: instalan nuevas luces LED en el Paseo de la Laguna",
 "resumen": "El Municipio de San Vicente avanza con la colocación de 22 luminarias para renovar la iluminación del paseo.",
 "link": "https://www.eldiariosur.com/articulos/san-vicente-instalan-nuevas-luces-led-en-el-paseo-de-la-laguna",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21e18-355e-7f4d-b4b7-03cd48c8e97b/og.jpg?v=mwz9p58u",
 "fecha": "2026-11-27T17:41:58+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "c0980bfd6dde",
@@ -1245,7 +1306,8 @@
 "fecha": "2026-11-27T17:32:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Codigo Baires",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "d0c3d44cb4d8",
@@ -1254,11 +1316,12 @@
 "titulo": "Abrió la inscripción a los jardines de infantes de San Vicente: requisitos y horarios",
 "resumen": "Las familias pueden anotar a niños de 2 a 5 años hasta el 30 de noviembre. El trámite se realiza en cada jardín con documentación obligatoria.",
 "link": "https://www.eldiariosur.com/articulos/abrio-la-inscripcion-a-los-jardines-de-infantes-de-san-vicente-requisitos-y-horarios",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21e08-84f0-74bd-8341-3398e596b2c3/og.jpg?v=mwz92zh8",
 "fecha": "2026-11-27T17:28:29+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "642828248eb0",
@@ -1267,11 +1330,12 @@
 "titulo": "Ataque de locura en Alejandro Korn: vandalizaron una ermita de la virgen",
 "resumen": "La ermita está ubicada sobre la calle Gainza, en el barrio Villa Coll. El padre Gustavo Oubiña llamó a la comunidad a responder \"haciendo el bien\".",
 "link": "https://www.eldiariosur.com/articulos/ataque-de-locura-en-alejandro-korn-vandalizaron-una-ermita-de-la-virgen",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21df4-7e38-72b7-857f-19e2170c369f/og.jpg?v=mwz8at2p",
 "fecha": "2026-11-27T17:06:04+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "27557f0a2939",
@@ -1280,11 +1344,12 @@
 "titulo": "Adrogué: realizarán la última fiesta medieval del año con un fogón",
 "resumen": "El encuentro tendrá lugar el domingo 29 de noviembre en el Castillo Castell Forte de Adrogué y contará con distintas propuestas para toda la familia.",
 "link": "https://www.eldiariosur.com/articulos/adrogue-realizaran-la-ultima-fiesta-medieval-del-ano-con-un-fogon",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21d95-c32e-7149-8375-20cdaa44bdde/og.jpg?v=mwz4m09m",
 "fecha": "2026-11-27T15:40:22+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "24f66567899a",
@@ -1297,7 +1362,8 @@
 "fecha": "2026-11-27T15:20:56+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "InfoRegión",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "af8233a86b12",
@@ -1306,11 +1372,12 @@
 "titulo": "Detuvieron en Rafael Calzada al hombre acusado de intentar abusar de una mujer en situación de calle",
 "resumen": "El sospechoso fue localizado por personal policial en Almirante Brown. La investigación se inició tras un episodio ocurrido el 17 de noviembre.",
 "link": "https://www.eldiariosur.com/articulos/detuvieron-en-rafael-calzada-al-hombre-acusado-de-intentar-abusar-de-una-mujer-en-situacion-de-calle",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21d83-354b-7a2c-a974-53335021d5a5/og.jpg?v=mwz3vrd3",
 "fecha": "2026-11-27T15:01:02+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "a78cba39dafa",
@@ -1323,7 +1390,8 @@
 "fecha": "2026-11-27T14:40:56+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "9dc0fc9c4e2e",
@@ -1336,7 +1404,8 @@
 "fecha": "2026-11-27T14:36:33+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Esteban Echeverría – Municipio",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "e3a746af03d8",
@@ -1345,11 +1414,12 @@
 "titulo": "San Vicente: apuntan a terminar las primeras 5 cuadras de Sarmiento antes de las fiestas",
 "resumen": "Los trabajos incluyen la construcción de una calzada de doble mano, nuevas paradas de colectivos e iluminación. El Municipio prevé terminar cinco cuadras antes de fin de año.",
 "link": "https://www.eldiariosur.com/articulos/san-vicente-apuntan-a-terminar-las-primeras-5-cuadras-de-sarmiento-antes-de-las-fiestas",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21d61-30ca-7cb9-bae6-fbd92d64af95/og.jpg?v=mwz2k1dw",
 "fecha": "2026-11-27T14:31:20+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "2c59347f283d",
@@ -1362,7 +1432,8 @@
 "fecha": "2026-11-27T14:30:36+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "ff87b4fb753e",
@@ -1371,11 +1442,12 @@
 "titulo": "Los Manseros Santiagueños volverán a Almirante Brown con un show gratuito en Rafael Calzada",
 "resumen": "El grupo se presentará este sábado 28 de noviembre en Rafael Calzada, en el marco de una feria gastronómica que se extenderá durante todo el fin de semana.",
 "link": "https://www.eldiariosur.com/articulos/los-manseros-santiaguenos-volveran-a-almirante-brown-con-un-show-gratuito-en-rafael-calzada",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21d58-6ec0-7666-9114-e524ac9475da/og.jpg?v=mwz27n2y",
 "fecha": "2026-11-27T14:12:45+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "977da6ae8da9",
@@ -1388,7 +1460,8 @@
 "fecha": "2026-11-27T13:59:15+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "55f6c66de1e8",
@@ -1401,7 +1474,8 @@
 "fecha": "2026-11-27T13:59:10+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "3fddd6dd679a",
@@ -1414,7 +1488,8 @@
 "fecha": "2026-11-27T13:46:22+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "1e7cebb5ab00",
@@ -1423,11 +1498,12 @@
 "titulo": "Operativo contra la ciberpedofilia: hubo allanamientos en Echeverría, Lomas y Ezeiza",
 "resumen": "Los procedimientos en Zona Sur formaron parte de un operativo provincial con 136 allanamientos por grooming y ciberpedofilia.",
 "link": "https://www.eldiariosur.com/articulos/operativo-contra-la-ciberpedofilia-hubo-allanamientos-en-echeverria-lomas-y-ezeiza",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21d28-e9b3-71ff-8678-780a95bfa637/og.jpg?v=mwz0cvuj",
 "fecha": "2026-11-27T13:39:19+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "83ad47d3690b",
@@ -1436,11 +1512,12 @@
 "titulo": "De tener un cyber en Burzaco a estudiar en la Nasa y fundar una empresa tecnológica: la historia de Fredi Vivas, referente en IA",
 "resumen": "Es ingeniero en Sistemas, autor de tres libros y fundador de la empresa RockingData. En diálogo con El Diario Sur, repasó su recorrido y habló sobre el avance de la inteligencia artificial.",
 "link": "https://www.eldiariosur.com/articulos/de-tener-un-cyber-en-burzaco-a-estudiar-en-la-nasa-y-fundar-una-empresa-tecnologica-la-historia-de-fredi-vivas-referente-en-ia",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21cdd-239d-786d-ad15-0fb2f0c31fb7/og.jpg?v=mwyxee8k",
 "fecha": "2026-11-27T13:38:13+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "b266c56ef9a0",
@@ -1453,7 +1530,8 @@
 "fecha": "2026-11-27T13:28:40+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "82cd7c905215",
@@ -1462,11 +1540,12 @@
 "titulo": "Conflicto en el Instituto Argentina de Luis Guillón: docentes denuncian atraso salarial y falta de aportes",
 "resumen": "Docentes y auxiliares del colegio de Luis Guillón denuncian meses sin cobrar y falta de aportes jubilatorios. Este jueves realizaron una protesta.",
 "link": "https://www.eldiariosur.com/articulos/conflicto-en-el-instituto-argentina-de-luis-guillon-docentes-denuncian-atraso-salarial-y-falta-de-aportes",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21d10-970c-7f4e-a823-d633eb9ccb7c/og.jpg?v=mwyzeqr1",
 "fecha": "2026-11-27T13:22:28+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "3f478e11b53f",
@@ -1475,11 +1554,12 @@
 "titulo": "Almirante Brown: abrieron las inscripciones para jardines y FinEs 2027",
 "resumen": "Hay tres sedes habilitadas para quienes quieran terminar sus estudios. También se pueden solicitar vacantes en jardines del distrito.",
 "link": "https://www.eldiariosur.com/articulos/almirante-brown-abrieron-las-inscripciones-para-jardines-y-fines-2027",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21d04-2bbf-7c8b-9a3b-5e4b10b8ae57/og.jpg?v=mwyyx9q5",
 "fecha": "2026-11-27T13:22:15+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "ae974ffc8a75",
@@ -1492,7 +1572,8 @@
 "fecha": "2026-11-27T13:20:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "94070e5dc0d7",
@@ -1501,11 +1582,12 @@
 "titulo": "Lomas Athletic, campeón nacional de Bowls, uno de los deportes más antiguos del país: \"Un verdadero orgullo\"",
 "resumen": "El bowls es un deporte centenario, similar entre las bochas y el bowling, que se juega sobre césped. Lomas Athletic se consagró campeón nacional.",
 "link": "https://www.eldiariosur.com/articulos/lomas-athletic-campeon-nacional-de-bowls-uno-de-los-deportes-mas-antiguos-del-pais-un-verdadero-orgullo",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21ce4-0db2-7c9a-ab95-31660d7046b0/og.jpg?v=mwyxoixy",
 "fecha": "2026-11-27T13:06:46+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "d6322bf324ed",
@@ -1514,11 +1596,12 @@
 "titulo": "Emir Alfonso, el mini crack de Longchamps que ganó la Copa Libertadores del fútbol infantil con River",
 "resumen": "Tiene seis años, juega en River desde los cuatro y se consagró campeón del Torneo Valesanito, conocido como la Copa Libertadores del fútbol infantil.",
 "link": "https://www.eldiariosur.com/articulos/emir-alfonso-el-mini-crack-de-longchamps-que-gano-la-copa-libertadores-del-futbol-infantil-con-river",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21d06-9cfc-7ae1-9ae8-b5c29836fc15/og.jpg?v=mwyz0pob",
 "fecha": "2026-11-27T12:44:20+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "7449fe0340bb",
@@ -1527,11 +1610,12 @@
 "titulo": "Con la presencia de Pedro Alfonso y Román El Original, Brown de Adrogué realizará un partido a beneficio para arreglar el techo de su sede",
 "resumen": "Bajo el lema “Jugamos por nuestro techo”, el \"Tricolor\" abrirá las puertas del Lorenzo Arandilla el viernes 4 de diciembre a las 21:00 horas para una noche con invitados del deporte y la música.",
 "link": "https://www.eldiariosur.com/articulos/con-la-presencia-de-pedro-alfonso-y-roman-el-original-brown-de-adrogue-realizara-un-partido-a-beneficio-para-arreglar-el-techo-de-su-sede",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21ced-e75f-712c-a39b-8eea5273822f/og.jpg?v=mwyy1zyu",
 "fecha": "2026-11-27T12:16:01+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "e18c8bba3d10",
@@ -1540,11 +1624,12 @@
 "titulo": "Daniel Puca, tricampeón argentino de BMX e historia viva del deporte en Lomas: \"Es increíble dejar un legado\"",
 "resumen": "Daniel Puca se convirtió en campeón por tercer año en fila en el Nacional de BMX, un referente de una especialidad que crece.",
 "link": "https://www.eldiariosur.com/articulos/daniel-puca-tricampeon-argentino-de-bmx-e-historia-viva-del-deporte-en-lomas-es-increible-dejar-un-legado",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21896-7b09-7a3c-9795-d960515b326a/og.jpg?v=mwxqow4q",
 "fecha": "2026-11-27T11:02:37+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "be22af457041",
@@ -1557,7 +1642,8 @@
 "fecha": "2026-11-27T11:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Roberto Chuit Roganovich"
+"autor": "Roberto Chuit Roganovich",
+"completada": null
 },
 {
 "id": "bc05514887c7",
@@ -1570,7 +1656,8 @@
 "fecha": "2026-11-27T10:56:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "REALPOLITIK",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "4d2e767d2963",
@@ -1579,11 +1666,12 @@
 "titulo": "Cerrarán la autopista Lugones durante el fin de semana: cuándo se realizarán los cortes",
 "resumen": "Habrá cortes programados por segmentos desde este viernes hasta el lunes por obras en la autopista Lugones.",
 "link": "https://www.eldiariosur.com/articulos/cerraran-la-autopista-lugones-durante-el-fin-de-semana-cuando-se-realizaran-los-cortes",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21c93-df0c-7261-b2b0-925f3622fc82/og.jpg?v=mwyujlln",
 "fecha": "2026-11-27T10:55:14+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "a71a9e91a129",
@@ -1592,11 +1680,12 @@
 "titulo": "Organizaciones sociales reclamaron alimentos frente a supermercados: una fue en Burzaco",
 "resumen": "Organizaciones sociales reclamaron asistencia alimentaria para comedores y merenderos comunitarios. La jornada de protesta tuvo uno de sus puntos de concentración en Almirante Brown.",
 "link": "https://www.eldiariosur.com/articulos/organizaciones-sociales-reclamaron-alimentos-frente-a-supermercados-una-fue-en-burzaco",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a219f2-521f-7c1d-9025-941038dc3808/og.jpg?v=mwy49iyg",
 "fecha": "2026-11-26T22:24:22+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "517f1bbdfa19",
@@ -1605,11 +1694,12 @@
 "titulo": "Tren Roca: demoras y cancelaciones en los ramales Alejandro Korn, Ezeiza y Bosques",
 "resumen": "Los servicios registraron complicaciones este jueves en plena hora pico. El problema técnico ya fue solucionado y los trenes comenzarán a normalizarse paulatinamente.",
 "link": "https://www.eldiariosur.com/articulos/tren-roca-demoras-y-cancelaciones-en-los-ramales-alejandro-korn-ezeiza-y-bosques",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a219d2-0f38-71e2-9a0e-09a193a7c4b9/og.jpg?v=mwy305g9",
 "fecha": "2026-11-26T21:47:05+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "1541abfb60d6",
@@ -1618,11 +1708,12 @@
 "titulo": "Detienen a dos personas por el robo de una casa en Monte Grande",
 "resumen": "Los dos acusados fueron detenidos luego de que los investigadores los identificaran en La Matanza.",
 "link": "https://www.eldiariosur.com/articulos/detienen-a-dos-personas-por-el-robo-de-una-casa-en-monte-grande",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a2199b-164f-7233-9845-a34f7fdcf5e4/og.jpg?v=mwy0uuhq",
 "fecha": "2026-11-26T20:48:02+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "922ccb3d1d28",
@@ -1635,7 +1726,8 @@
 "fecha": "2026-11-26T19:56:47+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "019d44bfaaab",
@@ -1644,11 +1736,12 @@
 "titulo": "Lomas de Zamora: cayó un joven con pedido de captura por homicidio mientras circulaba en moto",
 "resumen": "La Policía lo identificó durante un operativo en Lomas de Zamora y constató que tenía una captura vigente en una causa por homicidio.",
 "link": "https://www.eldiariosur.com/articulos/lomas-de-zamora-cayo-un-joven-con-pedido-de-captura-por-homicidio-mientras-circulaba-en-moto",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21937-c9ed-744a-94c2-df5009b06ff4/og.jpg?v=mwxwzf1n",
 "fecha": "2026-11-26T19:02:32+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "cbc92d60ed8a",
@@ -1657,11 +1750,12 @@
 "titulo": "Encontraron al remisero de San Vicente que buscaban hacía una semana: \"Ahora está descansando\"",
 "resumen": "Alan Nahuel Gamarra fue encontrado y ya está con su familia. Su padre confirmó que se encuentra bien, aunque permanece medicado y en recuperación.",
 "link": "https://www.eldiariosur.com/articulos/encontraron-al-remisero-de-san-vicente-que-buscaban-hacia-una-semana-ahora-esta-descansando",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21903-d680-74f3-b212-d1b0902664a3/og.jpg?v=mwxuyht9",
 "fecha": "2026-11-26T18:01:59+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "8aa468a3717f",
@@ -1674,7 +1768,8 @@
 "fecha": "2026-11-26T18:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Julio Alonso"
+"autor": "Julio Alonso",
+"completada": null
 },
 {
 "id": "cc68028004bf",
@@ -1687,7 +1782,8 @@
 "fecha": "2026-11-26T17:33:30+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Primera Página",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "2459d7987f59",
@@ -1700,7 +1796,8 @@
 "fecha": "2026-11-26T16:51:33+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Esteban Echeverría – Municipio",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "aebd9cde5221",
@@ -1713,20 +1810,8 @@
 "fecha": "2026-11-26T15:04:26+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Vive Click",
-"autor": null
-},
-{
-"id": "9f6eb5358d2c",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Denuncian nuevos olores nauseabundos de Cresta Roja en la región",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSmllTHd0TDhHT0NRSjhtMjZ4VWtFY3JTajNpdTlLMWg3ZEprQkRtRzE1VHo3UnBzemx1Qms1RE9JTzJOZ0JNZ0hXQkRualAxTGRuTkladk5nZmhvdFlnWUlCNmVHWnVnMHY0QXFfOHhHTnN6eFlySWVZT2l6ajY0SE9UTm1kNEw5NzFsbzMwM1B1ZW5sd1pOck1iaXAtNHZGc25BQWZ6ZFFFWk14bk83UmxUeGJLT1Fpd2VhNXFHOGRWYVlvTXdmci16VnhmN1FfcGg3ZGx0amdLM0g4?oc=5",
-"img": null,
-"fecha": "2026-11-26T14:30:09+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "elconurbano.com.ar",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "daccb849c3c0",
@@ -1735,11 +1820,12 @@
 "titulo": "Burzaco: evacuaron una escuela técnica por un alumno que roció gas pimienta en un aula",
 "resumen": "El episodio ocurrió el miércoles al mediodía en la Escuela de Educación Secundaria Técnica N° 4, ubicada sobre la calle Junín al 1481. Varias ambulancias del SAME acudieron al establecimiento y se activó un protocolo de emergencia.",
 "link": "https://www.eldiariosur.com/articulos/burzaco-evacuaron-una-escuela-tecnica-por-un-alumno-que-rocio-gas-pimienta-en-un-aula",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a21838-3871-7ffb-b5d7-07d43dabde53/og.jpg?v=mwxn0k81",
 "fecha": "2026-11-26T14:25:11+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "c09da64ccd61",
@@ -1748,11 +1834,12 @@
 "titulo": "Monte Grande: tras la fuga de gas, los comercios de la cuadra funcionan con normalidad",
 "resumen": "Un día después del operativo que obligó a evacuar cuatro locales en Alem y Rojas, los negocios retomaron su actividad habitual. Desde la hamburguesería Extremas aclararon a El Diario Sur que la pérdida de gas no se produjo dentro de su establecimiento.",
 "link": "https://www.eldiariosur.com/articulos/monte-grande-tras-la-fuga-de-gas-los-comercios-de-la-cuadra-funcionan-con-normalidad",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a2182d-81be-7fd7-be15-b74c08602596/og.jpg?v=mwxmlx3p",
 "fecha": "2026-11-26T14:16:33+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "562ccea50e67",
@@ -1765,7 +1852,8 @@
 "fecha": "2026-11-26T13:32:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Grupo La Provincia",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "c4c7ec00f7dc",
@@ -1774,11 +1862,12 @@
 "titulo": "Encuentro Naturalista del Sur: habrá charlas y avistaje de aves en el Parque Finky de Lomas",
 "resumen": "La jornada será este sábado 28 de noviembre y tendrá propuestas para reconocer especies nativas, observar insectos y aves y plantar árboles.",
 "link": "https://www.eldiariosur.com/articulos/encuentro-naturalista-del-sur-habra-charlas-y-avistaje-de-aves-en-el-parque-finky-de-lomas",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a217c2-3264-7fb2-82fb-b0ab648fc207/og.jpg?v=mwxieqq2",
 "fecha": "2026-11-26T12:35:57+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "19c52f46661a",
@@ -1787,11 +1876,12 @@
 "titulo": "Lomas: el seguro se negaba a pagar porque era Uber pero la Justicia le dio la razón al chofer",
 "resumen": "El Juzgado en lo Civil y Comercial N° 5 de Lomas de Zamora ordenó a una aseguradora indemnizar a un hombre al que le habían robado su Renault Scenic.",
 "link": "https://www.eldiariosur.com/articulos/lomas-el-seguro-se-negaba-a-pagar-porque-era-uber-pero-la-justicia-le-dio-la-razon-al-chofer",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a217cc-2211-76d6-a016-417a9621973c/og.jpg?v=mwxisii1",
 "fecha": "2026-11-26T12:20:06+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "2ba1f004a611",
@@ -1800,11 +1890,12 @@
 "titulo": "48 kilos de cocaína y 150 mil dólares secuestrados en El Olimpo: cayó un capo narco boliviano",
 "resumen": "La Policía Federal realizó 18 allanamientos en el AMBA y detuvo a cuatro personas, entre ellas al hombre apodado “Bronko”, señalado como líder.",
 "link": "https://www.eldiariosur.com/articulos/48-kilos-de-cocaina-y-150-mil-dolares-secuestrados-en-el-olimpo-cayo-un-capo-narco-boliviano",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a217c6-ae29-722b-ad2b-4be390a8b3b2/og.jpg?v=mwxil9ot",
 "fecha": "2026-11-26T12:16:49+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "557506949f85",
@@ -1813,11 +1904,12 @@
 "titulo": "Lomas: se prendió fuego una camioneta mientras circulaba por Camino Negro",
 "resumen": "La camioneta comenzó a incendiarse mientras circulaba por Ingeniero Budge. Otros automovilistas captaron el momento y el conductor logró salir a tiempo.",
 "link": "https://www.eldiariosur.com/articulos/lomas-se-prendio-fuego-una-camioneta-mientras-circulaba-por-camino-negro",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a217a3-092a-7b47-9f1f-223ecf8849f6/og.jpg?v=mwxh6tvb",
 "fecha": "2026-11-26T11:51:29+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "63200b9bd1e3",
@@ -1826,24 +1918,12 @@
 "titulo": "Feroz incendio destruyó un depósito en Almirante Brown",
 "resumen": "El siniestro ocurrió en un predio a cielo abierto, en la esquina de Bradley y Quinquela Martín. Investigan cómo comenzó.",
 "link": "https://www.eldiariosur.com/articulos/feroz-incendio-destruyo-un-deposito-en-almirante-brown",
-"img": null,
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a217a9-b974-7dc9-9cac-2c40014a4d9d/og.jpg?v=mwxhgc9p",
 "fecha": "2026-11-26T11:44:33+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Redacción El Diario Sur"
-},
-{
-"id": "f22a61362239",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Fuerte choque en Longchamps: un auto terminó sobre la vereda y una persona resultó herida",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUmI0M3FpLTdyR2UyVTdkcllmRGNxcU11RDNvM0ZsbXFjXzlLWTBKWEpkbmRGa2tZdDBpaDgwVWlsa3lRaFhjMjdDcWpRT0tBcTVRT2laaTE2TUd6dTN4cWlaM1I2VDN4Wm0zZXR1bmxsWUtvdHFSODlhX1B4ZXhSaklRS3RwYVl5LWlkaXk3WnpGdXlOQ3F4VWp5ckM2TnpVaVc5ZThOdklWX2UxUlIxWHRDdDU1RUxwWEV3SV9rSkFBeFVQ?oc=5",
-"img": null,
-"fecha": "2026-11-26T11:30:18+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "El Diario Sur",
-"autor": null
+"autor": "Redacción El Diario Sur",
+"completada": true
 },
 {
 "id": "ae105819205a",
@@ -1856,7 +1936,8 @@
 "fecha": "2026-11-26T11:19:51+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "El Diario Sur",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "5c8e869442ea",
@@ -1869,7 +1950,8 @@
 "fecha": "2026-11-26T11:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Emmanuel Biset"
+"autor": "Emmanuel Biset",
+"completada": null
 },
 {
 "id": "6241e1e9f8e8",
@@ -1882,20 +1964,8 @@
 "fecha": "2026-11-26T06:13:13+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "NOVA Bonaerense",
-"autor": null
-},
-{
-"id": "e8a6b551e6b8",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Gray recorrió las obras del nuevo edificio de la escuela secundaria N° 43",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnktdUpFV24zR2k2aXcxUWQtR2gtSVUwQWRoWE04VkpjaHVuOThoeDBScVJTbnZhcE13MFpuUmk0aUJjUUdGV2F3cVh5T3VCdmNfbzNDQ2QtOTA0aFROVlRfVlMwLWVCeEtzTmtzSUxGek5ydXNUTXlzdzlZWjNJWVIyZ3M5anVSVXRyS3RBRjdrRVo3QVEwN2hhS3RwbUJhVzRSZXlTLVBNZlhvZnM3cVpGSnROaUZrOThBOE5BeWhQMTJBTGIxWjR3?oc=5",
-"img": null,
-"fecha": "2026-11-26T03:57:57+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": "El Diario de Malvinas",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "90e8aafb1a8d",
@@ -1908,7 +1978,8 @@
 "fecha": "2026-11-26T03:55:01+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Federico Carrone"
+"autor": "Federico Carrone",
+"completada": null
 },
 {
 "id": "58add36df87d",
@@ -1921,7 +1992,8 @@
 "fecha": "2026-11-26T03:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": "Política del Sur",
-"autor": null
+"autor": null,
+"completada": null
 },
 {
 "id": "00e776c70ef4",
@@ -1934,7 +2006,8 @@
 "fecha": "2026-11-25T11:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Andres Cortes"
+"autor": "Andres Cortes",
+"completada": null
 },
 {
 "id": "a76b7860c317",
@@ -1947,7 +2020,8 @@
 "fecha": "2026-11-24T11:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Julián Reynoso"
+"autor": "Julián Reynoso",
+"completada": null
 },
 {
 "id": "766b95ff5f2c",
@@ -1960,7 +2034,8 @@
 "fecha": "2026-11-23T20:01:03+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Federico Carrone"
+"autor": "Federico Carrone",
+"completada": null
 },
 {
 "id": "3f0bb837f47c",
@@ -1973,7 +2048,8 @@
 "fecha": "2026-11-23T11:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Rodrigo Apold"
+"autor": "Rodrigo Apold",
+"completada": null
 },
 {
 "id": "3e46ecfd0cd4",
@@ -1986,7 +2062,8 @@
 "fecha": "2026-11-22T11:00:00+00:00",
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
-"autor": "Rodrigo Illarraga"
+"autor": "Rodrigo Illarraga",
+"completada": null
 }
 ]
 }
