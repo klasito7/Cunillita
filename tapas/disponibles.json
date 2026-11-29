@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-28",
+ "fecha": "2026-11-29",
  "paises": {
   "ar": [
    {
@@ -257,6 +257,10 @@
     "n": "Charente Libre"
    },
    {
+    "k": "corsematin",
+    "n": "Corse-Matin"
+   },
+   {
     "k": "courrierpicard",
     "n": "Courrier Picard"
    },
@@ -331,10 +335,6 @@
    {
     "k": "voixdunord",
     "n": "La Voix du Nord"
-   },
-   {
-    "k": "bienpublic",
-    "n": "Le Bien Public"
    },
    {
     "k": "dauphine",
