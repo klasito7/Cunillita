@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-03T10:05:16.229925+00:00",
+"generado": "2026-12-03T11:27:28.237550+00:00",
 "secciones": [
 [
 "revistas",
@@ -57,10 +57,94 @@
 "url": null,
 "ok": true,
 "modo": "google news",
-"cuantas": 35
+"cuantas": 36
 }
 },
 "items": [
+{
+"id": "9459acc0a880",
+"fuente": "diariosur",
+"s": "local",
+"titulo": "Papá Noel recorrerá Esteban Echeverría en tres jornadas: los bomberos reciben donaciones de golosinas",
+"resumen": "La tradicional propuesta volverá a recorrer distintos puntos del distrito con Papá Noel y el autobomba, una combinación que cada año genera expectativa entre las familias.",
+"link": "https://www.eldiariosur.com/articulos/papa-noel-recorrera-esteban-echeverria-en-tres-jornadas-los-bomberos-reciben-donaciones-de-golosinas",
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a2376a-ae41-70e4-9f22-d1724dd65502/og.jpg?v=mx6ampv9",
+"fecha": "2026-12-03T11:26:46+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": null,
+"autor": "Redacción El Diario Sur",
+"completada": true
+},
+{
+"id": "10cd526b515b",
+"fuente": "diariosur",
+"s": "local",
+"titulo": "Monte Grande: retiraron carteles y columnas deterioradas para prevenir accidentes en la vía pública",
+"resumen": "Las tareas consistieron en retirar carteles publicitarios y columnas en desuso o deteriorados, con la conformidad de los vecinos de cada comercio.",
+"link": "https://www.eldiariosur.com/articulos/monte-grande-retiraron-carteles-y-columnas-deterioradas-para-prevenir-accidentes-en-la-via-publica",
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a23ba2-9c11-7bb3-810f-f3ab1d25f19e/og.jpg?v=mx7grrr5",
+"fecha": "2026-12-03T11:22:39+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": null,
+"autor": "Redacción El Diario Sur",
+"completada": true
+},
+{
+"id": "a7e5373de481",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Palermo fue ovacionado por La 12, tiene un futuro incierto en Platense y suena para reemplazar a su amigo Guillermo en Vélez",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRUJyZWZyUUs3OFhXUzB3dnBTM2tiVE1ueDN2RXIxRWpaaDIxbmVmZVFxMFRPT1JHb2dneVUzQWF4N0JvMTRRU3Z1cmZyMEJRTGZVU1NoQms2SjhXWVVFa2tUSmFORk1yZnFDUWlwYWVGUzE0MjhieXZEbXkwLUhpbDI3SWdyRmRKd1RzVlFOVGZZZUt3V0RSMWtSeWgxNnFPN0ZXUEFzT3haQ19kSy1pMEpLUDJwN3FtaTdWa0daVjh1VUNwNXBkdEhHMm1yaTdEN1VSUlhEOXJzWHBOZ0FvQ21zMUdUZDk1R3VZSHgwYw?oc=5",
+"img": null,
+"fecha": "2026-12-03T11:21:17+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "Infocielo",
+"autor": null,
+"completada": null
+},
+{
+"id": "e1285cc4e46f",
+"fuente": "421",
+"s": "revistas",
+"titulo": "Narradores Ancestrales: el encuentro cordobés que celebra los juegos de rol clásicos",
+"resumen": "Es viernes, 20 de noviembre de 2026, y son las 23:50 h. Subo al último micro que sale de Puente Saavedra. Me va a llevar a Córdoba Capital. Es mi peregrinación, mi particular camino del héroe. Un viaje que ya hice en 2022, cuando el país entero intentaba recomponerse de la pandemia, y que repetí en 2024, durante un…",
+"link": "https://www.421.news/es/narradores-ancestrales-juegos-de-rol-cordoba/",
+"img": "https://storage.ghost.io/c/2b/7f/2b7f69fc-a243-4d2f-ae8e-db8312c6653a/content/images/2026/11/Juego-de-rol-narradores-1.jpg",
+"fecha": "2026-12-03T11:00:00+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": null,
+"autor": "Lautaro Taborda",
+"completada": null
+},
+{
+"id": "71015ad03e82",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "ENTREGA DE LENTES DEL PROGRAMA OFTALMOLÓGICO ECHEverRÍA EN ESCUELAS DE MONTE GRANDE Y EL JAGÜEL – Esteban Echeverría",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTZwSEdxWlJIYXlFS2dIaGpNcXRfd0g0SlBSaXF0eFFfcVF2SzdKa1dsUzYwV3I1N0syZDJzZDYyZG9xaUVEVHRxLW1uTWpIaTJNUGJocjJxSnV5N3MyX1VCNlNwMnkydS1GdnVPd1FhZ1VHZ3lsMjRRaFMxZjJFeFJBZGZVYkxwSTlIZmZZcmdqbTFGRFBHUVE4R2xGcXdnaEVlSzY5VU51MjlQUy11eS03VDBWMzdVR01MTi12LTJrQ2syM25udkNURUZEZw?oc=5",
+"img": null,
+"fecha": "2026-12-03T10:59:07+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "Esteban Echeverría – Municipio",
+"autor": null,
+"completada": null
+},
+{
+"id": "7573d47ef4bb",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "¿Se va a Vélez Sarsfield? La U aborda el interés del equipo argentino por Fernando Gago",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ0VqSG91Y01YMVhYbDB0elFHUDVCQk5HM3Z5RVBNZ2EzUHNQTDZmNWdJcXpvRnhSQnRFR2h2cUtXb0V2RVR2Ny1kanZVY2J2NGVVM2tnTVpzd0NPRjFQM1JRblVleW9YWjRWd2hQQ3JGaGcwbXVCT3ZENWRUeDFxd0RPV0VTT09nWkd6MVFqY1BKNFJKdU1jeEFNaGF1R1NPZXZIVWcweFNsMHlyYjNlc2xwbWNxYTYwdmpOeWJ1azZ6VDlvVkZqWFpVekxfd9IB7wFBVV95cUxQTWpVemdTLWxsTHdYb1NWZGxtMUh6bVBUcF9nMFdfYmpVOUxvQk16aVQ0TmpPcVk1Y3pKajNVUmpfUjQ4a3A2dFZJWnA0MlVOS3k5NGpZNzlDM1Y0N2hYZGEtd0JzMmZQT05pbkhRTXN2Y0ZOd1o1NlM2WC1WbXEwdjRZanZfbXpYRVlKZWhsNnhpNkhSbGFQT0VyUjQ4b3Byd3MxVU12UzJyc3hOR3pNZ1JGMndmek1NM2dtZG04WWJvUVFqSkI5bEFPOUtaaDdtdDl2Ty1hcmxBMHBxU1JsbEhNd1pLNmE2RlJnQV9aOA?oc=5",
+"img": null,
+"fecha": "2026-12-03T10:12:36+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "La Tercera",
+"autor": null,
+"completada": null
+},
 {
 "id": "3719a285dc6f",
 "fuente": "velez-gn",
@@ -86,6 +170,20 @@
 "fecha": "2026-12-03T02:23:04+00:00",
 "visto": "2026-12-03T10:05:16.229925+00:00",
 "medio": "Data Conurbano / NET",
+"autor": null,
+"completada": null
+},
+{
+"id": "380a1988f643",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Atlético Tucumán vs Vélez Sarsfield highlights",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94R3hDbXZOVU9NYzdmeUNSSnVBVWRUMVF2azBwLUpla3RWU3c2emV4bDRLc1E5bWZXTjJtcWFFZk9qSjB1TEQ3TExBTFhvb2M2N3NrWS1GY254Zw?oc=5",
+"img": null,
+"fecha": "2026-12-03T00:19:21+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "懂球帝",
 "autor": null,
 "completada": null
 },
@@ -160,6 +258,20 @@
 "completada": true
 },
 {
+"id": "be6336e06344",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "“Va a seguir con nosotros”: Mayo descartó eventual partida de Gago a Vélez",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakRHbGJOSERkdDlxTEItcEVRdkdPeU0tVUZGem9Ld3gzMThscFBWeFpvY013TGkwNmpocWE1aFpiazN5SVdtQ3dQYW1NUi0tMldpSGJsbGdMUE5JZHJRUnhiLTFYaDdneTE3UmxoV1V6akFHMzhXQ2pZVFRISG05a09jMlVYajdBcjB6c3Myam5sLVV2TDhzX0NR?oc=5",
+"img": null,
+"fecha": "2026-12-02T22:24:06+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "www.triunfo.cl",
+"autor": null,
+"completada": null
+},
+{
 "id": "6585446de83c",
 "fuente": "velez-gn",
 "s": "velez",
@@ -216,15 +328,15 @@
 "completada": null
 },
 {
-"id": "94ee6c126dc1",
+"id": "16af961c54d6",
 "fuente": "velez-gn",
 "s": "velez",
 "titulo": "Ricardo Álvarez abre las puertas a Marcelo Bielsa para dirigir a Vélez: \"Claro que entra en el análisis\"",
 "resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLW1VdUk1OUhJbTV1QkpXSVJTLTNxLWk4bmViQURVWVZ0X3dLSGJZOFlnbnM2WDFyOXlSN1hFeEhWM1NLdkEtRUhvb3lFOC1fZV9zT1p4b1plNTg2c3lXc0Q4NHZSZU1sUlZzM0VXa0pYcE1hd2dLWUFCU0dUQ3REN2hEdzBiWjJXanU3VUNmMmdIX2p4dnY1ZjdwQzBtZ0JCVXFfRVVKZ3BjZFUwaW50U1VKY2djeUZhM2d3RVB5ajJ2Mm9XaHNaZlRhZ0JFSEpHSVBsenYzVThHdGc0UW1NRFJ5NVBPRFRzVjFhRXhB0gHzAUFVX3lxTFBLb2hFZTB0X2didkRkMWE4V3JTVmNpRlVQNWxwMktfaWp4c1dCN2NWUzR1SzNQOGJXU0dLRUl4RmotOTRxQnc0Tng0YjVIWDg5MFFkNHVOTUtidi1WTmxEaUtpdm9hNUdxTVB4RXozaUhTZVkzcHp3Q0tmYnlGV0UwMWRvWnUwYTRZSk9vRDhNMVdXODh6NGJtamo2SlNIdjZVcERlZ3F5MHBnRjRQejR3WTVrYUJFYWJPb01adWotVmJzSk5WR1dSWGkzNmxxS1Bvck1Hczh2OWctOEg1QURlbVc2RDVkVGM4Ui1fUF9LUFVsYw?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQS29oRWUwdF9nYnZEZDFhOFdyU1ZjaUZVUDVscDJLX2lqeHNXQjdjVlM0dUszUDhiV1NHS0VJeEZqLTk0cUJ3NE54NGI1SFg4OTBRZDR1Tk1LYnYtVk5sRGlLaXZvYTVHcU1QeEV6M2lIU2VZM3B6d0NLZmJ5RldFMDFkb1p1MGE0WUpPb0Q4TTFXVzg4ejRibWpqNkpTSHY2VXBEZWdxeTBwZ0Y0UHo0d1k1a2FCRWFiT29NWnVqLVZic0pOVkdXUlhpMzZscUtQb3JNR3M4djlnLThINUFEZW1XNkQ1ZFRjOFItX1BfS1BVbGPSAfMBQVVfeXFMUEtvaEVlMHRfZ2J2RGQxYThXclNWY2lGVVA1bHAyS19panhzV0I3Y1ZTNHVLM1A4YldTR0tFSXhGai05NHFCdzROeDRiNUhYODkwUWQ0dU5NS2J2LVZObERpS2l2b2E1R3FNUHhFejNpSFNlWTNwendDS2ZieUZXRTAxZG9adTBhNFlKT29EOE0xV1c4OHo0Ym1qajZKU0h2NlVwRGVncXkwcGdGNFB6NHdZNWthQkVhYk9vTVp1ai1WYnNKTlZHV1JYaTM2bHFLUG9yTUdzOHY5Zy04SDVBRGVtVzZENWRUYzhSLV9QX0tQVWxj?oc=5",
 "img": null,
 "fecha": "2026-12-02T21:45:47+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
 "medio": "DSports",
 "autor": null,
 "completada": null
@@ -482,6 +594,20 @@
 "completada": null
 },
 {
+"id": "9565d2423615",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Confirman un brote de influenza aviar en gallinas de traspatio en Esteban Echeverría",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TTmFkamF0bWJ1c3BjRklWaFY3cm1DVkdGRzhxNFJsNUUyVnYyOWZ5LS01Nlp2U2pYRlktV25Nbk5HR2I1RFRXLTR3Y1M2SGpTak5fRDFvRkpyTnMtR3c?oc=5",
+"img": null,
+"fecha": "2026-12-02T18:16:53+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "www.examedia.com.ar",
+"autor": null,
+"completada": null
+},
+{
 "id": "90caed7f808a",
 "fuente": "velez-gn",
 "s": "velez",
@@ -538,30 +664,16 @@
 "completada": null
 },
 {
-"id": "10e153c3d30d",
+"id": "3ed92d559680",
 "fuente": "velez-gn",
 "s": "velez",
-"titulo": "Marcelo Bielsa está en los planes de Vélez para reemplazar a Guillermo: “Entra en el análisis”",
+"titulo": "Guillermo Barros Schelotto cerró su ciclo en Vélez ¿Llegará a Racing?",
 "resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObWFUNXJOZFBOV0hrNTB1dzNTZHFTQmxyU3RfeEFhSXNuY1NlWnIwelBJVzAzenZGM0ppaXRRXzBybGFYRUdFYjBXcHM4WVNaMGZYcGhVRnZ2Mmxrcl9wV2JDQUJsQXN4d01iNXR0MUN2YTdIakdGa2hPdnFCRlRfbmJzdGp1RUNZOEw3OFVKQ0RuY0pKNHlCcGVpT2VxRkhwYmJfVUpFU3IxMkZUd0xTU0wwSGFFbkRfRkROY0ZIOFVVcldQaDMzTHBB0gHPAUFVX3lxTE9fVHRscDBpelZMbzQ2cHU3S3hkTE1XWXVpckxJVEtmckplcDhIWG9PWW9YY3hZUl94UXdoN0RLdFVTSEhTWmJnalE5WGg3RFlWSnB0dDA5MC1zaHNlVzFYQnZBNUk3Rm1xWG45UVhrNUlWRFhvSkhXX3ZxREVGY3VNdUZPMWJJR0RlZDR2Z2N4dHU3OFlTbHprOWFDYzJMeXhsU1J0d2ZQeVB0Rlc2a3Z5Q0FaZnBJd0ttcmtFSXdtZnUzTl9GdkM1S3ZlbDVLRQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOG51alhkUV9tVnJ0UW1DVVVUSExhdjdyd2JKeEs0TjJCck1DSVVsLUZFa1dLdU5pbHVBdFB2Sk9tblRlRTBnWmoxaFBXcnNXVTdMenlPbUFnRzVLUEZPZzN3QjJxZmpKWnIyNVBhSEJvZzBBVHhaeWpkQ24tRHdGZmlDWmJYQ2NubDkwUDlLS0tuUVNJeHJlVVBidWRUY2xtdS12Y0hxTmtNcnU3RTFTU0N1M3FzQjd50gG-AUFVX3lxTE1YQU1xYjhGTThKR2xvU1p2WTIwODlaME1KZnEyTnBnb0NvNmVyWExTUlBadkJUdi04c3hCMkREaC0tMzZMS2hJMEpvT21LQ1BOd2Z3STJCa3dtdGxMODZQSjhmbktabnRBdzlNSzRaZDQxUDFQMFNjYWdDVWJIYk91MTZJc1BsdzQxWHNSZXBiYTFXV1hWZHRDSUN0RHo0UkhFcUZGLXZUN0pzcTlVLTdyRlJVNThOLTZwQTdRdkE?oc=5",
 "img": null,
-"fecha": "2026-12-02T17:28:29+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "Bolavip Argentina",
-"autor": null,
-"completada": null
-},
-{
-"id": "c5a26b3c5fca",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Confirman un brote de influenza aviar en gallinas de traspatio en Esteban Echeverría",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWFwUzZCLUNyaGZXdWFsanlJd1lYMUd1WG1tOXVHVnluVWx5UjlHRWVPWXZOYzYwbEM4ZTV2V1NCMVdiRnk1Z2VZY2ZpVnpnUEZhNTB3ZTBNOXlYY290QW56Xy1vU3JZWDJic1RpaGllT2VLTk5EZWhJamQ3ejUwbmRveWE1NlR5bnYwLWdIS0ZaaHNmS3pVZ1Iyd3h5dHp1RHlTYjBHcUVVcmZLbzJjNmRYTDlTWjZu?oc=5",
-"img": null,
-"fecha": "2026-12-02T17:28:01+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "radio master lujan",
+"fecha": "2026-12-02T17:22:40+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "Uno Entre Rios",
 "autor": null,
 "completada": null
 },
@@ -576,6 +688,20 @@
 "fecha": "2026-12-02T17:12:35+00:00",
 "visto": "2026-12-03T10:05:16.229925+00:00",
 "medio": "Olé",
+"autor": null,
+"completada": null
+},
+{
+"id": "86c330a1b809",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Guillermo Barros Schelotto dejó Vélez y en Avellaneda se disputan su llegada",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkZYTXNWbG1paS1UeE10VmpsblpuRERxMDFRNEpaX1pRZFN4WEFKdkdjWGNzU0ZubUcxZGRIZ2VXLWlzX0xUNW84cTJQRU1DYVN0WVdVSEstODdsUWxURllxaGhjMmx4cThBUXJ3czhjYm9rYzZYOGNPR0VyVG9UYzkwZW5lSWV2TThvWnRTNzhmNmhxZjRTeVlBaWRnQ0Y1X2fSAacBQVVfeXFMTmIxMTUwQnNfdnFTUFhfNzVER2dqVDBmRDI3cDBGZk1wS2FValBEX3hmSEZ1d0xkU1dPNlFqOU5qa0t6dXNObmIwR1l4bnFqVWlIRkdxMkxENTRNd01IUUlhUHRfbFJPMkY1aW1NVmR2Q3ViUy13bG9Ub3ZZaTlXRTV1ckVOOTBWQjk1WHJuX0ZxUXpxRzh2SlpiTWNPSzJ6MkNPOS1RcXc?oc=5",
+"img": null,
+"fecha": "2026-12-02T16:57:28+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "lt9.com.ar",
 "autor": null,
 "completada": null
 },
@@ -608,16 +734,16 @@
 "completada": null
 },
 {
-"id": "a87ff59cb730",
+"id": "b808b51887be",
 "fuente": "velez-gn",
 "s": "velez",
-"titulo": "Gago se acerca a Vélez: cómo es su situación contractual en U de Chile",
+"titulo": "Atenta la U: Aseguran que Vélez Sarsfield buscaría el fichaje de Gago para el próximo año",
 "resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTDFPM2ttTjE3eXZmc3dLRjNlV3g0Zl9DbU0xQmF5SjYtV21jN2JoRkhmYWg3cS1LYzY0TmVXQzVrb3VNdE1QMHl1WnBqSjFtaWJkU1VoUFJPdS01czdRdHNGWE41TDhCbWo4ZHZxVEVqYXd2YUxNcUw2T2hBVVVrT21EMmRmd2VmX2txREladmtzRVRBR1VrYjI0SFR3TWJFaTEyMXdqQnZvUU5od3RKQVZPMTUzeFROZ0N2UEVlcW94a0szNjFxOVV3ZFhHVmpmbzRXcWlkUWs5bTM1SlhSSGhKcUFFOS1kcWtF?oc=5",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3pPcTBucXVhSGdjM0xvelhjemJpSTlyWVhlSlBwelNlc1c3NnFyOEd0RFV0SzVrRGtZNG0yYzAzSEdCT2pKZ1FEMDliTER1akRYX1NmaTlrY29xdEZOSXVXc3lVbFBWNXpKMUhDZHhlOTV5M1FqYVk0MGRjMWlmVEVJSC0wN2NGRkIwV2w2NHJ4MTJxRG9uUHFvODBJS01NZjRCckZZbE5INnRyYnU3Tw?oc=5",
 "img": null,
-"fecha": "2026-12-02T16:33:42+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "TyC Sports",
+"fecha": "2026-12-02T16:38:01+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "www.triunfo.cl",
 "autor": null,
 "completada": null
 },
@@ -648,20 +774,6 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
-},
-{
-"id": "933981dfec6a",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Bombazo en el fútbol argentino: Barros Schelotto dejó Vélez y está a un paso de Racing",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdFV4aWhiRDBpcUtkNXVQWlBmMlI0RzVydzU3WjllYU5BM0NtU0E0VnpVUFZjMHhkdmM3UWl3MXFQVVJXRDczU2tPNEp4b1FwSWxFTWNZZDBnemYwTmJvUXZQOEg1TXJxR0lwY0k4NjJZek9LcjBOcmVCa3FBckx6cXlPNlZiRlZjV0MtaU83bGpIdFV3bmpFb0ZSYnBDWWJ3Vm5IYi1sUjhXYkllbm5lVnc2YTRZM3EycVZPY05IUmZSR0xNSUM5X0czT0xUYkhROTZTQUJ1cmXSAd4BQVVfeXFMTWNtQTFxaW1NNDQxMWxLQ29aZUpHZXJqN2t0dkh2WVdXWXRxTTB3WG9jSnNWSEt5cTdReXM0cENUY19WczdmTmV0WU9xWnFETVZBbjBzVGR3T3VnLTNFZ3JWVTY0LUxpUmNveTVfU0VBblF2NTRHbnBneVFrUFpGNmZ2Q1JLYTBkWGZ5REZ1UWthdTk2N1R5d2d3U3NVMjJRelpIQkdsb2pJWXEyRGdrcF83WlVNVmRZRl82U2N3WDl1bHBDVXFjRjBFNDk5eDV6NTQ0WF9SRjY5OEVxb213?oc=5",
-"img": null,
-"fecha": "2026-12-02T16:11:57+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "Alerta Digital",
-"autor": null,
-"completada": null
 },
 {
 "id": "58380a0ddae4",
@@ -734,20 +846,6 @@
 "completada": true
 },
 {
-"id": "eac8bf356133",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "La Ciudad inauguró \"El Fortín de Villa Luro\", el nuevo espacio para los hinchas de Vélez",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95Q1NqS1ZxcndPX0ltcl9CU0p6cGlQY0RhVjJEOEZnQ1JrMlZlVHZyRDRmQm1vdEpHY3ZjZVpqVlFhVkt5dlZ2RGFtRmJvdFBHNjUxd2hkWlhWMjdPTnc?oc=5",
-"img": null,
-"fecha": "2026-12-02T15:03:42+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "www.examedia.com.ar",
-"autor": null,
-"completada": null
-},
-{
 "id": "a0ed1457fcdd",
 "fuente": "velez-gn",
 "s": "velez",
@@ -790,20 +888,6 @@
 "completada": null
 },
 {
-"id": "b1f6bdc7354d",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Guillermo Barros Schelotto se fue de Vélez y es el principal candidato para dirigir Racing",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcklOZThVd2dlWVY2SzVEVjVRdEV1dm1UWVJVMHpTRFBhdC1HOW9mekRnNFMzSDNISzhrRGlaSTZRcDVMTHg2U1Bzc1ctdU9KTE9GaFNpMF9mR3VQVHFSZG0wcFFZaGVIRlVNc2pIRWlWenlVTDZqZFBpRkhwNUVnanUzcjZpTWQ3SVNsTDhNNmE?oc=5",
-"img": null,
-"fecha": "2026-12-02T14:05:50+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "Canal Doce Misiones",
-"autor": null,
-"completada": null
-},
-{
 "id": "34832618934e",
 "fuente": "muyfuerte",
 "s": "noticias",
@@ -814,20 +898,6 @@
 "fecha": "2026-12-02T14:03:46+00:00",
 "visto": "2026-12-03T10:05:16.229925+00:00",
 "medio": null,
-"autor": null,
-"completada": null
-},
-{
-"id": "bcef24f6801c",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Guillermo Barros Schelotto renunció en Vélez, Racing lo tiene en la mira y Fernando Gago aparece como candidato para reemplazarlo en Liniers",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVUludXNKak1jakttTkFPWlRfZUQzYUYyZ21rakt2YlJiUmh5OUFfcXNkcTBvM0hEaHRqMDJ2d3hWU0pEcG43SWVHRE9WTHItM3kzYVpvWUpBbVBjZktvQUowRFZwUlREcE9xWThTamswS0pkVEltWjNFRjA1a19iZHdUUG9nSWV0ek1OWkstb3V1RmhIQ1ZXUmlPNjYzWElkSk1zNTJ6SzE5dk93SkZJWXhINU82ZkhpckVmN0ROS1VldXpETjVSTHVrQjAtWjdQUzE3aFVrdTE3c2MyTGppZWQ0NUZCcWxtRDBVX2tnOU1FLWduaGpkTlB30gH_AUFVX3lxTE5PTThEWTgxazQzYy1SOGpKSGMtbXhIQXFCQTVja0pNS2Y2Y05yTElMY2dwT2Q1SXUyRDJwTmJobzd6M0Q0WEhVdG83M2ZjOUFMUTJPMEYyUkFsRmxpNW8weW42Wm55cmRjMjJrdmFMRmhjRXFPXzBNbE9ZbjFDVDBfRXo1aklSWUthc3JpNG96XzRzdWxfOG95cHNHRE1GNzF4YWJySE1ZUTVYRnR3cVJqYU5VNnJpZkp2MW5IeGJobm1tLXVncjg3Y25taVYybGpPc041ZURqTkdma0YwZ1g4Vk1ldkc1MHM3ODBwMHpvaS1NOFR2cDhCaU1vNDB5dw?oc=5",
-"img": null,
-"fecha": "2026-12-02T13:55:00+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "Ambito",
 "autor": null,
 "completada": null
 },
@@ -870,34 +940,6 @@
 "fecha": "2026-12-02T13:37:23+00:00",
 "visto": "2026-12-03T10:05:16.229925+00:00",
 "medio": "Esteban Echeverría – Municipio",
-"autor": null,
-"completada": null
-},
-{
-"id": "be55b424e611",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Don Omar en Argentina",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XNnNZMjQ5YjVZRmYwbEl5QVBEb1JPbTdWVHhsbWdZUHdhWkNDY2ZLQzBEN3pqWEZIMkI1TnZMY3I1OVhNeC1VVWRFeVFfcXpMYUFmeEFnd0w1aDVXSFpKOVJB?oc=5",
-"img": null,
-"fecha": "2026-12-02T13:27:45+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "Indie Hoy",
-"autor": null,
-"completada": null
-},
-{
-"id": "0785c8a2aa34",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez confirmó la salida de Guillermo Barros Schelotto y crecen las chances de que llegue a Racing",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU2dPamwwTEZyV1BrSDQ2ZnhvTWZhMHlIWUhPQlUyZTNCRFc4OHRlNGUxeHVKd21rd3BaMmQyVWVtZW1GTjBlLTF6Mm1QQmFmR04yNDRiYnZlc1VseWtCamxoa3pzUmxLZVl6aUh1XzVKVFB0S0czME5NN29uS3o2cWQ4RmxsVmpWcXd6Mk5meU5PWDRDYjNKUmNiSTVPcWRXU3RJOVdiWUQtZHRLdVhWckZlRlEzMXotbmc?oc=5",
-"img": null,
-"fecha": "2026-12-02T13:26:51+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "El Esquiu",
 "autor": null,
 "completada": null
 },
@@ -1644,20 +1686,6 @@
 "completada": null
 },
 {
-"id": "3af88b3a5aee",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Fernando Gray acompañó a Gustavo Sylvestre en la presentación de un libro sobre el legado de Francisco y la justicia social",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR2VLbXNqZmVBcEttdlZFN3FoNFJQVi1kQTJHM3R5X2EzUVMtQUhPUHc1aVlIMGtXUGdXWW40WDB6T0xqYjNpYVF3UV8tLS1oMXBvU3BUYm03MmFCaGtVcHdwT01fcTNzM1o3Uk80Q1EtSXljZGozMmxlYmdaX2dzQmpfazNPU2RkV2hfdmRSX2dqNXkxTXpKN3E5UDQ5enZhUGQ5cFRkbkZFNDd4RzQyQnJEb3JYQ1VOZmZrNVZOR3I0OUF4bEduYjc0UDBTOUswdEpTUVVTT2lXUjdsVy1OYzRVLUtEUXRMS3d0YTFERUFEMzNGSkxydUZmVVdfYXE3QTlwa3RwRTlhT3Vt?oc=5",
-"img": null,
-"fecha": "2026-12-01T12:03:52+00:00",
-"visto": "2026-12-03T10:05:16.229925+00:00",
-"medio": "elconurbano.com.ar",
-"autor": null,
-"completada": null
-},
-{
 "id": "1e118f69b0b6",
 "fuente": "diariosur",
 "s": "local",
@@ -1714,32 +1742,18 @@
 "completada": null
 },
 {
-"id": "803c8796d0db",
-"fuente": "diariosur",
+"id": "f0ed5ec07475",
+"fuente": "echeverria-gn",
 "s": "local",
 "titulo": "Luis Guillón: se incendió un transformador y evacuaron un edificio",
-"resumen": "Un transformador se prendió fuego cerca de las 21 en un edificio de Luis Guillón. Los vecinos evacuaron con sus mascotas y tres propiedades quedaron sin luz.",
-"link": "https://www.eldiariosur.com/articulos/luis-guillon-se-incendio-un-transformador-y-evacuaron-un-edificio",
-"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a22ef7-be09-7438-9610-a5984ea74bb9/og.jpg?v=mx3y8nsr",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGhVeDBpWC1IT3RKUzR4dFFtRTBtR3NaOEZnUzVGN1liV0Jja2R6eFlKclZILUtGOXRvd2Z5VndXa1VLMDlpTGpDY1dVU3I5S1l6aTh6bWVHRjdXQ3Q1em1pU3YwNVYyX1VTTEMwc1pMTzlhRnRpb21WUHI1cjBIRTZITDEwWUFNWnFGUjk1VUlWWlF2dUxIWjRvX0ZaSlgzdkpGdXRn?oc=5",
+"img": null,
 "fecha": "2026-12-01T00:24:24+00:00",
-"visto": "2026-12-02T06:52:58.946980+00:00",
-"medio": null,
-"autor": "Redacción El Diario Sur",
-"completada": true
-},
-{
-"id": "e6a29b4041ed",
-"fuente": "diariosur",
-"s": "local",
-"titulo": "ADIAB: todos los campeones de las Copas Oro, Plata y Proyección",
-"resumen": "Las finales se disputaron el sábado pasado en tres sedes y consagraron a los ganadores de las categorías 2013 a 2020.",
-"link": "https://www.eldiariosur.com/articulos/adiab-todos-los-campeones-de-las-copas-oro-plata-y-proyeccion",
-"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a22ef3-2c2d-78fa-9b3c-f28c13b9748e/og.jpg?v=mx3y28zy",
-"fecha": "2026-12-01T00:16:43+00:00",
-"visto": "2026-12-02T06:52:58.946980+00:00",
-"medio": null,
-"autor": "Redacción El Diario Sur",
-"completada": true
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "El Diario Sur",
+"autor": null,
+"completada": null
 },
 {
 "id": "4311866c731e",
@@ -1826,6 +1840,20 @@
 "completada": null
 },
 {
+"id": "5fff0627a7bf",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Seven de la URBA: Lomas Athletic se llevó el título en la Copa de Plata",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSEktZThOOWxJV3gwNEJraTNRNUNnalFTeDdSM0ZaaVI2WWtrOTEwN1l4OGRkVnpDd3pRTE5SQVUzUUxzekVJakN5QnpNRTd5eFpDZDg5aENqQUg4bkI2WWlkZlBfOEg4NE05Nm4tSU5aZWNfMUdUV1pvTFFFbjNreVQxVk1pWk9NN0gyQ25fWEN6bXRhdnFkZURkWTFzbmJyMUpDV3BMQmlpeDZU?oc=5",
+"img": null,
+"fecha": "2026-11-30T11:44:26+00:00",
+"visto": "2026-12-03T11:27:28.237550+00:00",
+"medio": "El Diario Sur",
+"autor": null,
+"completada": null
+},
+{
 "id": "b25bf6155018",
 "fuente": "echeverria-gn",
 "s": "local",
@@ -1851,20 +1879,6 @@
 "visto": "2026-11-30T22:29:38.635385+00:00",
 "medio": null,
 "autor": "Zipi González",
-"completada": null
-},
-{
-"id": "bf24d1e2eb1c",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "OPERATIVOS DE SEGURIDAD Y CONTROL VEHICULAR EN 9 DE ABRIL Y EL JAGÜEL",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTMySnhTdkFFZGRWakN6WUpJSFA2WDNIb25iOVZMTjBXODhoOUFBUTZXblR0aTVQd1pKdGRYejRJdlJ6ZF9PZmZiMEJSWUhWSzBPQ0d3QzJIcXUxNmtWdDdvU1V3SjJpY0RHc282eGV6eWg0RXdSS1pRdnpjSDlvVV9PWU9zdzgwYXBSU3JpNTM4dlZxVzR0dV9QX3E2c1pWY2RHUUI5N1hLSGs?oc=5",
-"img": null,
-"fecha": "2026-11-30T10:47:26+00:00",
-"visto": "2026-12-02T06:52:58.946980+00:00",
-"medio": "Esteban Echeverría – Municipio",
-"autor": null,
 "completada": null
 },
 {
@@ -1935,20 +1949,6 @@
 "visto": "2026-11-29T02:30:14.598927+00:00",
 "medio": null,
 "autor": "Julio Alonso",
-"completada": null
-},
-{
-"id": "5c8e869442ea",
-"fuente": "421",
-"s": "revistas",
-"titulo": "Réquiem para el aceleracionismo",
-"resumen": "Y el gran Cronos se los iba tragando, a medida que cada uno llegaba del vientre sagrado de su madre a sus rodillas. Hesíodo. La escena En el año 2017 se publica en español una compilación realizada por Armen Avanessian y Mauro Reis, en Caja Negra, titulada Aceleracionismo . El subtítulo era “Estrategias para una…",
-"link": "https://www.421.news/es/aceleracionismo-que-es/",
-"img": "https://storage.ghost.io/c/2b/7f/2b7f69fc-a243-4d2f-ae8e-db8312c6653a/content/images/2026/11/aceleracionismo-portada.jpg",
-"fecha": "2026-11-26T11:00:00+00:00",
-"visto": "2026-11-29T02:30:14.598927+00:00",
-"medio": null,
-"autor": "Emmanuel Biset",
 "completada": null
 }
 ]
