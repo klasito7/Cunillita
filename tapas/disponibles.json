@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-02",
+ "fecha": "2026-12-03",
  "paises": {
   "ar": [
    {
@@ -75,6 +75,10 @@
    {
     "k": "5dias",
     "n": "Cinco Días"
+   },
+   {
+    "k": "deia",
+    "n": "Deia"
    },
    {
     "k": "diari_tarragona",
@@ -155,10 +159,6 @@
    {
     "k": "lanuevaespana",
     "n": "La Nueva España"
-   },
-   {
-    "k": "laprovincia",
-    "n": "La Provincia"
    },
    {
     "k": "larazon",
@@ -519,10 +519,6 @@
    {
     "k": "daily_telegraph",
     "n": "Daily Telegraph"
-   },
-   {
-    "k": "evening_standard",
-    "n": "Evening Standard"
    },
    {
     "k": "the_independent",
