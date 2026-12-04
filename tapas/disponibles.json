@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03",
+ "fecha": "2026-12-04",
  "paises": {
   "ar": [
    {
@@ -519,6 +519,10 @@
    {
     "k": "daily_telegraph",
     "n": "Daily Telegraph"
+   },
+   {
+    "k": "evening_standard",
+    "n": "Evening Standard"
    },
    {
     "k": "the_independent",
