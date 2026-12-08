@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "paises": {
   "ar": [
    {
@@ -455,10 +455,6 @@
     "n": "St. Louis Post-Dispatch"
    },
    {
-    "k": "star_tribune",
-    "n": "Star Tribune"
-   },
-   {
     "k": "starledger",
     "n": "Star-Ledger"
    },
@@ -493,6 +489,10 @@
    {
     "k": "washington_post",
     "n": "The Washington Post"
+   },
+   {
+    "k": "times_daily",
+    "n": "Times Daily"
    },
    {
     "k": "tribune_review",
