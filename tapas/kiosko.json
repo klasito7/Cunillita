@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "items": {
   "clarin": {
    "code": "ar_clarin",
@@ -23,7 +23,7 @@
   },
   "capital": {
    "code": "ar_capital_rosario",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "capitalmdp": {
    "code": "la_capital",
@@ -31,7 +31,7 @@
   },
   "rionegro": {
    "code": "ar_rio_negro",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "ole": {
    "code": "ole",
@@ -39,35 +39,35 @@
   },
   "marca": {
    "code": "marca",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "as": {
    "code": "as",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "mdep": {
    "code": "mundodeportivo",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "sport": {
    "code": "sport",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "lequipe": {
    "code": "l_equip",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "gazz": {
    "code": "gazzetta_sport",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "cdsport": {
    "code": "corriere_sport",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "abola": {
    "code": "a_bola",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "esto": {
    "code": "mx_esto",
@@ -75,19 +75,19 @@
   },
   "elpais": {
    "code": "elpais",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "elmundo": {
    "code": "elmundo",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "vanguardia": {
    "code": "lavanguardia",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "nyt": {
    "code": "newyork_times",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "wsj": {
    "code": "wsj",
@@ -107,19 +107,19 @@
   },
   "telegraph": {
    "code": "daily_telegraph",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "independent": {
    "code": "the_independent",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "cdsera": {
    "code": "corriere_della_sera",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "parisien": {
    "code": "parisien",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   "folha": {
    "code": "br_folha_spaulo",
