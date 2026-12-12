@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "paises": {
   "ar": [
    {
@@ -125,6 +125,10 @@
     "n": "El Diario Montañés"
    },
    {
+    "k": "eldia_valladolid",
+    "n": "El Día de Valladolid"
+   },
+   {
     "k": "eleconomista",
     "n": "El Economista"
    },
@@ -155,10 +159,6 @@
    {
     "k": "lanuevaespana",
     "n": "La Nueva España"
-   },
-   {
-    "k": "laprovincia",
-    "n": "La Provincia"
    },
    {
     "k": "larazon",
