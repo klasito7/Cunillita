@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "items": {
   "clarin": {
    "code": "ar_clarin",
@@ -7,11 +7,11 @@
   },
   "nacion": {
    "code": "nacion",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "cronista": {
    "code": "ar_cronista",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "tiempo": {
    "code": "tiempo_argentino",
@@ -23,7 +23,7 @@
   },
   "voz": {
    "code": "ar_voz_interior",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "capital": {
    "code": "ar_capital_rosario",
@@ -31,7 +31,7 @@
   },
   "capitalmdp": {
    "code": "la_capital",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "rionegro": {
    "code": "ar_rio_negro",
@@ -39,7 +39,7 @@
   },
   "ole": {
    "code": "ole",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "marca": {
    "code": "marca",
@@ -75,7 +75,7 @@
   },
   "esto": {
    "code": "mx_esto",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "elpais": {
    "code": "elpais",
@@ -95,19 +95,19 @@
   },
   "wsj": {
    "code": "wsj",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "wapo": {
    "code": "washington_post",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "usatoday": {
    "code": "usa_today",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "latimes": {
    "code": "latimes",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "telegraph": {
    "code": "daily_telegraph",
@@ -127,11 +127,11 @@
   },
   "folha": {
    "code": "br_folha_spaulo",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   },
   "uypais": {
    "code": "uy_elpais",
-   "date": "2026-12-14"
+   "date": "2026-12-15"
   }
  },
  "sin_tapa": []
