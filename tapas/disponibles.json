@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "paises": {
   "ar": [
    {
@@ -75,6 +75,10 @@
    {
     "k": "5dias",
     "n": "Cinco Días"
+   },
+   {
+    "k": "deia",
+    "n": "Deia"
    },
    {
     "k": "diari_tarragona",
@@ -155,10 +159,6 @@
    {
     "k": "lanuevaespana",
     "n": "La Nueva España"
-   },
-   {
-    "k": "laprovincia",
-    "n": "La Provincia"
    },
    {
     "k": "larazon",
@@ -609,20 +609,12 @@
     "n": "Al Día A.M."
    },
    {
-    "k": "mx_correo_gto",
-    "n": "Correo - El diario del Estado de Guanajuato"
-   },
-   {
     "k": "mx_diario_yucatan",
     "n": "Diario de Yucatán"
    },
    {
     "k": "mx_debate_culiacan",
     "n": "El Debate de Culiacán"
-   },
-   {
-    "k": "mx_debate_mochis",
-    "n": "El Debate de Los Mochis"
    },
    {
     "k": "mx_eleconomista",
