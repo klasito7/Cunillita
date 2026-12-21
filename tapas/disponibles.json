@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "paises": {
   "ar": [
    {
@@ -245,10 +245,6 @@
    {
     "k": "milano_finanza",
     "n": "Milano Finanza"
-   },
-   {
-    "k": "tuttosport",
-    "n": "Tuttosport"
    }
   ],
   "fr": [
@@ -550,10 +546,6 @@
    }
   ],
   "br": [
-   {
-    "k": "correio_braziliense",
-    "n": "Correio Braziliense"
-   },
    {
     "k": "correio_bahia",
     "n": "Correio*"
