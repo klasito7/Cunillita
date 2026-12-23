@@ -1,17 +1,17 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "items": {
   "clarin": {
    "code": "ar_clarin",
-   "date": "2026-12-20"
+   "date": "2026-12-23"
   },
   "nacion": {
    "code": "nacion",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "cronista": {
    "code": "ar_cronista",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "tiempo": {
    "code": "tiempo_argentino",
@@ -23,115 +23,115 @@
   },
   "voz": {
    "code": "ar_voz_interior",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "capital": {
    "code": "ar_capital_rosario",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "capitalmdp": {
    "code": "la_capital",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "rionegro": {
    "code": "ar_rio_negro",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "ole": {
    "code": "ole",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "marca": {
    "code": "marca",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "as": {
    "code": "as",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "mdep": {
    "code": "mundodeportivo",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "sport": {
    "code": "sport",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "lequipe": {
    "code": "l_equip",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "gazz": {
    "code": "gazzetta_sport",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "cdsport": {
    "code": "corriere_sport",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "abola": {
    "code": "a_bola",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "esto": {
    "code": "mx_esto",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "elpais": {
    "code": "elpais",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "elmundo": {
    "code": "elmundo",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "vanguardia": {
    "code": "lavanguardia",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "nyt": {
    "code": "newyork_times",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "wsj": {
    "code": "wsj",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "wapo": {
    "code": "washington_post",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "usatoday": {
    "code": "usa_today",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "latimes": {
    "code": "latimes",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "telegraph": {
    "code": "daily_telegraph",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "independent": {
    "code": "the_independent",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "cdsera": {
    "code": "corriere_della_sera",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "parisien": {
    "code": "parisien",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "folha": {
    "code": "br_folha_spaulo",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   "uypais": {
    "code": "uy_elpais",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   }
  },
  "sin_tapa": []

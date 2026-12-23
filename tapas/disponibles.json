@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "paises": {
   "ar": [
    {
@@ -263,10 +263,6 @@
    {
     "k": "courrierpicard",
     "n": "Courrier Picard"
-   },
-   {
-    "k": "france_football",
-    "n": "France Football"
    },
    {
     "k": "alsace",
