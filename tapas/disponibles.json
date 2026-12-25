@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-24",
+ "fecha": "2026-12-25",
  "paises": {
   "ar": [
    {
@@ -61,6 +61,14 @@
     "n": "ABC"
    },
    {
+    "k": "abc_sevilla",
+    "n": "ABC - Sevilla"
+   },
+   {
+    "k": "ara",
+    "n": "Ara"
+   },
+   {
     "k": "as",
     "n": "As"
    },
@@ -77,20 +85,12 @@
     "n": "Cinco Días"
    },
    {
+    "k": "diari_girona",
+    "n": "Diari de Girona"
+   },
+   {
     "k": "diari_tarragona",
     "n": "Diari de Tarragona"
-   },
-   {
-    "k": "diario_mallorca",
-    "n": "Diario de Mallorca"
-   },
-   {
-    "k": "diario_navarra",
-    "n": "Diario de Navarra"
-   },
-   {
-    "k": "altoaragon",
-    "n": "Diario del AltoAragón"
    },
    {
     "k": "diario_vasco",
@@ -107,10 +107,6 @@
    {
     "k": "elperiodico_cat",
     "n": "El  de Catalunya"
-   },
-   {
-    "k": "elperiodico_extremadura",
-    "n": "El  de Extremadura"
    },
    {
     "k": "elperiodico_mediterraneo",
@@ -157,10 +153,6 @@
     "n": "La Nueva España"
    },
    {
-    "k": "laprovincia",
-    "n": "La Provincia"
-   },
-   {
     "k": "larazon",
     "n": "La Razón"
    },
@@ -201,12 +193,20 @@
     "n": "Mundo Deportivo Gipuzkoa"
    },
    {
-    "k": "nortecastilla_valladolid",
-    "n": "Norte de Castilla - Valladolid"
-   },
-   {
     "k": "nos_diario",
     "n": "Nòs Diario"
+   },
+   {
+    "k": "regio7",
+    "n": "Regio7"
+   },
+   {
+    "k": "segre",
+    "n": "Segre"
+   },
+   {
+    "k": "segre_es",
+    "n": "Segre"
    },
    {
     "k": "sport",
