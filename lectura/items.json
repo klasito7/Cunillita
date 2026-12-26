@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-26T15:40:20.541912+00:00",
+"generado": "2026-12-26T20:06:03.564406+00:00",
 "secciones": [
 [
 "revistas",
@@ -55,12 +55,69 @@
 "n": "Echeverría en los medios",
 "s": "local",
 "url": null,
-"ok": true,
-"modo": "google news",
-"cuantas": 33
+"ok": false,
+"modo": "error",
+"error": "HTTP Error 429: Too Many Requests",
+"cuantas": 0
 }
 },
 "items": [
+{
+"id": "dcac08af24ed",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Guillermo Barros Schelotto dejó de ser entrenador de Vélez: qué dijo sobre su llegada a Racing",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOHh3LXR6bGx5ZGNRcDc3YmtsY1BMTG1xR0tPSFJHV2dGMk5kQlZMR21maC00TV9JaHBWMS05ZVdhaFBULTBwcHJKNTlmU0d1ekR2YUJNaUdYLW9iQk9xbE16T2JfMDA2UXk2bmVkc2REZVBDR1pTQ0NDTXhoa3VtYzF1ZnhXenFXMUI3VE5SNzZtMEVHdVNYTmFWeXR5NVloZGtyOEsweklZWVlNRUdVa2swSGpYZXVFUXRZcnRNWE9zLWFLckVoSURybFdKSEE?oc=5",
+"img": null,
+"fecha": "2026-12-26T19:23:59+00:00",
+"visto": "2026-12-26T20:06:03.564406+00:00",
+"medio": "Cityenlinea",
+"autor": null,
+"completada": null
+},
+{
+"id": "16adb3e06670",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Gustavo Quinteros comienza su segundo ciclo como entrenador de Vélez Sarfield",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNUhrUXJLSmtfMi1wY1FlbXc2V2psS2RjRGsyRU5tT2tKbnNSUkc0R0FyejhmdGJsZlZxU09RVWs5RXR4NlV2V25LUFNZWE9JUVF6bzJjR0dKdVVFVm9yZVBkb1k1N05MU2ZZejhxWlpGMk4zcm9Jam9NS1BqSE5YUS1aZkFGVjlUWEx5VnRZcU5PekNiM216WVBiVWZuaEM5Yld4ODRUT0NlZw?oc=5",
+"img": null,
+"fecha": "2026-12-26T18:00:00+00:00",
+"visto": "2026-12-26T20:06:03.564406+00:00",
+"medio": "DeporTV",
+"autor": null,
+"completada": null
+},
+{
+"id": "443f223bbe40",
+"fuente": "muyfuerte",
+"s": "noticias",
+"titulo": "¿Qué le pasó a Jimena Barón? El motivo real de su operación secreta en la Favaloro y quién le salvó la vida",
+"resumen": "Jimena Barón sacudió al mundo del espectáculo al confirmar este sábado que recibió un trasplante de riñón tras permanecer varios días internada bajo el más estricto hermetismo en la Fundación Favaloro. A través de un extenso y emotivo descargo en sus redes sociales, la actriz y cantante reveló que luchaba contra un…",
+"link": "https://www.muyfuerte.com/espectaculos/-que-le-paso-a-jimena-baron--el-motivo-real-de-su-operacion-secreta-en-la-favaloro-y-quien-le-salvo-la-vida_a6b2ff830f77a81c82b6943d8",
+"img": "https://canciller-assets.tadevel-cdn.com/6b2ff851f77a81c82b6949b3/720.jpeg",
+"fecha": "2026-12-26T17:24:44+00:00",
+"visto": "2026-12-26T20:06:03.564406+00:00",
+"medio": null,
+"autor": null,
+"completada": null
+},
+{
+"id": "99b4b344b88b",
+"fuente": "diariosur",
+"s": "local",
+"titulo": "Una vecina de Lomas murió atragantada durante la cena de Nochebuena",
+"resumen": "El episodio ocurrió minutos antes de la medianoche del 24 de diciembre en una vivienda del centro de Lomas de Zamora. Pese a la asistencia de los servicios de emergencia, no pudieron salvarle la vida.",
+"link": "https://www.eldiariosur.com/articulos/lomas-de-zamora-una-mujer-de-75-anos-murio-atragantada-durante-la-cena-de-nochebuena",
+"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a2b31b-da23-7813-b17c-982190bf24fc/og.jpg?v=my4m5pf3",
+"fecha": "2026-12-26T16:10:21+00:00",
+"visto": "2026-12-26T20:06:03.564406+00:00",
+"medio": null,
+"autor": "Redacción El Diario Sur",
+"completada": true
+},
 {
 "id": "dc1dc35fb70b",
 "fuente": "diariosur",
@@ -286,6 +343,20 @@
 "completada": null
 },
 {
+"id": "b560578a6b6a",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Gimnasia LP vs. Vélez (25 de Jul., 2027) Resultados en Vivo",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY09mMGRTMWlvNmtlMXlIWlMyektTVXBLczIwb2s1QUIzVUc1V2F6Q0xQY3JhVnk2RjE1bkV6anNvdm9fZjIwUTJ4dnlCY2EyRklPVXJHUDF1TzF0amRXbjc0SFpQbDRpYTEyM3lmZlBHNlJ6ellvWllDNG12SXpoLTR1SndtenBFQzNWN3lGdkR0REt0V0ZR?oc=5",
+"img": null,
+"fecha": "2026-12-26T05:00:35+00:00",
+"visto": "2026-12-26T20:06:03.564406+00:00",
+"medio": "ESPN Venezuela",
+"autor": null,
+"completada": null
+},
+{
 "id": "969a0d1a6790",
 "fuente": "echeverria-gn",
 "s": "local",
@@ -322,20 +393,6 @@
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaXRwYjFub3BJOVh0QUpGRC0wTTJ6bHNYd2wxYWZQVThZQkFhbHNQbEh6SlJtby1QQ280U3hzWTlZa1NkQlkyeFZwQlhqWmtPeHVYY0VadnllN0dzYUpOZVVkcE8yTTZNeFlwV21NWW1UMVBLaU0wV3dKNkozZ3lITzQ4cG1ZZUVXRUwwckxJNTdpNzVfNlRzNg?oc=5",
 "img": null,
 "fecha": "2026-12-25T21:54:04+00:00",
-"visto": "2026-12-26T15:40:20.541912+00:00",
-"medio": "ESPN México",
-"autor": null,
-"completada": null
-},
-{
-"id": "4ec7590253b0",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Gimnasia LP vs. Vélez (25 de Jul., 2027) Resultados en Vivo",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFRjbm8xS0VmNEdZbzR6d0R3Ym44eG14Z3Fuc2FlcThkN0hoeXVHWVNNa3BERWYyb09vV18wNmNRUks3MjdxTTViTlc1UVlYYXFGWl92c0QxN3lhSFRaWm9pMFlpUWxSSEhPS215Szl0R1FXc3kzZmVDcHBvcmdtZHkzS2R6S0FkMEtGNERmQk5Id05sUkVJ?oc=5",
-"img": null,
-"fecha": "2026-12-25T20:42:53+00:00",
 "visto": "2026-12-26T15:40:20.541912+00:00",
 "medio": "ESPN México",
 "autor": null,
@@ -706,6 +763,20 @@
 "completada": null
 },
 {
+"id": "ce0beee8401b",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Vélez Sarsfield vs Sarmiento",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObXZHS2gzalJzTERXX21NRzlwTGx0MmQxYmFneXBOb0Q5TEo4S2VkUVZyX0NJMmZkSjVzeFAwVmtmWm50MHlRSUtqZDdtTVFIMlBhUjRORDVZVDRNUmU1U1ZyN2dSYVBaajZ2ZEMzZUxoei1fcFFMTngzbGM1cXVZcjNfbkNfX0huLXJERE5JNnpXcjc1T1lTLU5zUDU0UG1FRk12aHgyS2ZyRjQ?oc=5",
+"img": null,
+"fecha": "2026-12-24T17:31:13+00:00",
+"visto": "2026-12-26T20:06:03.564406+00:00",
+"medio": "beIN SPORTS",
+"autor": null,
+"completada": null
+},
+{
 "id": "5871f57d5a83",
 "fuente": "velez-gn",
 "s": "velez",
@@ -1042,20 +1113,6 @@
 "completada": null
 },
 {
-"id": "2698d876984f",
-"fuente": "muyfuerte",
-"s": "noticias",
-"titulo": "Evangelina Anderson contó que los compañeros de Demichelis le escribían mientras estaba casada",
-"resumen": "“¡Cómo no me los comí!”. Entre risas, Evangelina Anderson recordó que, mientras estaba casada con Martín Demichelis, varios amigos y compañeros de él le mandaban mensajes. La modelo aclaró enseguida que se trataba de una broma: “Es un chiste, yo soy así, jodo mucho”. La anécdota apareció durante un móvil con…",
-"link": "https://www.muyfuerte.com/espectaculos/evangelina-anderson-conto-que-los-companeros-de-demichelis-le-escribian-mientras-estaba-casada_a6b2cf0d86bed1839e58b5e3a",
-"img": "https://canciller-assets.tadevel-cdn.com/6b2cf0cb6bed1839e58b5bee/720.jpeg",
-"fecha": "2026-12-24T10:15:00+00:00",
-"visto": "2026-12-24T16:25:59.429478+00:00",
-"medio": null,
-"autor": null,
-"completada": null
-},
-{
 "id": "498eb1750266",
 "fuente": "velez-gn",
 "s": "velez",
@@ -1294,6 +1351,20 @@
 "completada": null
 },
 {
+"id": "afb8a5faceda",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Newell's vs. Vélez (12 Sep., 2027) Resultados en Vivo",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ1k2dnp1ZWVWNFNuTUtyRm5aaDFkMjN1MU9NS19heW9OYjduWXlZM3ctVkVyTGUtcHEtb1dMaGNlaFFYSm9pTnZyN1FHeGxCQUl5UTU4OTJHWkU4eUNaRUlZbXROY3Q2cDllcTlSdnIyT1FmNlQ0V2RpSGxYZFhkOTBQYVM2czE1NFZmZzBlTTk1YzVxV2c?oc=5",
+"img": null,
+"fecha": "2026-12-23T21:40:46+00:00",
+"visto": "2026-12-26T20:06:03.564406+00:00",
+"medio": "ESPN Panamá",
+"autor": null,
+"completada": null
+},
+{
 "id": "6545da92da20",
 "fuente": "echeverria-gn",
 "s": "local",
@@ -1364,20 +1435,6 @@
 "completada": null
 },
 {
-"id": "a72517244d5c",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Tras su paso por Vélez, Guillermo Barros Schelotto asume en Racing",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ3RSRXFJWU9Pekd0U1RSOXp6b0Y5aFNSVE1iZ0xoSFlqS2o3WUpfUnZWWkdMdDZvZjg1UW1FQ25XYTlPMmpaQ0FhaHdJTURFTm1OT1QxZjNkRmx6WEhTNnFVMnIwaWFsY2NpNldCWmRZc0tPdGo3emVXRXVlX1ZfV2NORFNCTVIzZlN6LTVrZFdGTF9LVTRTZg?oc=5",
-"img": null,
-"fecha": "2026-12-23T19:07:33+00:00",
-"visto": "2026-12-26T02:17:07.276475+00:00",
-"medio": "Radio Facundo Quiroga",
-"autor": null,
-"completada": null
-},
-{
 "id": "d43434a3dff1",
 "fuente": "echeverria-gn",
 "s": "local",
@@ -1404,20 +1461,6 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
-},
-{
-"id": "7c083910d2e2",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Bienvenido nuevamente, Profesor",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbDNrQ3VKVHpicl80b3ZqV2p3V2RNb19BcGZUNE1taHYzM2dzbmg4SWxQYWNWNkoyZ0xpS3pVcXBoSkpvbGx6R1BKLTRnbTBMNXVSbDJfS0cxYm5kWlNNelktd1QwQ1FtSlFOLWFOSWhIUWhZYjdiN3IyUnRIMmM2M1RZNDZkZzZMOXc?oc=5",
-"img": null,
-"fecha": "2026-12-23T18:30:00+00:00",
-"visto": "2026-12-24T16:25:59.429478+00:00",
-"medio": "Vélez Sarsfield",
-"autor": null,
-"completada": null
 },
 {
 "id": "9d78ba766dec",
@@ -1490,20 +1533,6 @@
 "completada": null
 },
 {
-"id": "0c20ce5775b2",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Newell's vs. Vélez (12 de Sep., 2027) Resultados en Vivo",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdV9pRE5GNVFCLWxCdzk1TXU5LVlrQXY5WVhWT1E4ZUZYcnBucTRSNEs2U05sLUhGQWVyYXRfeGdpT3BVcmcydmVSRjhCTXM4bHRBLTF5UVNSOXFJVE5CU0NyRGZrYkNCdE5PTXhlSlgxOWpDZjB6VVRZUHUtbnhhSWdsRUZURlBPY2ItUmczXzlCMk9WY2c?oc=5",
-"img": null,
-"fecha": "2026-12-23T17:13:43+00:00",
-"visto": "2026-12-24T02:30:21.624144+00:00",
-"medio": "ESPN Argentina",
-"autor": null,
-"completada": null
-},
-{
 "id": "0e14369f44b6",
 "fuente": "echeverria-gn",
 "s": "local",
@@ -1572,20 +1601,6 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
-},
-{
-"id": "d7b346663d3d",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Guillermo Barros Schelotto es el nuevo entrenador de Racing",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSkZnVWhrS3ZGUDdkYjY1MDUyQkpvR1cxdzZoT0U2Xy15S1lfcGRoejV5SHhFdDN2dDl2ODZuQkpsNkhvZVN2TmJITHZXUGFXQ2hMNDhubEgzM3BFazdFc1RoSU4yMmFJVXpGRHNLTG1IRDVfR2hfc05yX1VVWTM4c2NPZ3JVY280MDlTNjgwZTF1QUFMYUtJa2lTcFZ5Sl9MZGdGT2I5YjNSSzUxRVdhOVF5ZThYV0xYZVJ4c2pQXzNOYVpDemVEY24xMDFFSHpOcFljM1htTGU2R2N4b01jY3pUZWIxUC1WeGpyZmx0c3RjX1FlZnF2dXNR?oc=5",
-"img": null,
-"fecha": "2026-12-23T16:28:32+00:00",
-"visto": "2026-12-25T02:29:34.156786+00:00",
-"medio": "El Litoral",
-"autor": null,
-"completada": null
 },
 {
 "id": "3396b294c0cf",
@@ -1834,20 +1849,6 @@
 "link": "https://www.eldiariosur.com/articulos/glew-un-poste-cayo-sobre-un-auto-y-una-menor-resulto-herida",
 "img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a2a063-a60e-71f9-971c-c59dc349c50e/og.jpg?v=mxzf64yd",
 "fecha": "2026-12-23T00:55:32+00:00",
-"visto": "2026-12-23T02:13:41.437507+00:00",
-"medio": null,
-"autor": "Redacción El Diario Sur",
-"completada": true
-},
-{
-"id": "c45d17843030",
-"fuente": "diariosur",
-"s": "local",
-"titulo": "Con la participación de Athenas, el Cottolengo Don Orione de Claypole cerró el año con un musical navideño",
-"resumen": "La cantante participó del cierre de un año muy especial en el Cotttolengo Don Orione, en el cual recibió la visita del Papa León XIV.",
-"link": "https://www.eldiariosur.com/articulos/con-la-participacion-de-athenas-el-cottolengo-don-orione-de-claypole-cerro-el-ano-con-un-musical-navideno",
-"img": "https://cdn.jorgeochipinti.online/tenants/019dfe37-2133-7e6c-9876-cb3f018a1a75/sites/019dfe37-2270-71c3-958b-771bb2f45e1c/media/01a29fb8-8c95-76b7-b5ee-dff13deb7e4e/og.jpg?v=mxz8hykm",
-"fecha": "2026-12-22T21:52:38+00:00",
 "visto": "2026-12-23T02:13:41.437507+00:00",
 "medio": null,
 "autor": "Redacción El Diario Sur",
