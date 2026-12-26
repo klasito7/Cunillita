@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "paises": {
   "ar": [
    {
@@ -61,14 +61,6 @@
     "n": "ABC"
    },
    {
-    "k": "abc_sevilla",
-    "n": "ABC - Sevilla"
-   },
-   {
-    "k": "ara",
-    "n": "Ara"
-   },
-   {
     "k": "as",
     "n": "As"
    },
@@ -85,28 +77,32 @@
     "n": "Cinco Días"
    },
    {
-    "k": "diari_girona",
-    "n": "Diari de Girona"
+    "k": "deia",
+    "n": "Deia"
    },
    {
-    "k": "diari_tarragona",
-    "n": "Diari de Tarragona"
+    "k": "diario_mallorca",
+    "n": "Diario de Mallorca"
+   },
+   {
+    "k": "diario_navarra",
+    "n": "Diario de Navarra"
+   },
+   {
+    "k": "altoaragon",
+    "n": "Diario del AltoAragón"
    },
    {
     "k": "diario_vasco",
     "n": "Diario Vasco"
    },
    {
-    "k": "elperiodico",
-    "n": "El"
-   },
-   {
     "k": "elperiodico_aragon",
     "n": "El  de Aragón"
    },
    {
-    "k": "elperiodico_cat",
-    "n": "El  de Catalunya"
+    "k": "elperiodico_extremadura",
+    "n": "El  de Extremadura"
    },
    {
     "k": "elperiodico_mediterraneo",
@@ -119,6 +115,10 @@
    {
     "k": "diario_montanes",
     "n": "El Diario Montañés"
+   },
+   {
+    "k": "eldia_valladolid",
+    "n": "El Día de Valladolid"
    },
    {
     "k": "eleconomista",
@@ -153,6 +153,10 @@
     "n": "La Nueva España"
    },
    {
+    "k": "laprovincia",
+    "n": "La Provincia"
+   },
+   {
     "k": "larazon",
     "n": "La Razón"
    },
@@ -167,6 +171,10 @@
    {
     "k": "lavanguardia_cat",
     "n": "La Vanguardia"
+   },
+   {
+    "k": "laverdad_murcia",
+    "n": "La Verdad de Murcia"
    },
    {
     "k": "vozgalicia",
@@ -193,20 +201,12 @@
     "n": "Mundo Deportivo Gipuzkoa"
    },
    {
+    "k": "nortecastilla_valladolid",
+    "n": "Norte de Castilla - Valladolid"
+   },
+   {
     "k": "nos_diario",
     "n": "Nòs Diario"
-   },
-   {
-    "k": "regio7",
-    "n": "Regio7"
-   },
-   {
-    "k": "segre",
-    "n": "Segre"
-   },
-   {
-    "k": "segre_es",
-    "n": "Segre"
    },
    {
     "k": "sport",
