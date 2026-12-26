@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-25T16:31:09.391011+00:00",
+"generado": "2026-12-26T02:17:07.276475+00:00",
 "secciones": [
 [
 "revistas",
@@ -57,10 +57,80 @@
 "url": null,
 "ok": true,
 "modo": "google news",
-"cuantas": 40
+"cuantas": 37
 }
 },
 "items": [
+{
+"id": "46b9d5fb15cd",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Papá Noel llenó de magia las calles de la zona sur del Conurbano",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXNHbE82S3ZiOHY3N0ZwdVNxdmhGSWZTSm5jeFdpSDVmNEl3elN5ajZZWFQyRDdxaUl0aGpXSVFvVGUxQXRJcks3UWVZR2tkbGtMU1d0VzJrWHNrbk55YnVINjJaY2l0T0VtQlFGQjhQWkZSZkg1dDNRbmNvM004SGJWRWU5VHhGVTFPUmhVVXFiWTl2NzVHdnIyRHVfSWpvT0hnV0Z3WjhzYnJP?oc=5",
+"img": null,
+"fecha": "2026-12-25T20:03:24+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "InfoRegión",
+"autor": null,
+"completada": null
+},
+{
+"id": "0c54e852ee68",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Barrios cerrados de Canning: accesos, horarios y otras reglas que afectan una mudanza",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRm52dkw1WTY5X1VLclJKOWs2RXFrM2NEazRWOXNtWXZNWjd0QUg1Y3V0QTNZOW80TDRMS2ZFLXRzTUdyd0dRUUZuTkFPS09fSS1ZSUh0ZS1odU5HQ1puVThUV0g3NlBKaEpwc2IyYUtIdlZTXzliWlpMV0NmTHczazltZTAzN3VhajRCYVhDdVVTSE9hMDVFbkozdkxRQklkcDlIRElBXzdGYzQ3OElkSkhuS0UtTWNNWlFKUDFvRXlzYlU?oc=5",
+"img": null,
+"fecha": "2026-12-25T19:55:44+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Diario Conurbano",
+"autor": null,
+"completada": null
+},
+{
+"id": "61a343a398bb",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Taekwondo: dos villeguenses rindieron examen para avanzar en sus categorías de cinturón negro",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONzBrTnB2al9scHdxOURDcW5vSVVBYWlQeDZLX1psOTZPZW5sMUZwbXFYTUhaTk5fVERSWmNVbGMyMHc2VkU0RUVsVmU0N0Z0QmllaWliSVUwblkyLWVvVVlnWXlCZTE3cU84Zkl6RnBJcUVmcWtoWUt0QUt3cFQxc1ExY2Rab1JsTjVxSzJxWnplWDhMZG5Xakhkb2tlLXNsTk1nbDlLVllFNWNSSnBoYnctMFhaZTRuaGt4Z0h4TFNhMUdZQ1BZdGtORW11QWczc3JHSNIB3AFBVV95cUxOdlFudExvNlpkZThZQ3FkTXA1VlZ1MEN6VkpaQ1A2M0didHk3NTNNZzlpc1hHRldhMjJFZE0zQURaWjlIOEZ6bTFxaHZnRGZLVFRFWFJIZFIwTS1ReWVzakVsTDlseWozZEpBSzZudXpjT3JUU3pPbFVQS2h4NkpFT1BFZEUwcXcyOEVpeFZpejEyS2EtWkNKQjlzYWxQTnNsZ08yQVpDNWRoVjhOWGZEcmh2dHRQNWV5emlrNzFUYXRJWm9CT1M0a1Y0WjhwMDYxN01DWDhPYmhfTWF4?oc=5",
+"img": null,
+"fecha": "2026-12-25T19:45:13+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Diario Actualidad",
+"autor": null,
+"completada": null
+},
+{
+"id": "57286d7c51ba",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Buenos Aires: hallaron sin vida a una oficial de Policía en su vivienda",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzVBZzJzc1NOQ0pPb1NxNlltSjh0bGFVWTNsS1UxdWtzbG54d3ZPWWZpamRqVm8tZTB3bV9SMWVCUnFhZ3luOFJWVF9hNUlqTURzUWtFalZUWkQtX010T05CRHJGTnp2Ujl4YlpfanFDb3ZsU1BQUG9zVFRHNllXWk9NVWFkNEN0emdJRHF6RjhqZTRQTG1HekJB?oc=5",
+"img": null,
+"fecha": "2026-12-25T17:20:28+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "APROPOL NOTICIAS",
+"autor": null,
+"completada": null
+},
+{
+"id": "ab65f3741ec7",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Con Gago como el principal apuntado, los nombres que baraja Vélez para reemplazar a Guillermo Barros Schelotto",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVVVoZ2x6ZlJMd01nZzIwWVB1OFBzVzV4ejBseWtKS3RocFhISTJPRkd6enNvdGRmbUtJLXhYdWVjZzgzdzlhTUJRT3hpeVJ1emNQWGVYZ1JvTmd5OG9mR1N2WE9sM1QxRVloVkhsVHNJT2lOdFVGbDBnY0tEN2pPS2FRZkU3bXR0MVVaVjZSWHZkcTRaYVBTamZINUx2c19lRjVJNkFDNm94a01q0gGyAUFVX3lxTE5OZnlHcl80UXFzUUdSZWtRbGM3ZUVleXNrMVlCc0h6UW1tNnhqbXIxVFZvbG5QWF9CUXNBeWEwU29wdUVmQk1EZ2JnaXQtN2IwYWpYeFo3N04yTnkySC0zd3lsa3d4VUtnekhSV1o0aXMtQTIxaUtfcE0ybW9FeXpXSVlRY0huR0RONkQ5d0VWM1d3Mm01cW01di1BT3JjSXVwa3lRQnRyNlZDYzlfVnV1anc?oc=5",
+"img": null,
+"fecha": "2026-12-25T16:40:52+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Olé",
+"autor": null,
+"completada": null
+},
 {
 "id": "09d805e4d547",
 "fuente": "muyfuerte",
@@ -156,6 +226,20 @@
 "fecha": "2026-12-25T16:09:33+00:00",
 "visto": "2026-12-25T16:31:09.391011+00:00",
 "medio": null,
+"autor": null,
+"completada": null
+},
+{
+"id": "b781603557ea",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "FERNANDO GRAY ENTREGÓ AUDÍFONOS A VECINAS Y VECINOS DEL DISTRITO",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR09aZEdqMEF6bEZ4Zkt2R0ZDZG16a2pTb2hpR0tINjAxY1ZGRDNMNWpTMWltNGJSTmdLSkJ5amxEUUpsLTg4UDlOVW40Zmk0MThxRVpYeGJ3d1JPMHdEaVItcGE2YWZVM2N0WlZ5UGJlTXV1S2VyWWE5VlJDcGltRGlQbmE4VTU3aDlzaS1ZVjNqQXRGRkhIOG9GX3NhekJFLVE?oc=5",
+"img": null,
+"fecha": "2026-12-25T16:08:32+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Esteban Echeverría – Municipio",
 "autor": null,
 "completada": null
 },
@@ -272,6 +356,20 @@
 "completada": null
 },
 {
+"id": "1266aee68544",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Vélez vs. Instituto (18 de Abr., 2027) Resultados en Vivo",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTV1a1JTZXlfN21mbjVxQXM3Qjl6S0pIbzdaVzZ5TnlNdUhUbXFyekdVQ0puNW1zQk9YNm5yQVRqWmtnYkR6R2pnaV9RVGpBai1JOG9DbFVna2t5SWtlbEZheUJQY09lbEZLcnNveVJXM051UTJ5azdPbS1zRXBmdEpuWDhtM0dRbmhuUndyYlNuYUNJdW5Z?oc=5",
+"img": null,
+"fecha": "2026-12-24T21:38:06+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "ESPN México",
+"autor": null,
+"completada": null
+},
+{
 "id": "99d23744195f",
 "fuente": "echeverria-gn",
 "s": "local",
@@ -339,20 +437,6 @@
 "visto": "2026-12-25T02:29:34.156786+00:00",
 "medio": null,
 "autor": "Agustina Sojit",
-"completada": null
-},
-{
-"id": "ce0beee8401b",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez Sarsfield vs Sarmiento",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObXZHS2gzalJzTERXX21NRzlwTGx0MmQxYmFneXBOb0Q5TEo4S2VkUVZyX0NJMmZkSjVzeFAwVmtmWm50MHlRSUtqZDdtTVFIMlBhUjRORDVZVDRNUmU1U1ZyN2dSYVBaajZ2ZEMzZUxoei1fcFFMTngzbGM1cXVZcjNfbkNfX0huLXJERE5JNnpXcjc1T1lTLU5zUDU0UG1FRk12aHgyS2ZyRjQ?oc=5",
-"img": null,
-"fecha": "2026-12-24T17:31:13+00:00",
-"visto": "2026-12-25T02:29:34.156786+00:00",
-"medio": "beIN SPORTS",
-"autor": null,
 "completada": null
 },
 {
@@ -522,6 +606,20 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
+},
+{
+"id": "27769c9e33d3",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Vélez confirmó el regreso de Gustavo Quinteros - Diario El Norte",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDVwWnQ3MmJfdkNHOTJwci1RWUdhQldGeG00S2NpdWp3a20tNTRBUXBabmhhWDJYamtpUUM2VEZUb201cUYtMGhiQkxEem84emk1N1ljZFFRdW9WN0t6T1BjWDUwbHdyVXdSa3JiTy1uQVJGSzRjWXNHdmZPY0hxY0pn?oc=5",
+"img": null,
+"fecha": "2026-12-24T13:03:59+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Diario El Norte - San Nicolás",
+"autor": null,
+"completada": null
 },
 {
 "id": "9bb0de90ad2a",
@@ -730,6 +828,20 @@
 "fecha": "2026-12-24T08:37:30+00:00",
 "visto": "2026-12-22T16:44:16.262503+00:00",
 "medio": "Infocielo",
+"autor": null,
+"completada": null
+},
+{
+"id": "35c0836d8476",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Incendio en un departamento de Vélez Sarsfield al 500: dos personas recibieron atención médica",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQjFYcHZfaktLdmtTQTgyT3I2clJqS1NOVm5DMUF1OUhSUEJ1aVg2cEJKVWJGSzVFbkdTajNSaUliYkQ2SWJPTUtRdi16dDdrbUhKRFU5YnFabTZtQ2FxWngwejVHTV9CNjNUdElSdjJVUW9ibG52V1ZfNFdBYTR3RnFBRTMxQnd5VFp3SjJQbkEtUVBJTk5LQ3FFUG1HS1V0OXpGS0hDMENBNDlTNnRITFN3VHVLT215ZU5tT2c1YnlPTG9aUUY1WGVXVktUdkdQZTdQSUlOTW5FLW5Hbzh4bFFrc9IB6AFBVV95cUxPNVpNQUpRMERoTUgtVnp2aUhOblFjTE15NG1lWTBYMTBKRUVFSjlobjlSN2JQYk5rSWN4dlR2dHh5MVlHeEk1dVlxR1pWSUhodDhLRm91UzBWSFBpOGdMZENCV3IxUVBCVjNfNklaMGFCT0VRR1BLQlM3YmpUMzE3VEEzeDV2endWc3k0LUlSRW9FVmJVQ3lHbUdoeC1QcTRKanpMczRHNThfUHR3elp5TlB5VEZCS1A2UFA1Um1KOFdpd1lyWWo1c1BTV1BfcVFfU1BlTjYwMXpHcmZaVmdEdVpMZDRkazdi?oc=5",
+"img": null,
+"fecha": "2026-12-24T07:38:58+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Cadena 3 Argentina",
 "autor": null,
 "completada": null
 },
@@ -972,6 +1084,20 @@
 "completada": null
 },
 {
+"id": "8dd632ad671c",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Una pilarense bicampeona de la Liga Metropolitana",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ3ZjSGVWTm4tWjZkQ0ZnMHo0czNvMnJ3YWlmTU5obnkzbjRBcEctcEVabWJ3Qjg1dE9WWU9YTHp3dDR3WkZzVEdDekhrSlpPQzJFZXBrblFwaUtmZnJOQ25QWTRoWjN1V1VKbGoxWjIzbllCT3I2b2dSbHU1eGdTTzY1cW1VOHgzYUhIMXhfZ3NGcVlBaFpF0gGcAUFVX3lxTE5qX2ZPeU11M3RndUxCMGV4b2RUQkVFOWI1N3FFdUJFLXR6ZnhvYnFPTXlHWVZ6MUdfMEVVS3RISzFSQTA3LThNSVBQRHhyenZPcGRIV1AtdFhuZlh1b1I2cTBNMWd3U0MtcTZZc2p6azJHUFE3WXlNMmZVeGg5b01oeTRHNWNZRXBRNGIydXFrUjdiTlBjZmZkbUJQdA?oc=5",
+"img": null,
+"fecha": "2026-12-23T21:12:00+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Pilar a Diario",
+"autor": null,
+"completada": null
+},
+{
 "id": "a571f6266397",
 "fuente": "diariosur",
 "s": "local",
@@ -986,16 +1112,16 @@
 "completada": true
 },
 {
-"id": "03d46b891759",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Florencia de la V",
+"id": "a72517244d5c",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Tras su paso por Vélez, Guillermo Barros Schelotto asume en Racing",
 "resumen": "",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMY3F1b2VLNWlrSU90ZFI0ekNvSllTTzlVRkE4YklrVWFETDhsTmpFY3loVGVoUUdjaWRqSE5rWFhuVjI0dEFpa1Bhdm1EWVhaLUloMkdDSGVzRDQweUNJTjRiWmlZcVItcm9ENEJmaG9ja3NrV0xhOU5ubTE?oc=5",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ3RSRXFJWU9Pekd0U1RSOXp6b0Y5aFNSVE1iZ0xoSFlqS2o3WUpfUnZWWkdMdDZvZjg1UW1FQ25XYTlPMmpaQ0FhaHdJTURFTm1OT1QxZjNkRmx6WEhTNnFVMnIwaWFsY2NpNldCWmRZc0tPdGo3emVXRXVlX1ZfV2NORFNCTVIzZlN6LTVrZFdGTF9LVTRTZg?oc=5",
 "img": null,
-"fecha": "2026-12-23T19:32:12+00:00",
-"visto": "2026-12-25T16:31:09.391011+00:00",
-"medio": "Diario Femenino",
+"fecha": "2026-12-23T19:07:33+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Radio Facundo Quiroga",
 "autor": null,
 "completada": null
 },
@@ -1350,6 +1476,20 @@
 "completada": null
 },
 {
+"id": "a3c6d86b2d29",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "¡A llenar el Amalfitani!",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82M1FrbVlQZVdwcTBnODhqclVyOEgzeXB3RFNvXzdfLU5Eb1lFN1o3Y2RIN3RCRTVtZmw5dWdaZjF1VnByUG0xSnlFMjl6MVZnc2JsTWI4RDVvb0dPcUlzcGtDTXlFQXFCMzE5UElhNlhRckFJQnprZEIteGVQc0k?oc=5",
+"img": null,
+"fecha": "2026-12-23T14:55:00+00:00",
+"visto": "2026-12-26T02:17:07.276475+00:00",
+"medio": "Vélez Sarsfield",
+"autor": null,
+"completada": null
+},
+{
 "id": "5280693c4c76",
 "fuente": "diariosur",
 "s": "local",
@@ -1630,20 +1770,6 @@
 "completada": null
 },
 {
-"id": "563bd8c59582",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Incendio en un departamento de Vélez Sarsfield al 500: dos personas recibieron atención médica",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNVpNQUpRMERoTUgtVnp2aUhOblFjTE15NG1lWTBYMTBKRUVFSjlobjlSN2JQYk5rSWN4dlR2dHh5MVlHeEk1dVlxR1pWSUhodDhLRm91UzBWSFBpOGdMZENCV3IxUVBCVjNfNklaMGFCT0VRR1BLQlM3YmpUMzE3VEEzeDV2endWc3k0LUlSRW9FVmJVQ3lHbUdoeC1QcTRKanpMczRHNThfUHR3elp5TlB5VEZCS1A2UFA1Um1KOFdpd1lyWWo1c1BTV1BfcVFfU1BlTjYwMXpHcmZaVmdEdVpMZDRkazdi0gHoAUFVX3lxTE81Wk1BSlEwRGhNSC1WenZpSE5uUWNMTXk0bWVZMFgxMEpFRUVKOWhuOVI3YlBiTmtJY3h2VHZ0eHkxWUd4STV1WXFHWlZJSGh0OEtGb3VTMFZIUGk4Z0xkQ0JXcjFRUEJWM182SVowYUJPRVFHUEtCUzdialQzMTdUQTN4NXZ6d1ZzeTQtSVJFb0VWYlVDeUdtR2h4LVBxNEpqekxzNEc1OF9QdHd6WnlOUHlURkJLUDZQUDVSbUo4V2l3WXJZajVzUFNXUF9xUV9TUGVONjAxekdyZlpWZ0R1WkxkNGRrN2I?oc=5",
-"img": null,
-"fecha": "2026-12-23T10:34:08+00:00",
-"visto": "2026-12-25T16:31:09.391011+00:00",
-"medio": "Cadena 3 Argentina",
-"autor": null,
-"completada": null
-},
-{
 "id": "dfda0545aed7",
 "fuente": "echeverria-gn",
 "s": "local",
@@ -1686,34 +1812,6 @@
 "completada": null
 },
 {
-"id": "c8d2861653a0",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Ola de calor: miles de usuarios se fueron a dormir sin luz en el AMBA",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnVrU3d5ZVFtQXp1bng4OHBZYWF2Wngyak5leGY0bEJuRkxwN0pKelI5MXdGNEcyeUNPTG11YlA2WThlcG1PTjZEb2RzWlZVMjVoRkptdlYxXzVIY1FSMy1oRG5ralljYzFjNndsTmpqajlHeVZxU1NXWnhRbTR4bzItQmdSMGozS1RYTTc5Y0hncVNEWmhBY0syOF9sZ9IBngFBVV95cUxQdnVrU3d5ZVFtQXp1bng4OHBZYWF2Wngyak5leGY0bEJuRkxwN0pKelI5MXdGNEcyeUNPTG11YlA2WThlcG1PTjZEb2RzWlZVMjVoRkptdlYxXzVIY1FSMy1oRG5ralljYzFjNndsTmpqajlHeVZxU1NXWnhRbTR4bzItQmdSMGozS1RYTTc5Y0hncVNEWmhBY0syOF9sZw?oc=5",
-"img": null,
-"fecha": "2026-12-23T03:25:00+00:00",
-"visto": "2026-12-25T16:31:09.391011+00:00",
-"medio": "Minutouno",
-"autor": null,
-"completada": null
-},
-{
-"id": "88da0aa00ca5",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "El AMBA tuvo 28 mil usuarios sin luz",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeW0tdXphTWsxTDhJWm1LR3Uta2ZLbi1GNlpnODVrT0JMQ1B4aW81ZEJKX21Ldnc5VnJ4NUIyVlVDa1FuQlRPSHhXWVBOMFJkQ3hGUVkwNFJnNHp0djBEQ3V0RnUxM0pYQ3lwcGV1dVg4a0F3ZlBZTVIxeXNITjNVRUtR?oc=5",
-"img": null,
-"fecha": "2026-12-23T02:03:30+00:00",
-"visto": "2026-12-25T16:31:09.391011+00:00",
-"medio": "Página|12",
-"autor": null,
-"completada": null
-},
-{
 "id": "d829e8b1ff2f",
 "fuente": "diariosur",
 "s": "local",
@@ -1726,62 +1824,6 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
-},
-{
-"id": "d1e5d24e1e16",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Tigre vs. Vélez (24 de Ene., 2027) Resultados en Vivo",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWlVpT0JoWm5fV1dzR0JDcHNvLXI2WUVGNG13LV91U2hTM3V0dXNRZWp1YXpfZ0JsdGNaWERzTWlOUFVGUDliUnphQnBoLUxCd0tER2xXRWJOSEVvVGxxQk1mNVpPWWpmMEluS2JJb2NaNklkV1J0WTRNZExXaFNZX1JkZ3pFVEU?oc=5",
-"img": null,
-"fecha": "2026-12-23T00:43:14+00:00",
-"visto": "2026-12-25T16:31:09.391011+00:00",
-"medio": "ESPN Argentina",
-"autor": null,
-"completada": null
-},
-{
-"id": "f3889c7878f4",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Reconquista: con noventa años terminó la primaria y fue abanderada - Mirador Provincial",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OFBCMTlXQkE4Qmp3U2gxMEFydFpPdVk5YUp4Z01oS3dHZDl1YW1xSHdTT3A3SU1qTzM2ZzFPMzNoRVlPb1hGU3NLcUZqQ2NyVjRGVER4Z3pCUUVXQ2c?oc=5",
-"img": null,
-"fecha": "2026-12-22T23:40:12+00:00",
-"visto": "2026-12-25T16:31:09.391011+00:00",
-"medio": "www.examedia.com.ar",
-"autor": null,
-"completada": null
-},
-{
-"id": "f5e827f93c67",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "En medio de las altas temperaturas, cerca de 30 mil usuarios siguen sin luz en el AMBA: las principales zonas afectadas",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLTE5OWN5X2RGY3VqdTNrbWVsZmlRcjVXRWwxSzNYNF9wTFREQmJaSXJIeHR0UmlwbWhJUEZPT3Y1TU53NWVmTnVtZVZJWTB0ZVA3dnlwNVd2TkJlMG55emt6NlYtc3JZOUU1dm1YcV9XMlZraW9weDQ5eF9oNGpUR1U1V1pWTFNLa0J0SXQ1ZzU0V3VtUkMzXzlYRWVjRkVpMEpfYjRLdTB2c2pkTzNNbi1NUTZDM0pLajg5QUVVMlExMC1KTFQwV0lRck5tNFE?oc=5",
-"img": null,
-"fecha": "2026-12-22T22:21:08+00:00",
-"visto": "2026-12-25T16:31:09.391011+00:00",
-"medio": "Transporte y Energía",
-"autor": null,
-"completada": null
-},
-{
-"id": "85713e3a81db",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Guillermo Barros Schelotto dejó de ser entrenador de Vélez: qué dijo sobre su llegada a Racing",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR2NuNnUyeEN3dEg0WmVvV0ZuTDYtejVBa1lReEhpd1pnQWVBOXJxV2ZrVEdwU0xPMWxqdmtTZ1IwLTl3d3ZvS3k3MDBCM2x5QUQ2NXBvdUhrUXVyVVM3WEFmLW40WUgzYWx2YkYyTUs1Nk5MTUlvM0o4Y0tBLXZlS1hOa2R6TVRWX1F0SjVnNDFWaVdMRmJpUEZWamZkNVYzbnFCTlVXRGlxSFhDY2V0Mmlxc2dPZnh1MXdodjhxamFWVkFGdC1NSHYzRVhDQVJBY1RyONIB7wFBVV95cUxQNjRWTnRBc180WFFpMDRXOUVHNGQ3ODRkQnpZVkpTYy1XLVJqbjZFZW1JdEtfcmw4SndlREw2VnlmMmJ2N1VacTZUZkNEQi1rZ25wVzhtOGRmMlV4ajVsc1BzZFNodGxNY1Z3aFBCRHVoakRjRlM4c0FGc256cmxVcUJZVElJdk82WGFJSG5mNzB4LTRhaGJsNDNlY0tRbnkyWnVkYVNyTm1rRVRrT0RYcVlBZml5eW5MbUV2TWowYjhRSDhEMThfMHNEcjR6UEd0d1VPQlNQanBreXQ3VjFqNHc4UGJ3Y3pBTGRmWEpoNA?oc=5",
-"img": null,
-"fecha": "2026-12-22T22:15:00+00:00",
-"visto": "2026-12-24T16:25:59.429478+00:00",
-"medio": "Infobae",
-"autor": null,
-"completada": null
 },
 {
 "id": "c45d17843030",
@@ -1810,20 +1852,6 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
-},
-{
-"id": "5cc7a75127d1",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Guillermo Barros Schelotto se despidió de Vélez y habló de su llegada a Racing",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlZJbzNyOFJaZ2FiSy13ZmJ0WVZkaTkyLWRrUzFVU0tZbGlMNkxOTTBwYUE5R3NZU2pqbEZSUFk1dDlBRkZHRXEyZTdCVXNfeHlUM1F0cllQTW9IUy1UN002b2dLUFdMSWZTaGxSZzlzenk1dEk4eEVuS0ZXUkJ4S1p4NFlNU0dHeHpYazVPVDNFTDBVcTlBaE11RUdGQnVLWmcyRFZhWlVrRzdtX3JUTm4zMzViTEZxbVF4eUlTdjlFdXc?oc=5",
-"img": null,
-"fecha": "2026-12-22T21:00:00+00:00",
-"visto": "2026-12-25T02:29:34.156786+00:00",
-"medio": "ESPN Argentina",
-"autor": null,
-"completada": null
 },
 {
 "id": "004e9ba01d90",
@@ -1880,48 +1908,6 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
-},
-{
-"id": "5d3f966a0a67",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Asociación Civil de Ezeiza, reconocida como mejor equipo internacional de taekwondo: \"Reflejo de una constancia increíble\"",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdmtlR3BaZjgwLXRfUGtVd0RzUXBsenczUDlrbEJvbXdRekd3S05VLVhHNU9xN192MTRkRW85cDRWMWtsOE9SX3RIVG5CQUV3Z2p5WXdwTVRpUjFvZEtwbTJXWTdMTDdyV1Z3dlVrb1A4ODRLNG02YzhMa2UwVXNScF9BRGF5LWUxTjBMbk8zdlM4ODZSWDBNWGZpR2dDUUo1SV9BMlVieGZRaTkzc3UxYk9hQWJiVm9wbWRtbTVSWWFYdHRrWlJJVXd1aUxjaGF3bGdWUlNvYU83OUNKRkxIV1YzMERKVjlKVTF0VA?oc=5",
-"img": null,
-"fecha": "2026-12-22T18:32:54+00:00",
-"visto": "2026-12-25T16:31:09.391011+00:00",
-"medio": "El Diario Sur",
-"autor": null,
-"completada": null
-},
-{
-"id": "de58f3d5efb1",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "El camino del Fortín en 2027",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkRWX2o1RXVVbHhweDZid1IxMHgydHhrcVNleVBaVndfMzJ3WC1BaGdtVkhBOEpYaXRtemFBZGkwOU1DS1lQcnZlMFpxa2FMLTQ3d1N3Y3VnUG9lbWhYSDN5a2dlUjNiczZhYmYyU0VBMlVUUGNFVWdUWHlwZW9qdS0xQlVHLWs?oc=5",
-"img": null,
-"fecha": "2026-12-22T17:56:00+00:00",
-"visto": "2026-12-24T02:30:21.624144+00:00",
-"medio": "Vélez Sarsfield",
-"autor": null,
-"completada": null
-},
-{
-"id": "403583f80cef",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Bernarte al inaugurar la Vélez Sarsfield: “No hay barrio que no haya sido alcanzado por una obra de este gobierno”",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdWtScUViWXdFQ1IyVUVmallSZE1ZZnd5QUw1Y2laVGxuMVdBdHlEOVdLdVhCOFVJSmx5aGkxX09CT29jMXlXUmtMVk8tamhpVklPNEdUUE1wSUtSVmNzMjlIYWlZeTNpeHg3dE43M25uemM5V1ZrMFJCa3VLVFpUZnNHa3c3bjY3MndCTXp0MFdONEVHLTRvejkxTFMxQk55VENxazJQTEItNENmSmVkelRMSXgyZFlkNmRIYkhkWXFQRXdsZDQtS2lwUWRwLTktUXpJdm9WcXZxT2JfQ1EtdVlPMUtSMEdURmZsTGhHa0dlT1oxdzBDY0xFZHQxTTRjcVE?oc=5",
-"img": null,
-"fecha": "2026-12-22T16:32:07+00:00",
-"visto": "2026-12-22T16:44:16.262503+00:00",
-"medio": "Up San Francisco",
-"autor": null,
-"completada": null
 },
 {
 "id": "b88ff6814b77",
