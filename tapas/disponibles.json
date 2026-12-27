@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-26",
+ "fecha": "2026-12-27",
  "paises": {
   "ar": [
    {
@@ -81,6 +81,10 @@
     "n": "Deia"
    },
    {
+    "k": "diari_tarragona",
+    "n": "Diari de Tarragona"
+   },
+   {
     "k": "diario_mallorca",
     "n": "Diario de Mallorca"
    },
@@ -97,8 +101,16 @@
     "n": "Diario Vasco"
    },
    {
+    "k": "elperiodico",
+    "n": "El"
+   },
+   {
     "k": "elperiodico_aragon",
     "n": "El  de Aragón"
+   },
+   {
+    "k": "elperiodico_cat",
+    "n": "El  de Catalunya"
    },
    {
     "k": "elperiodico_extremadura",
@@ -115,10 +127,6 @@
    {
     "k": "diario_montanes",
     "n": "El Diario Montañés"
-   },
-   {
-    "k": "eldia_valladolid",
-    "n": "El Día de Valladolid"
    },
    {
     "k": "eleconomista",
@@ -153,10 +161,6 @@
     "n": "La Nueva España"
    },
    {
-    "k": "laprovincia",
-    "n": "La Provincia"
-   },
-   {
     "k": "larazon",
     "n": "La Razón"
    },
@@ -171,10 +175,6 @@
    {
     "k": "lavanguardia_cat",
     "n": "La Vanguardia"
-   },
-   {
-    "k": "laverdad_murcia",
-    "n": "La Verdad de Murcia"
    },
    {
     "k": "vozgalicia",
@@ -607,6 +607,10 @@
    {
     "k": "mx_debate_culiacan",
     "n": "El Debate de Culiacán"
+   },
+   {
+    "k": "mx_debate_mochis",
+    "n": "El Debate de Los Mochis"
    },
    {
     "k": "mx_eleconomista",
