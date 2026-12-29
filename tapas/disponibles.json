@@ -77,10 +77,6 @@
     "n": "Cinco Días"
    },
    {
-    "k": "deia",
-    "n": "Deia"
-   },
-   {
     "k": "diari_tarragona",
     "n": "Diari de Tarragona"
    },
@@ -159,6 +155,10 @@
    {
     "k": "lanuevaespana",
     "n": "La Nueva España"
+   },
+   {
+    "k": "laprovincia",
+    "n": "La Provincia"
    },
    {
     "k": "larazon",
