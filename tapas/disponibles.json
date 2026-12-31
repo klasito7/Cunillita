@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2026-12-31",
  "paises": {
   "ar": [
    {
@@ -125,6 +125,10 @@
     "n": "El Diario Montañés"
    },
    {
+    "k": "eldia_valladolid",
+    "n": "El Día de Valladolid"
+   },
+   {
     "k": "eleconomista",
     "n": "El Economista"
    },
@@ -155,10 +159,6 @@
    {
     "k": "lanuevaespana",
     "n": "La Nueva España"
-   },
-   {
-    "k": "laprovincia",
-    "n": "La Provincia"
    },
    {
     "k": "larazon",
@@ -403,10 +403,6 @@
     "n": "Chicago Sun-Times"
    },
    {
-    "k": "chicago_tribune",
-    "n": "Chicago Tribune"
-   },
-   {
     "k": "ny_daily_news",
     "n": "Daily News - New York"
    },
@@ -453,6 +449,10 @@
    {
     "k": "st_louis_post",
     "n": "St. Louis Post-Dispatch"
+   },
+   {
+    "k": "star_tribune",
+    "n": "Star Tribune"
    },
    {
     "k": "starledger",
@@ -623,10 +623,6 @@
    {
     "k": "mx_imparcial",
     "n": "El Imparcial"
-   },
-   {
-    "k": "mx_informador",
-    "n": "El Informador"
    },
    {
     "k": "mx_sol_durango",
