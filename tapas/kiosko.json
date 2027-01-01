@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "items": {
   "clarin": {
    "code": "ar_clarin",
@@ -55,7 +55,7 @@
   },
   "lequipe": {
    "code": "l_equip",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "gazz": {
    "code": "gazzetta_sport",
@@ -79,7 +79,7 @@
   },
   "elmundo": {
    "code": "elmundo",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "vanguardia": {
    "code": "lavanguardia",
@@ -87,7 +87,7 @@
   },
   "nyt": {
    "code": "newyork_times",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "wsj": {
    "code": "wsj",
@@ -95,7 +95,7 @@
   },
   "wapo": {
    "code": "washington_post",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "usatoday": {
    "code": "usa_today",
@@ -103,15 +103,15 @@
   },
   "latimes": {
    "code": "latimes",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "telegraph": {
    "code": "daily_telegraph",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "independent": {
    "code": "the_independent",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "cdsera": {
    "code": "corriere_della_sera",
@@ -119,11 +119,11 @@
   },
   "parisien": {
    "code": "parisien",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "folha": {
    "code": "br_folha_spaulo",
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   },
   "uypais": {
    "code": "uy_elpais",

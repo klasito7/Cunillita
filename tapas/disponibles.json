@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "paises": {
   "ar": [
    {
@@ -59,6 +59,10 @@
    {
     "k": "abc",
     "n": "ABC"
+   },
+   {
+    "k": "abc_sevilla",
+    "n": "ABC - Sevilla"
    },
    {
     "k": "as",
@@ -123,10 +127,6 @@
    {
     "k": "diario_montanes",
     "n": "El Diario Montañés"
-   },
-   {
-    "k": "eldia_valladolid",
-    "n": "El Día de Valladolid"
    },
    {
     "k": "eleconomista",
@@ -289,10 +289,6 @@
     "n": "L'Est Republicain"
    },
    {
-    "k": "l_express",
-    "n": "L'Express"
-   },
-   {
     "k": "union",
     "n": "L'Union"
    },
@@ -329,10 +325,6 @@
     "n": "La République des Pyrénées"
    },
    {
-    "k": "tribune",
-    "n": "La Tribune"
-   },
-   {
     "k": "voixdunord",
     "n": "La Voix du Nord"
    },
@@ -343,10 +335,6 @@
    {
     "k": "mainelibre",
     "n": "Le Maine Libre"
-   },
-   {
-    "k": "le_nouvel_economiste",
-    "n": "Le nouvel Economiste"
    },
    {
     "k": "parisien",
@@ -401,6 +389,10 @@
    {
     "k": "chicago_sun_times",
     "n": "Chicago Sun-Times"
+   },
+   {
+    "k": "chicago_tribune",
+    "n": "Chicago Tribune"
    },
    {
     "k": "ny_daily_news",
@@ -497,10 +489,6 @@
    {
     "k": "tribune_review",
     "n": "Tribune-Review"
-   },
-   {
-    "k": "usa_today",
-    "n": "USA Today"
    },
    {
     "k": "wsj",
