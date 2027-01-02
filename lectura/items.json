@@ -1,5 +1,5 @@
 {
-"generado": "2027-01-01T17:18:35.608689+00:00",
+"generado": "2027-01-02T02:40:30.906774+00:00",
 "secciones": [
 [
 "revistas",
@@ -57,10 +57,80 @@
 "url": null,
 "ok": true,
 "modo": "google news",
-"cuantas": 39
+"cuantas": 40
 }
 },
 "items": [
+{
+"id": "8369680a08a3",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Vélez cumplió 117 años: los cinco hitos de su historia, sus ídolos y desafíos para el 2027",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaEpvMTFEWWFxYXh6NmEzSzllNU9FNldhc2t1eVBWQWJDNXg1NzVMZlVKRlk5YWlfZXhWQjE0em1uRGJ5MmR4bjZMc0t3YmdqZ2xyTWVrNnJ1cW1Xd1E2TDlmcW9tbE13ckV6VEJLY2w3c05acHNud2p0a1RoX1NwY08ybWR6RFhudXR5TnJvMWJaN1RkZjlmRml4Sl9pWVFVSFNzZmtIQV9FR0Rt0gGyAUFVX3lxTE1fQlZsQTBHenhySzFReDhqZ2JteVNUUlZUZWdzXzlxSkRVUENFWUhwa1UxaFEtNVVnYW5MNXZsODJGaVZBNFZfeXh0WlFaVDZwbkYzbE9WLXIwNXpiVVU3REhaSktyR0RMdlZEa3dvUEstbldTX2FJa1NyUFV5bW5zUG0wN1lTNENYZTNtMWlhRm1HYW15Rm94amFOdElTaUtBUjZiZDJnRHdnNjhDQzFWV2c?oc=5",
+"img": null,
+"fecha": "2027-01-02T00:16:45+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Olé",
+"autor": null,
+"completada": null
+},
+{
+"id": "b2d43c88a61a",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "El mensaje de Bizarrap a Vélez por su aniversario: \"Espero que tengamos muchas alegrías en 2027\" :: Olé - ole.com.ar",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnJOX0pPZjJCeU1fQmMtY0dNbmc1T0lNRGRFODVUaEVHMG9Vb2syVnhRR0UyLUJaS3dmaXlQMzFUNDkxaG53eXBPZm9UZGdNdDM5UTVsb3NRSFljQ3YzZHhVRFotdndFT0JldURGbzBqMU1RUkw1eHpJSnFlMnFTV25qdVo1dXZRVTJNMG9qd1RLVUk2OHA3ci1R?oc=5",
+"img": null,
+"fecha": "2027-01-02T00:00:07+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Olé",
+"autor": null,
+"completada": null
+},
+{
+"id": "74a998fe3180",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Instituto confirmó la llegada de César Rigamonti para reforzar el arco en 2027 | 1 de enero de 2027",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeGVSOGRBajdRUGY3bzVJM2Zndk9BWENNTXFGalE0ZmhadDBqaWZsdW1FeHV6SmU5bzhUVjE5c0hCcFZfaUhxNWkwTFFWSEFILWdTY2hOU2VwWHhnREFTSTNacWQzR3Z3bkFzZ25qanFELWxZWFlheHp5cHJ2THFVTHhaUWdUUmkyaVZ4ckFtNmxBQmUtU042V1RYODF2WTl1V2Y1LW9IRlIyVDZMRmRVUldtcm9UeFc30gG-AUFVX3lxTE5kUXp2di1WS1FVcW4zSXZ0M3lqTEc5M21MMFZrbDJZM3hZZU5UcW93UVc4bFNQeFFibVRBQUdTeWEzd1BlQVJOWUllZmVYNXdhNzJOUm1mQk1USHFtMGdOb2dTNDQ5VE51MVlFRk5qR3BnTHVBLXVLZHY3M09EWGlCUy1Fakc3Rml5czhmei1Jdmd2Z2tPRFh6YWhGR0g4dzdMYmtYUVhhaTNLTF9xaUlMdk5vSXQzS0c5WXYyOVE?oc=5",
+"img": null,
+"fecha": "2027-01-01T21:41:10+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Hoy Día Córdoba",
+"autor": null,
+"completada": null
+},
+{
+"id": "58a35b44a3cc",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "MuniSim: el juego argentino que te sienta en el sillón del intendente",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CNjN4cFhUbElDakU4UkVfbmpyZVZ0MXhfRjAtckV3bkR6aDBHS3F3TjVxYl95aUN0bXJudUxKaW5HdnhvZXItQ2lWQ1J5ak5kNXdzTEdVcURVZFFQX2lwa19ITi15bE9mcXBDeTlPTQ?oc=5",
+"img": null,
+"fecha": "2027-01-01T21:30:00+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Cultura Geek",
+"autor": null,
+"completada": null
+},
+{
+"id": "e6d643fa5739",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Pases. Instituto anunció a su primer refuerzo para 2027 y es un ex Belgrano",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWxCaW1uQVFmSHdVVmVCYzBhYmhTTDU3dnZHZUhXeFBqVlNuWTVDMksyVll6bVM3Z1NkWlROUDc5UkxncXFEZE15WXZiUEo4eUgxOWh1b1BhZmdjSUhlTWM3ZEJwTFlLMmkwMkFya2VWMktGWVpxN0RiMExVNmNjck54Q2NvS1JwWEs5Vy1DU1JoZmR3S3h1MFVObC1zZDZ2eFU2Vg?oc=5",
+"img": null,
+"fecha": "2027-01-01T21:18:18+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "La Voz del Interior",
+"autor": null,
+"completada": null
+},
 {
 "id": "f7cc04892511",
 "fuente": "muyfuerte",
@@ -300,44 +370,16 @@
 "completada": null
 },
 {
-"id": "aa9beb52832e",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Guillermo Barros Schelotto en el radar de Racing",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlc4eDdzU1pJUGp6aWl2Um5uMjdEU1d1Wk52Z3B6SU50dUp5RkhZYWpydlZoenNnLVB4UzNMTXlpVW4zVGJWSVdCY3Jzek1pYU5WbTFoYWJlMFBueFgwS2pmQkxaMFUtQWxLVE91akhoQkhYdkdMaVc3bHZWSUxQSXRyUDc1a1U?oc=5",
-"img": null,
-"fecha": "2027-01-01T09:11:36+00:00",
-"visto": "2027-01-01T17:18:35.608689+00:00",
-"medio": "Radio Buenos Aires AM 1350",
-"autor": null,
-"completada": null
-},
-{
-"id": "02989650c176",
+"id": "884449bbcdd3",
 "fuente": "echeverria-gn",
 "s": "local",
-"titulo": "NUEVAS CÁMARAS DE SEGURIDAD EN MONTE GRANDE",
+"titulo": "Granja Tres Arroyos: 480 trabajadores despedidos exigen el pago de indemnizaciones y salarios adeudados",
 "resumen": "",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xenB4d3RBWWVxaHpTX1NLeTdxVlA2dkpJVHBSckVtOFphWG5ZT185UjhFenFDWXhfMlVuOG5FY1ZDSlppeGducldUR2tJVEZRX2J0T2Jkb2F2b2FWeDJwellNd1dseVhJSmt3VmRUZTc?oc=5",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZnBobk5TU25JLTJ0bFpoaVFhQzFtWkVsQkZodnRCa0pCa1dTa1FNYlpkTVp4RWhyZlRmQllHOTk5S3NMWm55NFNQVTVkT3lZWVcwZFZMZVBwdWRoTWtxYzhMbDlUeWtKS3lzNHBGbkgxTXBmbGVlLUFhUnJjZlRGbVpGejkxd2t3QWRQQkRicDQyckdtc3VYSlNTM2RnT0VxWmxJSXc5Q3NJdXllY3NjM3BWbk92T0dDdV85RTRuNmhobmNIZFBvZi16UmRkQ3JI?oc=5",
 "img": null,
-"fecha": "2027-01-01T07:03:51+00:00",
-"visto": "2027-01-01T02:41:39.943085+00:00",
-"medio": "Vive Click",
-"autor": null,
-"completada": null
-},
-{
-"id": "7009cf26851a",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez vs Independiente | Partido en Directo - 14ª jornada de Primera División 02/05",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjYzcnNkNllycDhJZW9uYzlRaHF2Q19LOU9SRW5xMXY0RUIyYlI4SjQ5VWlTUFkxUElfcVBZOHFKU0o3Y2pIZjkxallId2lCWUhlY0lIYm9MZDJMSnQtdWttYmQ3Rjl1VjUtdmR4eFlvN28wTWhQUTdHS1N4SUp4WExUMjVxa2xYeGNNcmNR?oc=5",
-"img": null,
-"fecha": "2027-01-01T00:26:51+00:00",
-"visto": "2027-01-01T17:18:35.608689+00:00",
-"medio": "Fichajes.com",
+"fecha": "2027-01-01T09:35:48+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "DeGremiales.com",
 "autor": null,
 "completada": null
 },
@@ -352,20 +394,6 @@
 "fecha": "2026-12-31T22:49:11+00:00",
 "visto": "2027-01-01T02:41:39.943085+00:00",
 "medio": "Punta News",
-"autor": null,
-"completada": null
-},
-{
-"id": "a46d698e3619",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez se despide de Matías Pellegrini; Atlas sería su próximo destino",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDFJSHlKeE5yZ08xVWt5THFua1BNMmx6amFRNlc3bmw5am5FNUwyMEZMOUtTOUNaVWluYmVIa3F6WmJIcVFhVWRZdjJBM0lQbkNuVUxlRUE5b0ZxN09fZjFReG9FQm1SRGE3N0UwaWhCRE1rRkZ1REFZOVRoRjNVWjN5MlppRWVVWTN3UmRzenVhd9IBkgFBVV95cUxPdDVfRmxvV0ctMWpWak1US3ljYmNIOHRRUjBwOExHbHZoaVMxd29rVV95eW5TVFlzQ3VfUDBzSjhleGlHTnJONTNCUzJTN0FSWHlmWWZadEU3TmRleEUtempVTV9FT01fVlZFRTE0MUlkYzNMWWRFOE1PWko4cW91dDdLMy15cmNuUlBhT1pqbmZhUQ?oc=5",
-"img": null,
-"fecha": "2026-12-31T21:40:04+00:00",
-"visto": "2027-01-01T02:41:39.943085+00:00",
-"medio": "Mediotiempo",
 "autor": null,
 "completada": null
 },
@@ -421,7 +449,7 @@
 "img": null,
 "fecha": "2026-12-31T18:00:00+00:00",
 "visto": "2027-01-01T02:41:39.943085+00:00",
-"medio": "Mejor Informado",
+"medio": "MejorInformado.com",
 "autor": null,
 "completada": null
 },
@@ -464,6 +492,20 @@
 "fecha": "2026-12-31T17:31:00+00:00",
 "visto": "2027-01-01T02:41:39.943085+00:00",
 "medio": "Crónica",
+"autor": null,
+"completada": null
+},
+{
+"id": "ebe638ceea5b",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "El negocio de US$780 millones y la tragedia de Lanús que sigue sin respuestas",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcXY2TFpDdUdQd2hiVWVwanZxaEFYTUltLTF2d1d4c2ZmR2haRVl2Q1JoR0drZmhtLXY1dFhOOE9lMElWQWtuZVBKMFF3cjBzSDlWaGlIajJFMlhYajRhcC1jamlfMkEwODRvbmE1N1FNeldtRzVBdzk5a2pRLXJCSUFoU3FrQ2wxZDIzSXZ4RFd6VUN3S1hpa2lsczBGNGRKaVA3clpzRGppcW1tNHJSbEdWaFVnLVd6c21FMm9jdG9hXzdrN3fSAcoBQVVfeXFMTmFLT0xCdzRiREIxVnQybnJjUTB0SW56WmZ4QnB4WlMtbjV5OHBlbTRBU2Z4cGJ6TW1RLWFOM3RXTDJIZGd5NjEwYzhRUlRzRUtfcW1DYlpWZF9XQktka2Uwbm9Fc2c4N1dkRDQwRVlCNzQ1aGN5aWx1M3FScTdGWTZTSlU1SEt6bWg1czRWLVB3Z3N1T0ZremhoXy1UUG8zaTFieTY4R0Rmc0FHUlA3cEpIVFlaOWdPR18xeWRGQzNwNXhKMGZsM2I3QQ?oc=5",
+"img": null,
+"fecha": "2026-12-31T17:28:00+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Codigo Baires",
 "autor": null,
 "completada": null
 },
@@ -524,6 +566,20 @@
 "completada": null
 },
 {
+"id": "ad9407507545",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Fallecimiento: Ramiro Rizzo",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VSW5zSnEtcF85RGhVanh6STBMZ2N3bkpndGEtOXZXaGZETGRrVl95OUZzRzYwejE4SjI5cWRUWGV3TEw4d0p4Ny1lemloMC1KcEJIVGF1NC02OXY2YThqNnh5WVhmTTFf?oc=5",
+"img": null,
+"fecha": "2026-12-31T15:36:35+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Diario El Fuerte",
+"autor": null,
+"completada": null
+},
+{
 "id": "2e7d5d39cf19",
 "fuente": "velez-gn",
 "s": "velez",
@@ -559,7 +615,7 @@
 "resumen": "",
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0JmS3VKRXBRb2ZweV95cUFpTmlTaEpWNk9QT2hrMDBLU3hGbURtNWljUGk1MnlTMUhPS0xmdjZGZ0VydFk2bHpUNUgwbW9rbzNVS0lTZVZyV0x6Smd4RElJQWRxX3BpY0o0NU1DdXNlYjBLTnRCLW1XLWRIWk4tNmlUMEROQm1LM3NJVlFwXzltVFNLU1VuRzF2VzVZVnVKTFA4akNqVkJsQjRLcVRYOWp5Q04?oc=5",
 "img": null,
-"fecha": "2026-12-31T14:28:42+00:00",
+"fecha": "2026-12-31T14:26:40+00:00",
 "visto": "2026-12-31T17:08:11.545919+00:00",
 "medio": "Diario Panorama",
 "autor": null,
@@ -606,6 +662,20 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
+},
+{
+"id": "9cc4c31be2e0",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Transparencia fiscal: 42 municipios bonaerenses muestran un cumplimiento bajo o nulo",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWxTcENtOGVBWXJpZUJmemVuaDJnUVZoZnk2ODdmYUNvcDlpZjRZRmNEY3JvcldwWFB3UXVsSE9QazlZRi1BeThCVW5BaS1jU0dycjE5THBvb2hYVGVTMG9lSWt1RFhKR3VubW5haWd2VUZmYlF3TFdvVEpMQy13Z0lHdjExa1pocDJTWkxMT1VJZDRpMENSVzZzdHk0Mm9QSGFfM0J3V3pjaHhraV95MTgzUGtkNXgtQjZOMDVPR25wWWpU?oc=5",
+"img": null,
+"fecha": "2026-12-31T14:09:05+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Infobonaerenses",
+"autor": null,
+"completada": null
 },
 {
 "id": "12ae556b011a",
@@ -660,6 +730,20 @@
 "fecha": "2026-12-31T13:48:17+00:00",
 "visto": "2027-01-01T02:41:39.943085+00:00",
 "medio": "El Destape",
+"autor": null,
+"completada": null
+},
+{
+"id": "39bb817c449d",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Vélez reclama una deuda por Montoro mientras River negocia su llegada",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdDVSVGhjT0xGZk9TSXNSOEFraTNrMndOcXNWR2xCZ1JLYTVVdmx5aE1QVFdEbkN1dzdnaWtvOHIyT3g1VGJLOVhjc1dqVkg5UEpyVFZWOE9lb3l3YXZrQjlNWUhxd2E4aThMYzBtLXVqTXpHaEM2VHVCNU1YY3Q0RnpmMlZRZ0ZpTGM3SHNTUldCOFNEMFBaVW9BSUFoQUFDUG1MbTdidzVQcXEtcDZEUG1WSmFsVWPSAa8BQVVfeXFMT2Q1b2FuVWo2aDJwczh6UkNEUXhJbmE5OW4xd2NSMWNjakpGRUE5TmsxU1FZNmNhbElCZlVVNzZpODBVeVdxbWlwTlB4aXRoTEtyY1NrdHlwbXFBdDl4d29MWl9YemNuNU9zamNFUzNyV1N5VXU3NndZVnU0WHFzQmhlQzlrZWJSTW84T1NUWmVnOWtPVnZWNnZqenB1dGNEQjNlckhLbnFrdGxma21sTQ?oc=5",
+"img": null,
+"fecha": "2026-12-31T13:09:00+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Novedades del Sur",
 "autor": null,
 "completada": null
 },
@@ -757,6 +841,20 @@
 "img": null,
 "fecha": "2026-12-31T09:40:36+00:00",
 "visto": "2026-12-31T17:08:11.545919+00:00",
+"medio": "El Destape",
+"autor": null,
+"completada": null
+},
+{
+"id": "650bf32c58f0",
+"fuente": "velez-gn",
+"s": "velez",
+"titulo": "Guillermo Barros Schelotto acordó el contrato con Racing y quedó a un paso: qué falta",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2M5a2IzUVlzVWdtLUhGZ29idmJWaTU2WWYtZE9OQ1JWcy16V0NJUk5LVE5XS1g0TWJpWEJBT2xITE9iTUlwMWtOeXJjbGdsVi1laXhDYjBJV0NRd1Y4NF9kTkxBQmpyZkNMOHpXSTZoSTByT0Utb1Y1OExkOFBnWlhfU3pocmw4M3BTRmJyaW9ELU52UjQzRjk2TENHdExiV1AzNWdtbkhRazk2WjJBT29wT2ktX0FuTjhVS0JTT2UxWWxKWWpj0gHbAUFVX3lxTE42MjNxUWxQYWlya0RNanBUTTJIVjBVTjhqMDJiRm9HSXBvc1c0UnFjTHdjTTJJZTFCWFBycFo4TzFCbFdPN0E3WGZOTThjQUs4a3ZhM1VMNFVyTGhJc2Y4bTYtN0JFZG9GbXlGMkdsRnpNaE5Ecy1sRVh0YlVhakdzOVFfRl9OOV94N3pxcjNIdWQ0OE43Sm9qZzZOR3o5MmVxak5zVE5FdkF4YlhxaVRmSFlTWlNlMENIbF9yRGI2ODFqNzZaYVFYa1hYTmpoRU5QeERJRW93bTlrcw?oc=5",
+"img": null,
+"fecha": "2026-12-31T08:00:00+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
 "medio": "El Destape",
 "autor": null,
 "completada": null
@@ -860,34 +958,6 @@
 "completada": null
 },
 {
-"id": "d92802f8691f",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Tránsito (La Barra): desperfecto mecánico de un ómnibus sobre el puente dificulta el acceso al balneario.",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUVpBVE5PZ216dHF0cjYyeTFvb3U0UUY1c2xFbzBBUnVPTmt6cVZJY1dQbFZPVTR2bGp6aEM2MTd4MG10blpKRFZXRDlxd0ZnSTVsbS10bkU3bWJmNDgydFlFcXpJYjEtNTM3N2xqWHFYa0VKc1hOaVYybkdlMV90YW83cms3WkVsY1N6c2ZVSFVZdlFlMExEUEwzUWVGSkpJMXY2bXJfRlF3czFwbVdWM180MU5QMFpIU0ZCSUpIcnY5Z1NtcTdYbW9BRWZvaWlMTGRn?oc=5",
-"img": null,
-"fecha": "2026-12-30T22:22:03+00:00",
-"visto": "2026-12-31T02:34:47.711134+00:00",
-"medio": "Cadena del Mar",
-"autor": null,
-"completada": null
-},
-{
-"id": "11d13045365d",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Encuentran cuerpo de desconocido en estado de descomposición en Telpaneca, Madriz",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODlZVGdBMXgxNEFJRFRlSzFLV1dWZ1d5anFXdWJVMWpXQmdlZXBLektnX0x0cG12dDBrSzhfdFhya0dkbmFUQkI4Z28xMnVmLUEwNGZNYzlLakV0RzQ0S0l6MDlPazBsNkJUMjRwV0xray1ObFJNWFRJa3RrTzNNS2Q3V192Qnloa1pSRHlPTXU4MEZRZ0plR1E5TjE1WDg3eFhMclJnd29OWlV5emk5X0Fn?oc=5",
-"img": null,
-"fecha": "2026-12-30T22:16:12+00:00",
-"visto": "2026-12-31T17:08:11.545919+00:00",
-"medio": "La Nueva Radio YA",
-"autor": null,
-"completada": null
-},
-{
 "id": "650ad7fc904c",
 "fuente": "diariosur",
 "s": "local",
@@ -916,6 +986,20 @@
 "completada": true
 },
 {
+"id": "fb3c1cecf930",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Transparencia en el Conurbano: qué municipios quedan rezagados",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSmFQVUFPdGVMM0Y2TmJFZk1vbUlfeW1lam11b1FtMkJuX2FSTGNrdnVjMzNfRkZSYzRxY29uaUdsR3A1OXA0SDlfR3J1Vl9nX3lEajROQk5KbHJyX2F0aUtPd2JUSnJrUmZ1T3ZSMndIVm5LZG9JbWFXUVVsQ3lDMHJKb0w?oc=5",
+"img": null,
+"fecha": "2026-12-30T19:52:59+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Oh Laprida",
+"autor": null,
+"completada": null
+},
+{
 "id": "51d482fdbad5",
 "fuente": "velez-gn",
 "s": "velez",
@@ -942,6 +1026,20 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
+},
+{
+"id": "34c33bcf18dc",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "El vecino de Ezeiza que va del camión al \"Fitito\": ascendió en la categoría GT 900",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHBOOC1VcmZpcVJVTjQ0UXRaSlZzVVhfdEVKbWV6d0Y4d0pGTFhsZzQtajVCVHpSRzlFcVFHQ1QxUmZqSjRIUktUbTV6Q3NLU1B0N0ZXMzFTcXBDc0JLdUdyT0RvS2VRcTFDYnBxYUJfQnNCVzVaTldSQXVDR01OY2ZWc3NaRmpMY2dDUGRGcEhMeDhSbmZUbi1VWmdtY2p5NTFJR1NtZWpvVVB1bFlmTzdtTm5ROVM0?oc=5",
+"img": null,
+"fecha": "2026-12-30T17:36:50+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "El Diario Sur",
+"autor": null,
+"completada": null
 },
 {
 "id": "06a1ad3261ff",
@@ -1082,6 +1180,34 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
+},
+{
+"id": "3fdf16266a15",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Gray supervisó obras de saneamiento del Matanza-Riachuelo",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUW1DbmNaZ0xSdmlMVmZWVDlKbDRYeWJWODVSWmhIV3I2QVUzVWk2WmhiVVcyckswTk1GZzdVdE9ZVGl5QW9HTFVVSlVZWlA0TVJSZE40dlIxYXk4Y0VzUER1cHpGZWJWSWtDV0pEMExrZ1I0MW1JY1I3V0pNMTdXZWFONnFXM1FLWjdiRFhOblhzNUNYS3lhZVc4SGc?oc=5",
+"img": null,
+"fecha": "2026-12-30T15:06:06+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "Política del Sur",
+"autor": null,
+"completada": null
+},
+{
+"id": "dd1c390dccc4",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "El Conurbano sigue en el fondo de la tabla en transparencia: el detalle de cada municipio",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQTE0VVVUdGRnOFlLZS1kMFd5aHlGUlQ5STQ3QnRqLVNDUks3cHctd3FpUGprS1NkcElneTFoQTc5NXlKSENvQTM4RFNhZmEtNGtpQjA1S3kyUTRGTGVzOXBGLXEtTEJaWk55Tm1hTFFOdTVZTk5TQjlLY2ZzVE1ZRGNKVGxWb0dGcXZQM25TM2NRV1VJS00tUTdJNlZZclFaODhjLVZWWk9KcVg0RmZ5cGxVTEVhOVJwUkxRMQ?oc=5",
+"img": null,
+"fecha": "2026-12-30T14:45:36+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "La Tecla",
+"autor": null,
+"completada": null
 },
 {
 "id": "58efe0c53007",
@@ -1364,6 +1490,20 @@
 "completada": true
 },
 {
+"id": "7fc6b4436037",
+"fuente": "echeverria-gn",
+"s": "local",
+"titulo": "Intendente por un rato: ¿Cómo es el videojuego viral?",
+"resumen": "",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzNlTGpGT3l4dGs4bFZIbHM5Mm9vQ3VXZWZUVFp4SkF0el9kajdhOEtQZjQyMGFIa1BvYlZTWUNsZTlVZjZ0djNBUWtrLXJtX3RTWlBaeERuWWlNZFRVbmNZR0JIczZTSUxJM1cxLW9xbWpJbFlPWVJJcmNQNjNzYURKWlhrMk1oUE9pUzhxVzFjcmwyRGI0?oc=5",
+"img": null,
+"fecha": "2026-12-30T12:08:50+00:00",
+"visto": "2027-01-02T02:40:30.906774+00:00",
+"medio": "InfoRegión",
+"autor": null,
+"completada": null
+},
+{
 "id": "bbe337944572",
 "fuente": "diariosur",
 "s": "local",
@@ -1490,34 +1630,6 @@
 "completada": null
 },
 {
-"id": "f5a0b770ce4a",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Esteban Echeverría: Vecino justiciero evitó que entren a su casa y mandó a calavera a un caco",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11Q2l4U1d2UkF3bVM3Y1VzNHZPVlZKRDFVcmJTdGt5VVo4Y0RmMmsyTmg2dnR2M2xTZkZLb0tDNjlrQjJsa3VJSkRMSDUyLW1tanNreQ?oc=5",
-"img": null,
-"fecha": "2026-12-30T01:16:49+00:00",
-"visto": "2026-12-30T02:39:52.023315+00:00",
-"medio": "SM Noticias",
-"autor": null,
-"completada": null
-},
-{
-"id": "f38c935718db",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Diego Valdés, una de las figuras de Vélez, se marchó del fútbol argentino",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2dxOUt6QWVidjJ4VlhocmFCdXNNQXBNR2xjckRLSFh0dlBtUkhoN0MxUzdMSE41aWNOb0hZVHNLdUF0cTdoUUJ1OGpxVmV6RVFYZDl3SXR1Z2FGSDhQaThlX1BraXZNNDFjRmlBSkJ1bGxYWHM2S3VFaXg4NVRaRnRiV1h5TzV1UWZRVnBHbjFjSjJjVGNBclJkN3lUcHh3dUpvdm0xLTkyYnAyX0xFRnF1VFltek91ZHZkcHNqaFFiR0h3TVg5V1dPSmFLZnNqNGhjT2Z30gHkAUFVX3lxTE9FVzNPT3poZktVbVRySlJHM1g5T1FDU180MmcydEJSVjhMbFZJNlE0S2d6eFl2Um8yNUYyOHJXY3RlY0l5YlR1UWhudjRDbTlIU2tuMmVmcElXV0hja29HSGFlQmlLdFN2eWZlbzNCR1FvMHNVVmFtUEpNMURvT3FtSVpTSTVqOEFJZnFGemFGRElQZnNzN2R3c2tWajRkM01FWHdxbHVqSjNoSnlNcWROQ0hlSTZPSDFKR2xRNkdTeE5rRjZkczhOekkzbkFaOTVuUXVwMnkxaE5zbk45WW80MEJ1dg?oc=5",
-"img": null,
-"fecha": "2026-12-29T23:58:26+00:00",
-"visto": "2027-01-01T17:18:35.608689+00:00",
-"medio": "Agencia Noticias Argentinas",
-"autor": null,
-"completada": null
-},
-{
 "id": "61fe7bee6dd2",
 "fuente": "diariosur",
 "s": "local",
@@ -1532,34 +1644,6 @@
 "completada": true
 },
 {
-"id": "fee221af41c6",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Avanzan los trabajos de bacheo en Monte Grande",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd2VVYjVVRWdoQmFyelYyS0pmbUZMNXNUZzRTZVkzeTdsNmpGSEdmRkJCNDVqc3o3dVVnd0xyLWFzTkZBdkZ2b1pjUER5dnZUREc0dmFUVXpXUlgyWWZjcll5NDRHSmctV296d0NGQkw3bVcyYkhwQ0NETzZBUGlCVU1sVmVwQUkyQTZoR3k2MDhVSDFlbDJCSjJ1YWEzQdIBogFBVV95cUxOZzBtTlZjNFl3UV9KM0xHSkY4VGZ5bkFjOThWamJVdFo3Wk1mQmhiYS1QM2M4elUwX3FuWWNuS2ltVktndFBYSzBjaFRtXzdqT21EcG9jc2pVRDhOYldKcVJldkJkWXhwMTdfbURyWTRjTjFVSmVLUXJJU0Vad0tqWVZMVzhPVmtSRXRobjVQbmZ5OVpQZjVkVlQ2RmtobWdDdFE?oc=5",
-"img": null,
-"fecha": "2026-12-29T22:33:00+00:00",
-"visto": "2026-12-30T16:58:29.502369+00:00",
-"medio": "Codigo Baires",
-"autor": null,
-"completada": null
-},
-{
-"id": "22602a62dced",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Banfield arranca la pretemporada hacia 2027 con doble turno en Luis Guillón",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnQtRUdmRm1XZ2lsZkxJd1U5Q3JEQXh6Ung1NHRkWkxsR0UzMmJubUV1MTl6Y0FrYTlpV0pyUXQxcndudldob1FzY3hCZzdJd05lUlFPU05jajhJTGd6RjJoMHRCSnE4TE0wRVktVHQwU3hWWEhsc19RTG5sZ0VuWnhkTTY1LWV4Mlp1bXU0cHFfZDRVZDNCQ0tua19YRGRyMUEzTVlCbkhiZEU?oc=5",
-"img": null,
-"fecha": "2026-12-29T22:22:11+00:00",
-"visto": "2026-12-30T16:58:29.502369+00:00",
-"medio": "VAVEL.com",
-"autor": null,
-"completada": null
-},
-{
 "id": "731aaab3dab3",
 "fuente": "diariosur",
 "s": "local",
@@ -1572,20 +1656,6 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
-},
-{
-"id": "5c859f75ec83",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "AFA: Casación rechazó los recursos de Tapia, Toviggino y otros dirigentes",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeDJCaU9GWjVTajdPdEQ4Q2s0cE5lTW9Fd0lDNFdqcWtsb0tvMFdFdUE4S2RkdEEtWUpWa0tPeUFoSTJoZU90dVBDRDZvbTkweUlWYV90UHZtdHpielg4NG1ZRXZVRnNOeHcxRGtHTzVLY0h0VFFVaDcwSDg2Z2x0bnhQQlBRcjRaT0ZWS0ZTTVk4YUNiSXpTOUVCckRtLU1RUng4NlltVXo2TG01b1BtTUVwWWRGeHZRWFpCQnJOQ2lfclhWZFlwejlvZUNxV3lRWXFRMTFR0gHkAUFVX3lxTE1rWUV0VVJobWVTM0gwcVhNZjVFS2Q2S1kyZTJ1aDctSmIyc3hTanNxWkhYN3Qwa09hLXB2MG90V3lGbGFUSFhsMm9sdTVfWFlkRkZsbVNBRmdIN01nT3pTNG1zaXZzbVdzV0dSekJrekh5UmtEZFBodFR0X1ZzTnZVbnZVZjFNcGRpOUJVMi1GelBaN2M4V0drRU9OcTdXOFNKcG9oOHJvQ0syUnM0YTFEQXJiVmlLVWZhOUhOdVdxdVhlQmxEeDl2blNzaFNkYmdaWE1NSXVRNGFsVFgzamNVbE9ndg?oc=5",
-"img": null,
-"fecha": "2026-12-29T19:38:00+00:00",
-"visto": "2026-12-31T17:08:11.545919+00:00",
-"medio": "Agencia Noticias Argentinas",
-"autor": null,
-"completada": null
 },
 {
 "id": "99a6f1883a9b",
@@ -1630,34 +1700,6 @@
 "completada": true
 },
 {
-"id": "f83c94d962a5",
-"fuente": "echeverria-gn",
-"s": "local",
-"titulo": "Esteban Echeverría decomisó pirotecnia ilegal en operativos previos a Navidad",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM2hDZ3B2d3NiV3p0NmxWU3dLdnUtQWg2b3ZpY01xTVh3dFpjZms1NGc3NXNzZmlCZXVZTjNqaW5OejRNb1MtMjBMVDNhVlRGZ3JnTXVvS2I3aXlhQ2dxLU16SFpfUHVoYlNyVTE3eWIzcEczcEJYOTFXdXg4bGYxRVFQMDRHMDhCN2FZZWZkcE92UVE1OFZaX1lDekI0dw?oc=5",
-"img": null,
-"fecha": "2026-12-29T19:04:00+00:00",
-"visto": "2026-12-31T17:08:11.545919+00:00",
-"medio": "Vive Click",
-"autor": null,
-"completada": null
-},
-{
-"id": "7aa9cc9c544a",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Fernando Gago no dudó y respondió sobre el interés de Vélez",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOck5mMkNlM2FjbERCTlU2STBUd0I1WHc3eWZoMVlNR21oSE8xWFNkMlYzUHhGS0U4cmlIZjBqZ0F3cjkyQzJfSnpWOW5hZ1RvSmpCRjdnUnVTZ1QtQk03Z1R6Qk9Kem5UTEVjRGRYVkN0VTZEdnZBZ0V1N2Nxc0FBUDduSktyZU1MNmE2QXhnQjNlT185blNSYU9wTW94Wk1hYzlKVWlvSnJ4aWfSAb8BQVVfeXFMUDFmdmJocF9vSEhZamxPN01ITzVDbzhZYUFzZk1sdHVTSnMyeE1kNlQ1anBFMDI1U3NFdWdBdzNnUVU3UW5nOVBPejF4Y29YN05CUmZRLWdHOGZFU2JfeHJyVjZqcWJXYmV2alBPOUx5R2NlUjI2dWJnaXc3OGlBZkVSR1BsN0gxQk8yRFRyVkpNSUpSdl9tVDRrYThzTDFvSXlPT0R2cFpNOGxKRlN2YWo3X0NXazhGUHpxWjZlZGM?oc=5",
-"img": null,
-"fecha": "2026-12-29T18:47:11+00:00",
-"visto": "2026-12-30T16:58:29.502369+00:00",
-"medio": "El Destape",
-"autor": null,
-"completada": null
-},
-{
 "id": "6329a70e192e",
 "fuente": "diariosur",
 "s": "local",
@@ -1684,20 +1726,6 @@
 "medio": null,
 "autor": "Redacción El Diario Sur",
 "completada": true
-},
-{
-"id": "b79042d500ed",
-"fuente": "velez-gn",
-"s": "velez",
-"titulo": "Vélez Sarsfield, el primer adelantado en la Copa Serie Río de la Plata",
-"resumen": "",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVVldXpUb3Y4dlhaTmlIdlc1TGNmdjl0Y3dma25ENXpseHhsNktPYzNwSDdQaDlRbjRlbnc0YVpUWnYya3M3YXByXy1QSktpUUE1WVVIaWZKVVB2Mzh6R3EwUGVLVC1HSEItcjJsRnNnTW11ZXFJYUo0NkdGNG1VOGdhc0tjNkRTcFY2SGpudFBOT3N1YXFiWUhsOG1CYkxqRnZr?oc=5",
-"img": null,
-"fecha": "2026-12-29T17:41:00+00:00",
-"visto": "2026-12-30T02:39:52.023315+00:00",
-"medio": "DeporTV",
-"autor": null,
-"completada": null
 },
 {
 "id": "c57ce66f08fd",
